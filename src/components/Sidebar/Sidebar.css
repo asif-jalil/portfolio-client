@@ -1,0 +1,82 @@
+.sidebar {
+  width: 90px;
+  background: #fff;
+  box-shadow: 0 1px 10px 0 rgba(0, 0, 0, 0.2);
+  height: 100vh;
+  position: fixed;
+}
+
+.logo {
+  background: #dc3545;
+  height: 90px;
+  line-height: 90px;
+  color: #fff;
+  text-align: center;
+  font-size: 55px;
+  font-weight: 500;
+}
+
+.logo a {
+  display: block;
+}
+
+.main-nav {
+  height: calc(100vh - 90px);
+  display: flex;
+  align-items: center;
+}
+
+.nav-list {
+  width: 100%;
+  margin: 20px 0;
+}
+
+.nav-list li {
+  text-align: center;
+  border-bottom: 1px solid #eaeaea;
+}
+
+.nav-list li:first-child{
+  border-top: 1px solid #eaeaea;
+}
+
+.nav-list li a {
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+  justify-content: center;
+  height: 80px;
+  width: 100%;
+  color: #696969;
+  position: relative;
+
+}
+
+.nav-list li a::before{
+  content: '';
+  position: absolute;
+  right: 0;
+  top: 0;
+  height: 0;
+  width: 4px;
+  background: #dc3545;
+  transition: 0.2s;
+  -webkit-transition: 0.2s;
+  -moz-transition: 0.2s;
+  -ms-transition: 0.2s;
+  -o-transition: 0.2s;
+}
+
+.nav-list li:hover a:before,
+.nav-list li a.active:before{
+  height: 100%;
+}
+
+.nav-list li a i{
+  font-size: 16px;
+  margin-bottom: 5px;
+}
+
+.nav-list li a span{
+  font-size: 14px;
+}
