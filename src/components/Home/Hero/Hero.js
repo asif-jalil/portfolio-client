@@ -1,7 +1,8 @@
-import React from 'react';
-import { Container } from 'react-bootstrap';
+import React from "react";
+import { Container } from "react-bootstrap";
 import "./Hero.css";
-import asif from "../../../assets/image/asif.jpg"
+import asif from "../../../assets/image/asif.jpg";
+import Typed from "react-typed";
 
 const Hero = () => {
   return (
@@ -9,11 +10,15 @@ const Hero = () => {
       <Container>
         <div className="hero-content">
           <div className="person-img">
-            <img src={asif} alt=""/>
+            <img src={asif} alt="" />
           </div>
           <h1 className="title">Hello, I'm Asif Jalil</h1>
-          <h3 className="subtitle">Web Designer | Frontend Developer</h3>
-          <a className="button home-btn" href="https://drive.google.com/file/d/1vp8PDspysg7WqTd3slbJACuLQHYNaQVS/view?usp=sharing" rel="noreferrer" target="_blank">Download CV</a>
+          <h3 className="subtitle">
+            <Typed strings={["Web Designer", "Frontend Developer"]} typeSpeed={60} backSpeed={40} backDelay={1500} smartBackspace loop></Typed>
+          </h3>
+          <a className="button home-btn" href="https://drive.google.com/file/d/1vp8PDspysg7WqTd3slbJACuLQHYNaQVS/view?usp=sharing" rel="noreferrer" target="_blank">
+            Download CV
+          </a>
         </div>
       </Container>
     </section>
