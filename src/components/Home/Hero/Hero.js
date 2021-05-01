@@ -16,7 +16,7 @@ const Hero = () => {
           <h3 className="subtitle">
             <Typed strings={["Web Designer", "Frontend Developer"]} typeSpeed={60} backSpeed={40} backDelay={1500} smartBackspace loop></Typed>
           </h3>
-          <a className="button home-btn" href="https://drive.google.com/file/d/1vp8PDspysg7WqTd3slbJACuLQHYNaQVS/view?usp=sharing" rel="noreferrer" target="_blank">
+          <a className="button home-btn" href="https://drive.google.com/file/d/1vp8PDspysg7WqTd3slbJACuLQHYNaQVS/view" rel="noreferrer" target="_blank" download>
             Download CV
           </a>
         </div>
