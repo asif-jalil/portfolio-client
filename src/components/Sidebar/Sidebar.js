@@ -4,7 +4,7 @@ import { Link, NavLink } from "react-router-dom";
 
 const Sidebar = () => {
   return (
-    <div className="sidebar">
+    <header className="sidebar">
       <div className="logo">
         <Link exact to="/">
           A
@@ -44,7 +44,7 @@ const Sidebar = () => {
           </li>
         </ul>
       </nav>
-    </div>
+    </header>
   );
 };
 

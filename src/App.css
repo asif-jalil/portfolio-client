@@ -84,6 +84,7 @@ a:focus {
   font-size: 40px;
   font-weight: 400;
   letter-spacing: 2px;
+  text-transform: capitalize;
 }
 
 .sec-pad-top{
