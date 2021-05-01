@@ -1,0 +1,17 @@
+.skill-item{
+  margin-bottom: 20px;
+}
+
+.skill-item .card-body{
+  padding: 5px;
+}
+
+.skill-img img{
+  max-width: 100%;
+}
+
+@media (min-width: 768px) and (max-width: 991px){
+  .skill-item .card-body{
+    padding: 10px;
+  }
+}

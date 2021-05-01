@@ -4,16 +4,20 @@
   box-shadow: 0 1px 10px 0 rgba(0, 0, 0, 0.2);
   height: 100vh;
   position: fixed;
+  z-index: 9;
 }
 
 .logo {
+  /* position: absolute; */
   background: #dc3545;
   height: 90px;
+  width: 90px;
   line-height: 90px;
   color: #fff;
   text-align: center;
   font-size: 55px;
   font-weight: 500;
+  z-index: 10;
 }
 
 .logo a {

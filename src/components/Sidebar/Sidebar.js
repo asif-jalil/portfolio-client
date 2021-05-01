@@ -6,12 +6,14 @@ const Sidebar = () => {
   return (
     <div className="sidebar">
       <div className="logo">
-        <Link exact  to="/">A</Link>
+        <Link exact to="/">
+          A
+        </Link>
       </div>
       <nav className="main-nav">
         <ul className="nav-list">
           <li>
-            <NavLink exact  to="/">
+            <NavLink exact to="/">
               <i class="fal fa-home"></i>
               <span>Home</span>
             </NavLink>
@@ -24,19 +26,19 @@ const Sidebar = () => {
           </li>
           <li>
             <NavLink to="/work">
-            <i class="fal fa-briefcase"></i>
+              <i class="fal fa-briefcase"></i>
               <span>Work</span>
             </NavLink>
           </li>
           <li>
             <Link to="/blog">
-            <i class="far fa-money-check-edit"></i>
+              <i class="far fa-money-check-edit"></i>
               <span>Blog</span>
             </Link>
           </li>
           <li>
             <NavLink to="/contact">
-            <i class="fal fa-id-card"></i>
+              <i class="fal fa-id-card"></i>
               <span>Contact</span>
             </NavLink>
           </li>

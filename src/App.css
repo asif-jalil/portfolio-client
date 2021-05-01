@@ -1,5 +1,14 @@
 body {
-  font-family: 'Poppins', sans-serif;
+  font-family: 'Roboto', sans-serif;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  font-family: 'Dosis', sans-serif;
 }
 
 ul {
@@ -31,7 +40,7 @@ a:focus {
   margin-left: 90px;
 }
 
-.button{
+.button {
   display: inline-block;
   border: none;
   outline: none;
@@ -45,15 +54,42 @@ a:focus {
   font-weight: 500;
 }
 
-.home-btn{
+.home-btn {
   border: 2px solid #dc3545;
   background: #dc35462a;
   color: white;
   padding: 12px 40px;
 }
 
-.home-btn:hover{
+.home-btn:hover {
   background: white;
   color: #dc3545;
   border: 2px solid white;
+}
+
+.section-title {
+  margin-bottom: 50px;
+  text-align: center;
+}
+
+.section-title h5 {
+  color: #dc3545;
+  text-transform: uppercase;
+  font-size: 18px;
+  font-family: 'Roboto', sans-serif;
+  margin-bottom: 25px;
+}
+
+.section-title h3 {
+  font-size: 40px;
+  font-weight: 400;
+  letter-spacing: 2px;
+}
+
+.sec-pad-top{
+  padding-top: 100px;
+}
+
+.sec-pad-bottom{
+  padding-bottom: 100px;
 }
