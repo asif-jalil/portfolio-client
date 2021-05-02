@@ -1,39 +1,39 @@
 import React from "react";
-import "./Sidebar.css"
+import "./Sidebar.css";
 import { Link, NavLink } from "react-router-dom";
 import { useState } from "react";
 import { useEffect } from "react";
 
 const Sidebar = () => {
   const [navIsActive, setNavIsActive] = useState(false);
-  const [headerIsActive, setHeaderIsActive] = useState(false)
+  const [headerIsActive, setHeaderIsActive] = useState(false);
 
-  const handleToggle = ()=>{
-    setNavIsActive(!navIsActive)
-  }
+  const handleToggle = () => {
+    setNavIsActive(!navIsActive);
+  };
 
-  useEffect(()=>{
-    window.addEventListener('scroll', ()=>{
+  useEffect(() => {
+    window.addEventListener("scroll", () => {
       let position = window.pageYOffset;
-      if(position > 500){
-        setHeaderIsActive(true)
-      } else{
-        setHeaderIsActive(false)
+      if (position > 500) {
+        setHeaderIsActive(true);
+      } else {
+        setHeaderIsActive(false);
       }
-    })
-  },[])
+    });
+  }, []);
 
   return (
-    <header className={`sidebar ${headerIsActive && 'active'}`}>
+    <header className={`sidebar ${headerIsActive && "active"}`}>
       <div className="logo">
         <Link exact to="/">
           A
         </Link>
       </div>
       <div onClick={handleToggle} className="menu-toggle d-block d-lg-none">
-        <i className="fas fa-bars"></i>
+        {!navIsActive ? <i className="far fa-bars"></i> : <i class="far fa-times"></i>}
       </div>
-      <nav className={`main-nav ${navIsActive && 'active'}`}>
+      <nav className={`main-nav ${navIsActive && "active"}`}>
         <ul className="nav-list">
           <li>
             <NavLink exact to="/">

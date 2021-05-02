@@ -13,15 +13,22 @@
 }
 
 .shape1,
-.shape2{
+.shape2 {
   position: absolute;
 }
 
-.shape1{
+.shape1 {
   left: 0;
 }
 
-.shape2{
+.shape2 {
   right: 0;
   left: unset !important;
+}
+
+@media (min-width: 768px) and (max-width: 991px) {
+  .shape2 {
+    display: none !important;
+  }
+
 }

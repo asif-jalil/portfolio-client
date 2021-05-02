@@ -1,4 +1,3 @@
-
 .work-img img {
   width: 100%;
   height: 450px;
@@ -103,4 +102,52 @@
 
 .work-link a:hover {
   color: #fff;
+}
+
+@media (min-width: 768px) and (max-width: 991px) {
+  .work-detail .feature {
+    display: none;
+  }
+
+  .work-img img {
+    height: 400px;
+  }
+
+
+}
+
+@media (max-width: 767px) {
+  .work-detail {
+    width: calc(100% - 20px);
+    margin: 0 auto;
+    transform: translateY(-30px);
+    -webkit-transform: translateY(-30px);
+    -moz-transform: translateY(-30px);
+    -ms-transform: translateY(-30px);
+    -o-transform: translateY(-30px);
+  }
+
+  .work-detail .feature {
+    display: none;
+  }
+
+  .work-img img {
+    height: 400px;
+  }
+
+  .work-detail .title {
+    color: #fff;
+    font-size: 24px;
+  }
+
+  .work-detail .technology span {
+    padding: 2px 5px;
+    font-size: 12px;
+    margin-right: 5px;
+    margin-bottom: 6px;
+  }
+
+
+
+
 }
