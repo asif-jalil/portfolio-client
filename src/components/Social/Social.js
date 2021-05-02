@@ -1,6 +1,7 @@
 import React, { useState } from 'react';
 import "./Social.css";
 import callIcon from "../../assets/image/phone-call.svg";
+import cancelIcon from "../../assets/image/cancel.svg";
 
 const socialInfo = [
   {icon: <i class="fab fa-github"></i>, link: 'https://github.com/asif-jalil'},
@@ -13,7 +14,7 @@ const Social = () => {
 
   return (
     <div className="social-icon">
-      <span onClick={()=> setIsOpen(!isOpen)} className="social-toggle d-inline-block d-lg-none"><img src={callIcon} alt=""/></span>
+      <span onClick={()=> setIsOpen(!isOpen)} className="social-toggle d-inline-block d-lg-none">{!isOpen? <img src={callIcon} alt=""/> : <img src={cancelIcon} alt=""/>}</span>
       <div className={`social-icon-wrapper ${isOpen && 'open'}`}>
       {
         socialInfo.map(info=> <a href={info.link} rel="noreferrer" target="_blank"><span className="icon">{info.icon}</span></a>)
