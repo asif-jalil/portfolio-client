@@ -1,5 +1,6 @@
-import React from 'react';
+import React, { useState } from 'react';
 import "./Social.css";
+import callIcon from "../../assets/image/phone-call.svg";
 
 const socialInfo = [
   {icon: <i class="fab fa-github"></i>, link: 'https://github.com/asif-jalil'},
@@ -8,11 +9,16 @@ const socialInfo = [
 ]
 
 const Social = () => {
+  const [isOpen, setIsOpen] = useState(false);
+
   return (
     <div className="social-icon">
+      <span onClick={()=> setIsOpen(!isOpen)} className="social-toggle d-inline-block d-lg-none"><img src={callIcon} alt=""/></span>
+      <div className={`social-icon-wrapper ${isOpen && 'open'}`}>
       {
-        socialInfo.map(info=> <a href={info.link} rel="noreferrer" target="_blank"><span>{info.icon}</span></a>)
+        socialInfo.map(info=> <a href={info.link} rel="noreferrer" target="_blank"><span className="icon">{info.icon}</span></a>)
       }
+      </div>
     </div>
   );
 };
