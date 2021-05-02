@@ -1,3 +1,23 @@
-.work{
-  background: #cfcfcf;
+.work {
+  /* background: #fafafa; */
+  /* background-image: url(../../../assets/image/work/work-bg2.svg); */
+  /* background-repeat: repeat; */
+  overflow: hidden;
+}
+
+.workShape{
+  position: absolute;
+  left: 0;
+  overflow: hidden;
+  width: 100%;
+  z-index: -1;
+}
+
+.workShape img{
+  max-width: 100%;
+}
+
+
+.workItem {
+  margin-bottom: 80px;
 }

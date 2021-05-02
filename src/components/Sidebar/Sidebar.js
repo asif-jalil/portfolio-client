@@ -1,44 +1,67 @@
 import React from "react";
 import "./Sidebar.css"
 import { Link, NavLink } from "react-router-dom";
+import { useState } from "react";
+import { useEffect } from "react";
 
 const Sidebar = () => {
+  const [navIsActive, setNavIsActive] = useState(false);
+  const [headerIsActive, setHeaderIsActive] = useState(false)
+
+  const handleToggle = ()=>{
+    setNavIsActive(!navIsActive)
+  }
+
+  useEffect(()=>{
+    window.addEventListener('scroll', ()=>{
+      let position = window.pageYOffset;
+      if(position > 500){
+        setHeaderIsActive(true)
+      } else{
+        setHeaderIsActive(false)
+      }
+    })
+  },[])
+
   return (
-    <header className="sidebar">
+    <header className={`sidebar ${headerIsActive && 'active'}`}>
       <div className="logo">
         <Link exact to="/">
           A
         </Link>
       </div>
-      <nav className="main-nav">
+      <div onClick={handleToggle} className="menu-toggle d-block d-lg-none">
+        <i className="fas fa-bars"></i>
+      </div>
+      <nav className={`main-nav ${navIsActive && 'active'}`}>
         <ul className="nav-list">
           <li>
             <NavLink exact to="/">
-              <i class="fal fa-home"></i>
+              <i className="fal fa-home"></i>
               <span>Home</span>
             </NavLink>
           </li>
           <li>
             <NavLink to="/about">
-              <i class="fal fa-user-alt"></i>
+              <i className="fal fa-user-alt"></i>
               <span>About</span>
             </NavLink>
           </li>
           <li>
             <NavLink to="/work">
-              <i class="fal fa-briefcase"></i>
+              <i className="fal fa-briefcase"></i>
               <span>Work</span>
             </NavLink>
           </li>
           <li>
             <Link to="/blog">
-              <i class="far fa-money-check-edit"></i>
+              <i className="far fa-money-check-edit"></i>
               <span>Blog</span>
             </Link>
           </li>
           <li>
             <NavLink to="/contact">
-              <i class="fal fa-id-card"></i>
+              <i className="fal fa-id-card"></i>
               <span>Contact</span>
             </NavLink>
           </li>

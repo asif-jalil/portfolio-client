@@ -1,51 +1,81 @@
 import React from "react";
-import { Col, Container, Row } from "react-bootstrap";
+import { Container } from "react-bootstrap";
+import { Link } from "react-router-dom";
 import work1 from "../../../assets/image/work/1.jpg";
+import work2 from "../../../assets/image/work/2.jpg";
+import work3 from "../../../assets/image/work/3.jpg";
 import "./Work.css";
 import workStyle from "./Work.module.css";
+import WorkItem from "./WorkItem";
+import Parallax from "parallax-js";
+import { useRef } from "react";
+import { useEffect } from "react";
+import workShape from "../../../assets/image/work/work-bg2.svg";
+
+
+const workList = [
+  {
+    name: "Nouka Baich Website",
+    description: "A single page application where user can hire their desired boat. And users can pay with stripe.",
+    features: ["Users can payment with Stripe", "Admin can update Booking status", "Review system integrated", "Separate User and admin panel"],
+    technologies: ["React JS", "Node JS", "Express JS", "MongoDB", "React Router", "React Bootstrap", "Firebase", "Stripe"],
+    github: "https://github.com/asif-jalil/nouka-baich-client",
+    live: "https://noukabaich.netlify.app/",
+    img: work1,
+    scrollTime: 5,
+  },
+  {
+    name: "Kena Kata Ecommerce Website",
+    description: "An ecommerce application where user can buy products. A dashboard is added for maintenance and it is fully responsive for all devices.",
+    features: ["Check Out", "Product management", "order history"],
+    technologies: ["React JS", "Node JS", "Express JS", "MongoDB", "React Router", "React Bootstrap", "Firebase"],
+    github: "https://github.com/asif-jalil/kena-kata-client",
+    live: "https://kenakata.netlify.app/",
+    img: work2,
+    scrollTime: 0.5,
+  },
+  {
+    name: "Daktar Bari Clinic Website",
+    description: "A single page application for clinic where patient can make appointment with doctor. It is fully responsive for all devices.",
+    features: ["Appointment with date and time", "Appointment management", "Doctor Management"],
+    technologies: ["React JS", "Node JS", "Express JS", "MongoDB", "React Router", "React Bootstrap", "Firebase"],
+    github: "https://github.com/asif-jalil/daktar-bari-client",
+    live: "https://daktarbari.netlify.app/",
+    img: work3,
+    scrollTime: 6,
+  },
+];
 
 const Work = () => {
+  const sceneEl = useRef(null);
+
+  useEffect(() => {
+    const parallaxInstance = new Parallax(sceneEl.current, {
+      relativeInput: true,
+      hoverOnly: true
+    })
+
+    parallaxInstance.enable();
+
+    return () => parallaxInstance.disable();
+  }, [])
+
   return (
-    <section className={workStyle.work + "sec-pad-top sec-pad-bottom"}>
+    <section className={workStyle.work + " sec-pad-top sec-pad-bottom"}>
+      <div ref={sceneEl} className={workStyle.workShape}>
+        <img data-depth="0.6" src={workShape} alt="" />
+      </div>
       <Container>
         <div className="section-title">
           <h5>Portfolio</h5>
           <h3>Some of my recent projects</h3>
         </div>
-        <div className="work-item">
-          <Row className="no-gutters align-items-center">
-            <Col md={7}>
-              <div className="work-img shadow-lg">
-                <img src={work1} alt="" />
-              </div>
-            </Col>
-            <Col md={5}>
-              <div className="work-detail">
-                <h4 className="title">Nouka Baich Website</h4>
-                <p className="desc">A single page application where user can hire their desired boat. And users can pay with stripe.</p>
-                <div className="feature">
-                  <h5>Features</h5>
-                  <ul className="feature-list">
-                    <li>Users can payment with Stripe</li>
-                    <li>Admin can update Booking status</li>
-                    <li>Review system integrated</li>
-                    <li>Separate User and admin panel</li>
-                  </ul>
-                </div>
-                <div className="technology">
-                  <span>React JS</span>
-                  <span>Node JS</span>
-                  <span>Express JS</span>
-                  <span>MongoDB</span>
-                  <span>React Router</span>
-                  <span>React Bootstrap</span>
-                  <span>Firebase</span>
-                  <span>Stripe</span>
-                </div>
-              </div>
-            </Col>
-          </Row>
-        </div>
+        {workList.map((work) => (
+          <WorkItem work={work}></WorkItem>
+        ))}
+        <div className="text-center mt-5">
+            <Link to="/work" className="button main-btn-alt main-btn-lg">See All Projects</Link>
+          </div>
       </Container>
     </section>
   );
