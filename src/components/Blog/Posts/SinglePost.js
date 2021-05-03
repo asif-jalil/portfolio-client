@@ -1,0 +1,34 @@
+import React from 'react';
+import { Card, Col } from 'react-bootstrap';
+
+const SinglePost = ({post}) => {
+  const { title, excerpt, tags, date, link, img } = post;
+  return (
+    <Col lg={4} md={6}>
+      <Card className="blog-item shadow border-0">
+        <div className="blog-header">
+          <div className="tags">
+            {
+              tags.map(tag=> <span>{tag}</span>)
+            }
+          </div>
+          <a href={link}>
+            <img src={img} class="card-img-top" alt="..." />
+          </a>
+        </div>
+        <Card.Body>
+          <span className="date">{date}</span>
+          <h4 className="title">
+            <a href={link}>{title}</a>
+          </h4>
+          <p className="excerpt">{excerpt}</p>
+          <a href={link} className="button main-btn">
+            Read More <i class="far fa-angle-right"></i>
+          </a>
+        </Card.Body>
+      </Card>
+    </Col>
+  );
+};
+
+export default SinglePost;

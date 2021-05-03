@@ -1,0 +1,75 @@
+.contact-form .section-title {
+  text-align: left;
+}
+
+.contact-form{
+  border-radius: 6px;
+  -webkit-border-radius: 6px;
+  -moz-border-radius: 6px;
+  -ms-border-radius: 6px;
+  -o-border-radius: 6px;
+}
+
+.contact-form .card-body {
+  padding: 35px;
+}
+
+.contact-form .form-group{
+  margin-bottom: 36px;
+}
+
+.contact-form .form-control {
+  padding: 10px 0;
+  height: 50px;
+  border: none;
+  border-bottom: 1px solid #ddd;
+  border-radius: 0;
+  -webkit-border-radius: 0;
+  -moz-border-radius: 0;
+  -ms-border-radius: 0;
+  -o-border-radius: 0;
+}
+
+.contact-form .form-control:focus {
+  box-shadow: none;
+  border-bottom: 1px solid #dc3545;
+}
+
+.contact-form textarea.form-control{
+  height: 120px;
+  resize: none;
+}
+
+.contact-card:not(:last-child) {
+  margin-bottom: 20px;
+}
+
+.contact-card .card-body{
+  display: flex;
+  align-items: center;
+  /* padding: 15px 10px; */
+}
+
+.contact-card .icon{
+  max-width: 60px;
+  max-height: 60px;
+  margin-right: 20px;
+}
+
+.contact-card .icon img{
+  max-width: 100%;
+  max-height: 100%;
+}
+
+.contact-card .detail h5{
+  margin-bottom: 10px;
+  font-size: 20px;
+  color: #dc3545;
+  text-transform: capitalize;
+  font-weight: 700;
+}
+
+.contact-card .detail p{
+  margin-bottom: 0;
+  color: rgb(100, 100, 100);
+}

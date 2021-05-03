@@ -1,5 +1,5 @@
 import React, { useEffect, useRef } from "react";
-import { Container } from "react-bootstrap";
+import { Container, Row } from "react-bootstrap";
 import { Link } from "react-router-dom";
 import blog1 from "../../../assets/image/blog/1.jpg";
 import blog2 from "../../../assets/image/blog/2.jpg";
@@ -63,11 +63,11 @@ const Blog = () => {
           <h3>Read My Article</h3>
         </div>
         <div className="blog-wrapper">
-          <div className="row">
-            {blogList.map((blog) => (
-              <BlogItem blog={blog}></BlogItem>
+          <Row>
+            {blogList.map((blog, idx) => (
+              <BlogItem key={idx} blog={blog}></BlogItem>
             ))}
-          </div>
+          </Row>
           <div className="text-center mt-5">
             <Link to="/blog" className="button main-btn-alt main-btn-lg">
               See All Blog

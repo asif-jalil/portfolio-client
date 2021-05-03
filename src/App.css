@@ -141,3 +141,9 @@ a:focus {
 .sec-pad-bottom {
   padding-bottom: 100px;
 }
+
+.content{
+  padding-top: 70px;
+  padding-bottom: 70px;
+  background: #fbfbfb;
+}

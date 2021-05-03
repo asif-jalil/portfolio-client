@@ -1,12 +1,11 @@
 import React from "react";
 import { Col, Row } from "react-bootstrap";
-import workStyle from "./Work.module.css";
 
 const WorkItem = ({ work }) => {
   const { name, description, features, technologies, github, live, img, scrollTime } = work;
 
   return (
-    <div className={workStyle.workItem}>
+    <div className="work-item">
       <Row className="no-gutters align-items-center">
         <Col md={7}>
           <div className="work-img shadow-lg">
