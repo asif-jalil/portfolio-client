@@ -17,8 +17,8 @@ const infoList = [
 const ContactInfo = () => {
   return (
     <div className="contact-info">
-      {infoList.map((info) => (
-        <ContactCard info={info}></ContactCard>
+      {infoList.map((info, idx) => (
+        <ContactCard key={idx} info={info}></ContactCard>
       ))}
     </div>
   );

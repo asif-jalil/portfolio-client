@@ -13,7 +13,7 @@ const BlogItem = ({ blog }) => {
             }
           </div>
           <a href={link}>
-            <img src={img} class="card-img-top" alt="..." />
+            <img src={img} className="card-img-top" alt="..." />
           </a>
         </div>
         <Card.Body>
@@ -23,7 +23,7 @@ const BlogItem = ({ blog }) => {
           </h4>
           <p className="excerpt">{excerpt}</p>
           <a href={link} className="button main-btn">
-            Read More <i class="far fa-angle-right"></i>
+            Read More <i className="far fa-angle-right"></i>
           </a>
         </Card.Body>
       </Card>

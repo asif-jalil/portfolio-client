@@ -1,7 +1,21 @@
 import React from "react";
 import { Card, Col, Form } from "react-bootstrap";
+import emailjs from "emailjs-com";
 
 const ContactForm = () => {
+  function sendEmail(e) {
+    e.preventDefault();
+
+    emailjs.sendForm("gmail_jalilasif", "template_yct1yeb", e.target, "user_T2mOizyPXiMrODsVcRBmT").then(
+      (result) => {
+        console.log("done",result.text);
+      },
+      (error) => {
+        console.log("error",error.text);
+      }
+    );
+  }
+
   return (
     <Card className="contact-form shadow border-0">
       <Card.Body>
@@ -9,7 +23,7 @@ const ContactForm = () => {
           <h5>Have Any question?</h5>
           <h3>Let's get in touch</h3>
         </div>
-        <Form>
+        <Form onSubmit={sendEmail}>
           <Form.Row>
             <Form.Group as={Col} controlId="name">
               <Form.Control type="text" name="name" placeholder="Name" />

@@ -32,13 +32,13 @@ const WorkItem = ({ work }) => {
             <div className="work-link">
               {github && (
                 <a href={github} target="_blank" rel="noreferrer">
-                  <i class="fab fa-github"></i>
+                  <i className="fab fa-github"></i>
                 </a>
               )}
 
               {live && (
                 <a href={live} target="_blank" rel="noreferrer">
-                  <i class="fas fa-external-link-alt"></i>
+                  <i className="fas fa-external-link-alt"></i>
                 </a>
               )}
             </div>

@@ -24,16 +24,16 @@ const Sidebar = () => {
   }, []);
 
   return (
-    <header className={`sidebar ${headerIsActive && "active"}`}>
+    <header className={`sidebar ${headerIsActive ? "active" : ''}`}>
       <div className="logo">
         <Link exact to="/">
           A
         </Link>
       </div>
       <div onClick={handleToggle} className="menu-toggle d-block d-lg-none">
-        {!navIsActive ? <i className="far fa-bars"></i> : <i class="far fa-times"></i>}
+        {!navIsActive ? <i className="far fa-bars"></i> : <i className="far fa-times"></i>}
       </div>
-      <nav className={`main-nav ${navIsActive && "active"}`}>
+      <nav className={`main-nav ${navIsActive ? "active" : ''}`}>
         <ul className="nav-list">
           <li>
             <NavLink exact to="/">
