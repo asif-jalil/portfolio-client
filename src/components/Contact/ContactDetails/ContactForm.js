@@ -14,6 +14,7 @@ const ContactForm = () => {
         console.log("error",error.text);
       }
     );
+    e.target.reset();
   }
 
   return (
