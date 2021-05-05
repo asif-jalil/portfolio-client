@@ -1,44 +1,22 @@
 import React, { useEffect, useRef } from "react";
 import { Container, Row } from "react-bootstrap";
 import { Link } from "react-router-dom";
-import blog1 from "../../../assets/image/blog/1.jpg";
-import blog2 from "../../../assets/image/blog/2.jpg";
-import blog3 from "../../../assets/image/blog/3.jpg";
 import "./Blog.css";
 import blogStyle from "./Blog.module.css";
 import BlogItem from "./BlogItem";
 import blogShape from "../../../assets/image/blog/blog-shape.png";
 import Parallax from "parallax-js";
+import blogData from "../../../assets/Data/blogData";
+import { useState } from "react";
 
-const blogList = [
-  {
-    title: "Lorem, ipsum dolor.",
-    excerpt: "Lorem ipsum dolor sit amet consectetur, adipisicing elit. Quas, quibusdam.",
-    tags: ["React", "React Router"],
-    date: "01 Jan 2021",
-    link: "https://facebook.com",
-    img: blog1,
-  },
-  {
-    title: "Lorem, ipsum dolor.",
-    excerpt: "Lorem ipsum dolor sit amet consectetur, adipisicing elit. Quas, quibusdam.",
-    tags: ["CSS"],
-    date: "01 Jan 2021",
-    link: "https://facebook.com",
-    img: blog2,
-  },
-  {
-    title: "Lorem, ipsum dolor.",
-    excerpt: "Lorem ipsum dolor sit amet consectetur, adipisicing elit. Quas, quibusdam.",
-    tags: ["CSS", "Checkbox"],
-    date: "01 Jan 2021",
-    link: "https://facebook.com",
-    img: blog3,
-  },
-];
 
 const Blog = () => {
   const sceneEl = useRef(null);
+  const [blogList, setBlogList] = useState([])
+
+  useEffect(()=>{
+    setBlogList(blogData.reverse().slice(0,3))
+  },[])
 
   useEffect(() => {
     const parallaxInstance = new Parallax(sceneEl.current, {

@@ -12,17 +12,17 @@ const BlogItem = ({ blog }) => {
               tags.map(tag=> <span>{tag}</span>)
             }
           </div>
-          <a href={link}>
+          <a href={link} target="_blank" rel="noreferrer">
             <img src={img} className="card-img-top" alt="..." />
           </a>
         </div>
         <Card.Body>
           <span className="date">{date}</span>
           <h4 className="title">
-            <a href={link}>{title}</a>
+            <a href={link} target="_blank" rel="noreferrer">{title}</a>
           </h4>
           <p className="excerpt">{excerpt}</p>
-          <a href={link} className="button main-btn">
+          <a href={link} target="_blank" rel="noreferrer" className="button main-btn">
             Read More <i className="far fa-angle-right"></i>
           </a>
         </Card.Body>
