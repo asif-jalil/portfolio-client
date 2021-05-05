@@ -7,10 +7,12 @@ import Blog from './components/Blog/Blog/Blog';
 import Social from './components/Social/Social';
 import Work from './components/Work/Work/Work';
 import Contact from './components/Contact/Contact/Contact';
+import ScrollToTop from './ScrollToTop';
 
 function App() {
   return (
     <Router>
+      <ScrollToTop />
       <Sidebar></Sidebar>
       <Social></Social>
       <Switch>
