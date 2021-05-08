@@ -1,8 +1,8 @@
 import React from "react";
 import { Card, Col } from "react-bootstrap";
 
-const BlogItem = ({ blog }) => {
-  const { title, excerpt, tags, date, link, img } = blog;
+const BlogItem = (props) => {
+  const { title, excerpt, tags, date, link, img } = props?.blog;
   return (
     <Col lg={4} md={6}>
       <Card className="blog-item shadow border-0">

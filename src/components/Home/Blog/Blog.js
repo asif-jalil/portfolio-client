@@ -9,14 +9,13 @@ import Parallax from "parallax-js";
 import blogData from "../../../assets/Data/blogData";
 import { useState } from "react";
 
-
 const Blog = () => {
   const sceneEl = useRef(null);
-  const [blogList, setBlogList] = useState([])
+  const [blogList, setBlogList] = useState([]);
 
-  useEffect(()=>{
-    setBlogList(blogData.reverse().slice(0,3))
-  },[])
+  useEffect(() => {
+    setBlogList(blogData.slice(0, 3));
+  }, []);
 
   useEffect(() => {
     const parallaxInstance = new Parallax(sceneEl.current, {
@@ -42,8 +41,8 @@ const Blog = () => {
         </div>
         <div className="blog-wrapper">
           <Row>
-            {blogList.map((blog, idx) => (
-              <BlogItem key={idx} blog={blog}></BlogItem>
+            {blogList.map((blog, index) => (
+              <BlogItem key={index} blog={blog}></BlogItem>
             ))}
           </Row>
           <div className="text-center mt-5">

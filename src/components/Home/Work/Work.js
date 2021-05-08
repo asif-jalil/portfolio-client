@@ -70,8 +70,8 @@ const Work = () => {
           <h5>Portfolio</h5>
           <h3>Some of my recent projects</h3>
         </div>
-        {workList.map((work, idx) => (
-          <WorkItem key={idx} work={work}></WorkItem>
+        {workList.map((work, index) => (
+          <WorkItem key={index} work={work}></WorkItem>
         ))}
         <div className="text-center mt-5">
             <Link to="/work" className="button main-btn-alt main-btn-lg">See All Projects</Link>

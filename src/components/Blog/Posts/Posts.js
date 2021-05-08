@@ -6,19 +6,19 @@ import blogData from "../../../assets/Data/blogData";
 import SinglePost from "./SinglePost";
 
 const Posts = () => {
-  const [blogList, setBlogList] = useState([])
+  const [blogList, setBlogList] = useState([]);
 
-  useEffect(()=>{
-    setBlogList(blogData.reverse())
-  },[])
+  useEffect(() => {
+    setBlogList(blogData);
+  }, []);
 
   return (
     <section className="content">
       <Container>
         <div className="blog-wrapper">
           <Row>
-            {blogList.map((post, idx) => (
-              <SinglePost key={idx} post={post}></SinglePost>
+            {blogList.map((post, index) => (
+              <SinglePost key={index} post={post}></SinglePost>
             ))}
           </Row>
         </div>
