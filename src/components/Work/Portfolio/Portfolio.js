@@ -5,6 +5,7 @@ import work2 from "../../../assets/image/work/2.jpg";
 import work3 from "../../../assets/image/work/3.jpg";
 import work4 from "../../../assets/image/work/4.jpg";
 import work5 from "../../../assets/image/work/5.jpg";
+import { Content } from '../../Styles/Style';
 import PortfolioItem from './PortfolioItem';
 
 
@@ -63,13 +64,13 @@ const portfolioList = [
 
 const Portfolio = () => {
   return (
-    <section className="content">
+    <Content className="sec-pad-top-sm sec-pad-bottom-sm">
       <Container>
         {portfolioList.map((work, idx) => (
           <PortfolioItem key={idx} work={work}></PortfolioItem>
         ))}
       </Container>
-    </section>
+    </Content>
   );
 };
 

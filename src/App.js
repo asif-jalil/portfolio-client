@@ -1,12 +1,13 @@
 import 'bootstrap/dist/css/bootstrap.min.css';
+import { BrowserRouter as Router, Route, Switch } from "react-router-dom";
 import "./App.css";
-import { BrowserRouter as Router, Switch, Route } from "react-router-dom";
+import About from './components/About/About/About';
+import Blog from './components/Blog/Blog/Blog';
+import Contact from './components/Contact/Contact/Contact';
 import Home from "./components/Home/Home/Home";
 import Sidebar from './components/Sidebar/Sidebar';
-import Blog from './components/Blog/Blog/Blog';
 import Social from './components/Social/Social';
 import Work from './components/Work/Work/Work';
-import Contact from './components/Contact/Contact/Contact';
 import ScrollToTop from './ScrollToTop';
 
 function App() {
@@ -24,6 +25,9 @@ function App() {
         </Route>
         <Route path="/work">
           <Work></Work>
+        </Route>
+        <Route path="/about">
+          <About></About>
         </Route>
         <Route path="/contact">
           <Contact></Contact>
