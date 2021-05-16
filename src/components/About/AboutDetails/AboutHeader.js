@@ -17,7 +17,6 @@ const AboutHeader = () => {
                      thumbnail={ asif}
                      image={asifLg}
                   />
-                  {/* <img src={asif} alt="pro-pic" /> */}
                </div>
 
                <div className="about-intro-content">

@@ -62,7 +62,7 @@
    -o-border-radius: 50%;
    margin-top: -150px;
    margin-bottom: 10px;
-   /* overflow: hidden; */
+   position: relative;
 }
 
 .profile-pic .image-box img:not(.close-btn) {
