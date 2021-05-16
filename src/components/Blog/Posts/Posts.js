@@ -16,8 +16,8 @@ const Posts = () => {
          <Container>
             <div className="blog-wrapper">
                <Row>
-                  {blogList.map((post, index) => (
-                     <SinglePost key={index} post={post}></SinglePost>
+                  {blogList.map((post) => (
+                     <SinglePost key={post.id} post={post}></SinglePost>
                   ))}
                </Row>
             </div>

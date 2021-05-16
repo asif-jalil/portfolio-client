@@ -11,6 +11,7 @@ import PortfolioItem from './PortfolioItem';
 
 const portfolioList = [
   {
+    id: 1,
     name: "Nouka Baich Website",
     description: "A single page application where user can hire their desired boat. And users can pay with stripe.",
     features: ["Users can payment with Stripe", "Admin can update Booking status", "Review system integrated", "Separate User and admin panel"],
@@ -21,6 +22,7 @@ const portfolioList = [
     scrollTime: 5,
   },
   {
+    id: 2,
     name: "Kena Kata Ecommerce Website",
     description: "An ecommerce application where user can buy products. A dashboard is added for maintenance and it is fully responsive for all devices.",
     features: ["Check Out", "Product management", "order history"],
@@ -31,6 +33,7 @@ const portfolioList = [
     scrollTime: 0.5,
   },
   {
+    id: 3,
     name: "Daktar Bari Clinic Website",
     description: "A single page application for clinic where patient can make appointment with doctor. It is fully responsive for all devices.",
     features: ["Appointment with date and time", "Appointment management", "Doctor Management"],
@@ -41,6 +44,7 @@ const portfolioList = [
     scrollTime: 6,
   },
   {
+    id: 4,
     name: "Book Stylist HTML Template",
     description: "Book stylist is a barber shop html template. Cart, Booking, profile pages are included.",
     features: ['Cart Design', "Login Registration Page Design", "Booking Page Design"],
@@ -51,6 +55,7 @@ const portfolioList = [
     scrollTime: 6,
   },
   {
+    id: 5,
     name: "Admin Dashboard HTML Template",
     description: "This is a admin dashboard template. It can be used for any website.",
     features: ['Data Table', "Form Design", "Form Elements", "Widgets"],
@@ -66,8 +71,8 @@ const Portfolio = () => {
   return (
     <Content className="sec-pad-top-sm sec-pad-bottom-sm">
       <Container>
-        {portfolioList.map((work, idx) => (
-          <PortfolioItem key={idx} work={work}></PortfolioItem>
+        {portfolioList.map((work) => (
+          <PortfolioItem key={work.id} work={work}></PortfolioItem>
         ))}
       </Container>
     </Content>

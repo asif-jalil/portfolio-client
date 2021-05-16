@@ -12,14 +12,14 @@ const SingleWork = ({ work }) => {
             {start} - {end}
          </span>
          {responsibility && (
-            <p className="mb-0">
-               Responsibility:
+            <>
+               <p className="mb-0">Responsibility:</p>
                <ul>
-                  {responsibility.map((item) => (
-                     <li>{item}</li>
+                  {responsibility.map((item, index) => (
+                     <li key={index}>{item}</li>
                   ))}
                </ul>
-            </p>
+            </>
          )}
          <p>
             <a href={website} target="_blank" rel="noreferrer">

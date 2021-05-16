@@ -1,7 +1,7 @@
 import React, { useEffect, useState } from "react";
 import { Col, Container, Row } from "react-bootstrap";
 import educationData from "../../../assets/Data/education";
-import workData from "../../../assets/Data/work";
+import workData from "../../../assets/Data/workexp";
 import { AboutBlock, TreeBlock } from "../../Styles/Style";
 import SingleDegree from "./SingleDegree";
 import SingleWork from "./SingleWork";
@@ -24,7 +24,7 @@ const Background = () => {
                      <h4>Education</h4>
                      <TreeBlock>
                         {education.map((edu) => (
-                           <SingleDegree edu={edu} />
+                           <SingleDegree key={edu.id} edu={edu} />
                         ))}
                      </TreeBlock>
                   </AboutBlock>
@@ -34,7 +34,7 @@ const Background = () => {
                      <h4>Work Experience</h4>
                      <TreeBlock>
                         {
-                           works.map(work=><SingleWork work={work} />)
+                           works.map(work=><SingleWork key={work.id} work={work} />)
                         }
                      </TreeBlock>
                   </AboutBlock>

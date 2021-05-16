@@ -10,9 +10,9 @@ const AboutHeader = () => {
    return (
       <section className="about-header">
          <Container>
-            <div class="about-banner"></div>
-            <div class="about-intro">
-               <div class="profile-pic">
+            <div className="about-banner"></div>
+            <div className="about-intro">
+               <div className="profile-pic">
                   <ReactFancyBox
                      thumbnail={ asif}
                      image={asifLg}
@@ -20,7 +20,7 @@ const AboutHeader = () => {
                   {/* <img src={asif} alt="pro-pic" /> */}
                </div>
 
-               <div class="about-intro-content">
+               <div className="about-intro-content">
                   <h3>Asif Jalil</h3>
                   <span>MERN Stack Developer | Web Designer</span>
                </div>

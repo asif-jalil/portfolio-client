@@ -19,14 +19,14 @@ const PortfolioItem = ({ work }) => {
             <div className="feature">
               <h5>Features</h5>
               <ul className="feature-list">
-                {features?.map((feature) => (
-                  <li>{feature}</li>
+                {features?.map((feature, index) => (
+                  <li key={index}>{feature}</li>
                 ))}
               </ul>
             </div>
             <div className="technology">
-              {technologies?.map((tech) => (
-                <span>{tech}</span>
+              {technologies?.map((tech, index) => (
+                <span key={index}>{tech}</span>
               ))}
             </div>
             <div className="work-link">

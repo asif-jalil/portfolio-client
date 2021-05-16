@@ -1,8 +1,6 @@
-import React from "react";
-import "./Sidebar.css";
+import React, { useEffect, useState } from "react";
 import { Link, NavLink } from "react-router-dom";
-import { useState } from "react";
-import { useEffect } from "react";
+import "./Sidebar.css";
 
 const Sidebar = () => {
   const [navIsActive, setNavIsActive] = useState(false);
@@ -26,7 +24,7 @@ const Sidebar = () => {
   return (
     <header className={`sidebar ${headerIsActive ? "active" : ''}`}>
       <div className="logo">
-        <Link exact to="/">
+        <Link exact="true" to="/">
           A
         </Link>
       </div>

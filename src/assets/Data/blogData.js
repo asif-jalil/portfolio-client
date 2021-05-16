@@ -4,6 +4,7 @@ import blog3 from "../image/blog/3.jpg";
 
 const blogData = [
   {
+    id: 1,
     title: "10 Things You Should Know About Javascript String",
     excerpt: "Today we are going to discuss10 most important things about javascript string.",
     tags: ["Javascript", "String"],
@@ -12,6 +13,7 @@ const blogData = [
     img: blog1,
   },
   {
+    id: 2,
     title: "Lorem, ipsum dolor.",
     excerpt: "Lorem ipsum dolor sit amet consectetur, adipisicing elit. Quas, quibusdam.",
     tags: ["CSS"],
@@ -20,6 +22,7 @@ const blogData = [
     img: blog2,
   },
   {
+    id: 3,
     title: "Lorem, ipsum dolor.",
     excerpt: "Lorem ipsum dolor sit amet consectetur, adipisicing elit. Quas, quibusdam.",
     tags: ["CSS", "Checkbox"],
@@ -28,6 +31,7 @@ const blogData = [
     img: blog3,
   },
   {
+    id: 4,
     title: "Lorem, ipsum dolor.",
     excerpt: "Lorem ipsum dolor sit amet consectetur, adipisicing elit. Quas, quibusdam.",
     tags: ["CSS"],
@@ -36,6 +40,7 @@ const blogData = [
     img: blog2,
   },
   {
+    id: 5,
     title: "Lorem, ipsum dolor.",
     excerpt: "Lorem ipsum dolor sit amet consectetur, adipisicing elit. Quas, quibusdam.",
     tags: ["CSS", "Checkbox"],

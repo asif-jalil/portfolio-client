@@ -1,5 +1,6 @@
-const work = [
+const workexp = [
    {
+      id: 1,
       position: "Web Designer",
       company: "VoicePro LLC",
       start: "Nov 2020",
@@ -14,6 +15,7 @@ const work = [
       ],
    },
    {
+      id: 2,
       position: "Trainer (Web Design)",
       company: "ABC It Park",
       start: "Sep 2020",
@@ -21,6 +23,7 @@ const work = [
       website: "https://abcitpark.com/",
    },
    {
+      id: 3,
       position: "Web Designer",
       company: "A Local Team",
       start: "Mar 2020",
@@ -33,6 +36,7 @@ const work = [
       ],
    },
    {
+      id: 4,
       position: "Web Designer (Intern)",
       company: "Jessore IT",
       start: "Feb 2020",
@@ -45,4 +49,4 @@ const work = [
    },
 ];
 
-export default work;
+export default workexp;

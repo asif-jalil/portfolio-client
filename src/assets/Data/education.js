@@ -1,5 +1,6 @@
 const education = [
    {
+      id: 1,
       degree: "MSc",
       subject: "Physics",
       institute: "Jessore University of Science & Technology",
@@ -7,6 +8,7 @@ const education = [
       passed: "",
    },
    {
+      id: 2,
       degree: "BSc",
       subject: "Physics",
       institute: "Jessore University of Science & Technology",
@@ -14,6 +16,7 @@ const education = [
       passed: "2019",
    },
    {
+      id: 3,
       degree: "HSC",
       subject: "Science",
       institute: "Cantonment Collage Jessore",
@@ -21,6 +24,7 @@ const education = [
       passed: "2013",
    },
    {
+      id: 4,
       degree: "SSC",
       subject: "Science",
       institute: "Kala Kakoli High School, Kushtia",

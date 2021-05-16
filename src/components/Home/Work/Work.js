@@ -1,20 +1,19 @@
-import React from "react";
+import Parallax from "parallax-js";
+import React, { useEffect, useRef } from "react";
 import { Container } from "react-bootstrap";
 import { Link } from "react-router-dom";
 import work1 from "../../../assets/image/work/1.jpg";
 import work2 from "../../../assets/image/work/2.jpg";
 import work3 from "../../../assets/image/work/3.jpg";
+import workShape from "../../../assets/image/work/work-bg2.svg";
 import "./Work.css";
 import workStyle from "./Work.module.css";
 import WorkItem from "./WorkItem";
-import Parallax from "parallax-js";
-import { useRef } from "react";
-import { useEffect } from "react";
-import workShape from "../../../assets/image/work/work-bg2.svg";
 
 
 const workList = [
   {
+    id: 1,
     name: "Nouka Baich Website",
     description: "A single page application where user can hire their desired boat. And users can pay with stripe.",
     features: ["Users can payment with Stripe", "Admin can update Booking status", "Review system integrated", "Separate User and admin panel"],
@@ -25,6 +24,7 @@ const workList = [
     scrollTime: 5,
   },
   {
+    id: 2,
     name: "Kena Kata Ecommerce Website",
     description: "An ecommerce application where user can buy products. A dashboard is added for maintenance and it is fully responsive for all devices.",
     features: ["Check Out", "Product management", "order history"],
@@ -35,6 +35,7 @@ const workList = [
     scrollTime: 0.5,
   },
   {
+    id: 3,
     name: "Daktar Bari Clinic Website",
     description: "A single page application for clinic where patient can make appointment with doctor. It is fully responsive for all devices.",
     features: ["Appointment with date and time", "Appointment management", "Doctor Management"],
@@ -70,8 +71,8 @@ const Work = () => {
           <h5>Portfolio</h5>
           <h3>Some of my recent projects</h3>
         </div>
-        {workList.map((work, index) => (
-          <WorkItem key={index} work={work}></WorkItem>
+        {workList.map((work) => (
+          <WorkItem key={work.id} work={work}></WorkItem>
         ))}
         <div className="text-center mt-5">
             <Link to="/work" className="button main-btn-alt main-btn-lg">See All Projects</Link>

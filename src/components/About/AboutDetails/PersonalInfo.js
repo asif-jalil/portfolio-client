@@ -30,7 +30,7 @@ const PersonalInfo = () => {
                   <AboutBlock>
                      <h4>My Info</h4>
                      {myInfo.map((info) => (
-                        <SingleInfo title={info.title} detail={info.detail} />
+                        <SingleInfo key={info.id} title={info.title} detail={info.detail} />
                      ))}
                   </AboutBlock>
                </Col>
@@ -56,7 +56,7 @@ const PersonalInfo = () => {
                      <h4>Skill</h4>
                      <div className="d-flex flex-wrap">
                         {skills.map((skill) => (
-                           <SingleSkill title={skill.name} icon={skill.icon} />
+                           <SingleSkill key={skill.id} title={skill.name} icon={skill.icon} />
                         ))}
                      </div>
                   </AboutBlock>
@@ -67,6 +67,7 @@ const PersonalInfo = () => {
                      <div className="mb-4">
                         {language.map((info) => (
                            <SingleInfo
+                              key={info.id}
                               title={info.title}
                               detail={info.detail}
                            />
@@ -77,6 +78,7 @@ const PersonalInfo = () => {
                      <div className="d-flex flex-wrap">
                         {interests.map((interest) => (
                            <SingleInterest
+                              key={interest.id}
                               title={interest.title}
                               icon={interest.icon}
                            />
