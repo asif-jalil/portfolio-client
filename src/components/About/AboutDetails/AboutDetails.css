@@ -130,3 +130,47 @@
    color: #000;
    cursor: pointer;
 }
+
+@media (min-width: 992px) and (max-width: 1199px) {
+   .about-single-icon {
+      margin-right: 0;
+      margin-left: 0;
+      width: 20%;
+   }
+}
+
+@media (max-width: 767px) {
+   .about-banner {
+      height: 120px;
+   }
+
+   .about-intro-content h3 {
+      font-size: 32px;
+   }
+
+   .profile-pic {
+      width: 125px;
+      height: 125px;
+      margin-top: -90px;
+   }
+
+   .about-intro-content span {
+      font-size: 16px;
+   }
+}
+
+@media (min-width: 575px) and (max-width: 767px) {
+   .about-single-icon {
+      margin-right: 0;
+      margin-left: 0;
+      width: 20%;
+   }
+}
+
+@media (max-width: 575px) {
+   .about-single-icon {
+      margin-right: 0;
+      margin-left: 0;
+      width: 33.33%;
+   }
+}
