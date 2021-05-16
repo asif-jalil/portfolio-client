@@ -65,12 +65,22 @@
    /* overflow: hidden; */
 }
 
+.profile-pic .image-box img:not(.close-btn) {
+   width: auto;
+   border-radius: 0;
+   -webkit-border-radius: 0;
+   -moz-border-radius: 0;
+   -ms-border-radius: 0;
+   -o-border-radius: 0;
+}
+
 .profile-pic img {
    width: 100%;
    height: 100%;
    object-fit: cover;
    object-position: center;
    border-radius: 50%;
+   cursor: pointer;
 }
 
 .about-intro-content {
@@ -91,23 +101,19 @@
 }
 
 .about-single-icon {
-   margin-right: 10px;
-   margin-left: 10px;
+   margin-right: 13px;
+   margin-left: 13px;
    margin-bottom: 10px;
    text-align: center;
 }
-
-/* .about-single-icon:first-child {
-   margin-left: 0;
-} */
 
 .about-single-icon:last-child {
    margin-right: 0;
 }
 
 .about-single-icon img {
-   max-width: 30px;
-   max-height: 30px;
+   max-width: 35px;
+   max-height: 35px;
    height: 100%;
    margin-bottom: 5px;
 }

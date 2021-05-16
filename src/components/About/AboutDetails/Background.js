@@ -1,11 +1,45 @@
-import React from 'react';
-import { Container } from 'react-bootstrap';
+import React, { useEffect, useState } from "react";
+import { Col, Container, Row } from "react-bootstrap";
+import educationData from "../../../assets/Data/education";
+import workData from "../../../assets/Data/work";
+import { AboutBlock, TreeBlock } from "../../Styles/Style";
+import SingleDegree from "./SingleDegree";
+import SingleWork from "./SingleWork";
 
 const Background = () => {
+   const [education, setEducation] = useState([]);
+   const [works, setWorks] = useState([]);
+
+   useEffect(() => {
+      setEducation(educationData);
+      setWorks(workData);
+   }, []);
+
    return (
       <div className="sec-pad-bottom">
          <Container>
-            <h3>hello</h3>
+            <Row>
+               <Col lg={6}>
+                  <AboutBlock>
+                     <h4>Education</h4>
+                     <TreeBlock>
+                        {education.map((edu) => (
+                           <SingleDegree edu={edu} />
+                        ))}
+                     </TreeBlock>
+                  </AboutBlock>
+               </Col>
+               <Col lg={6}>
+                  <AboutBlock>
+                     <h4>Work Experience</h4>
+                     <TreeBlock>
+                        {
+                           works.map(work=><SingleWork work={work} />)
+                        }
+                     </TreeBlock>
+                  </AboutBlock>
+               </Col>
+            </Row>
          </Container>
       </div>
    );

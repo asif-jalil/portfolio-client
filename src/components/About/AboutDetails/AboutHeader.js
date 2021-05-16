@@ -1,5 +1,8 @@
 import React from "react";
 import { Container } from "react-bootstrap";
+import ReactFancyBox from "react-fancybox";
+import "react-fancybox/lib/fancybox.css";
+import asifLg from "../../../assets/image/asif-lg.jpg";
 import asif from "../../../assets/image/asif.jpg";
 import "./AboutDetails.css";
 
@@ -10,7 +13,11 @@ const AboutHeader = () => {
             <div class="about-banner"></div>
             <div class="about-intro">
                <div class="profile-pic">
-                  <img src={ asif } alt="pro-pic" />
+                  <ReactFancyBox
+                     thumbnail={ asif}
+                     image={asifLg}
+                  />
+                  {/* <img src={asif} alt="pro-pic" /> */}
                </div>
 
                <div class="about-intro-content">
