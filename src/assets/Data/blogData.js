@@ -1,6 +1,7 @@
 import blog1 from "../image/blog/1.jpg";
 import blog2 from "../image/blog/2.jpg";
 import blog3 from "../image/blog/3.jpg";
+import blog4 from "../image/blog/4.jpg";
 
 const blogData = [
   {
@@ -14,39 +15,30 @@ const blogData = [
   },
   {
     id: 2,
-    title: "Lorem, ipsum dolor.",
-    excerpt: "Lorem ipsum dolor sit amet consectetur, adipisicing elit. Quas, quibusdam.",
-    tags: ["CSS"],
-    date: "01 Jan 2021",
-    link: "https://facebook.com",
+    title: "Some Basic Concept About React",
+    excerpt: "As a beginner, we have some common questions and sometimes we need to know some basic concepts. In today’s writing,",
+    tags: ["React", "Basic"],
+    date: "07 May 2021",
+    link: "https://asifjalil.medium.com/some-basic-concept-about-react-9ea9df573527",
     img: blog2,
   },
   {
     id: 3,
-    title: "Lorem, ipsum dolor.",
-    excerpt: "Lorem ipsum dolor sit amet consectetur, adipisicing elit. Quas, quibusdam.",
-    tags: ["CSS", "Checkbox"],
-    date: "01 Jan 2021",
-    link: "https://facebook.com",
+    title: "Learn Javascript Data Types",
+    excerpt: "When you start to learn javascript, one term will come in front of you. It’s the data type.",
+    tags: ["Javascript", "Data Types"],
+    date: "07 May 2021",
+    link: "https://asifjalil.medium.com/learn-javascript-data-types-11c6fedcf10",
     img: blog3,
   },
   {
     id: 4,
-    title: "Lorem, ipsum dolor.",
+    title: "10 Important Concept of Javascript — A Beginner Should Know",
     excerpt: "Lorem ipsum dolor sit amet consectetur, adipisicing elit. Quas, quibusdam.",
-    tags: ["CSS"],
-    date: "01 Jan 2021",
-    link: "https://facebook.com",
-    img: blog2,
-  },
-  {
-    id: 5,
-    title: "Lorem, ipsum dolor.",
-    excerpt: "Lorem ipsum dolor sit amet consectetur, adipisicing elit. Quas, quibusdam.",
-    tags: ["CSS", "Checkbox"],
-    date: "01 Jan 2021",
-    link: "https://facebook.com",
-    img: blog3,
+    tags: ["Javascript", "Beginner"],
+    date: "08 May 2021",
+    link: "https://asifjalil.medium.com/10-important-concept-of-javascript-a-beginner-should-know-40613edb3f86",
+    img: blog4,
   },
 ];
 
