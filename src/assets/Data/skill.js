@@ -19,6 +19,10 @@ import react from "../image/skill/reactjs.svg";
 import redux from "../image/skill/redux.svg";
 import sass from "../image/skill/sass.svg";
 import wordpress from "../image/skill/wordpress.svg";
+import webpack from "../image/skill/webpack.svg";
+import babel from "../image/skill/babel.svg";
+import gulp from "../image/skill/gulp.svg";
+import pug from "../image/skill/pug.svg";
 
 const skills = [
    {id: 1, name: "HTML5", icon: html },
@@ -31,17 +35,21 @@ const skills = [
    {id: 8, name: "Node JS", icon: node },
    {id: 9, name: "Express JS", icon: express },
    {id: 10, name: "MongoDB", icon: mongodb },
-   {id: 11, name: "SASS", icon: sass },
-   {id: 12, name: "Material UI", icon: material },
-   {id: 13, name: "jQuery", icon: jquery },
-   {id: 14, name: "WordPress", icon: wordpress },
-   {id: 15, name: "Photoshop", icon: photoshop },
-   {id: 16, name: "XD", icon: xd },
-   {id: 17, name: "Figma", icon: figma },
-   {id: 18, name: "Git", icon: git },
-   {id: 19, name: "Firebase", icon: firebase },
-   {id: 20, name: "Netlify", icon: netlify },
-   {id: 21, name: "Heroku", icon: heroku },
+   {id: 11, name: "PUG", icon: pug },
+   {id: 12, name: "SASS", icon: sass },
+   {id: 13, name: "Material UI", icon: material },
+   {id: 14, name: "jQuery", icon: jquery },
+   {id: 15, name: "WordPress", icon: wordpress },
+   {id: 16, name: "Photoshop", icon: photoshop },
+   {id: 17, name: "XD", icon: xd },
+   {id: 18, name: "Figma", icon: figma },
+   {id: 19, name: "Git", icon: git },
+   {id: 20, name: "Firebase", icon: firebase },
+   {id: 21, name: "Netlify", icon: netlify },
+   {id: 22, name: "Heroku", icon: heroku },
+   {id: 23, name: "Webpack", icon: webpack },
+   {id: 23, name: "Babel", icon: babel },
+   {id: 23, name: "Gulp", icon: gulp },
 ];
  
 export default skills;

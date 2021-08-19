@@ -1,6 +1,19 @@
 const workexp = [
    {
-      id: 1,
+      id: 5,
+      position: "Frontend Developer",
+      company: "TechNext Limited",
+      start: "Aug 2021",
+      end: "Present",
+      website: "https://technext.it/",
+      responsibility: [
+         "Working on React based application",
+         "Making Template for Bootstrap Theme Market",
+         "Making Template for Themewagon Market",
+      ]
+   },
+   {
+      id: 4,
       position: "Web Designer",
       company: "VoicePro LLC",
       start: "Nov 2020",
@@ -15,7 +28,7 @@ const workexp = [
       ],
    },
    {
-      id: 2,
+      id: 3,
       position: "Trainer (Web Design)",
       company: "ABC It Park",
       start: "Sep 2020",
@@ -23,7 +36,7 @@ const workexp = [
       website: "https://abcitpark.com/",
    },
    {
-      id: 3,
+      id: 2,
       position: "Web Designer",
       company: "A Local Team",
       start: "Mar 2020",
@@ -36,7 +49,7 @@ const workexp = [
       ],
    },
    {
-      id: 4,
+      id: 1,
       position: "Web Designer (Intern)",
       company: "Jessore IT",
       start: "Feb 2020",

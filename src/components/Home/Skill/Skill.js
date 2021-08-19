@@ -4,14 +4,14 @@ import bootstrap from "../../../assets/image/skill/bootstrap.svg";
 import css from "../../../assets/image/skill/css.svg";
 import express from "../../../assets/image/skill/expressjs.svg";
 import html from "../../../assets/image/skill/html.svg";
-import jquery from "../../../assets/image/skill/jquery.svg";
 import js from "../../../assets/image/skill/js.svg";
 import material from "../../../assets/image/skill/material-ui.svg";
 import mongodb from "../../../assets/image/skill/mongodb.svg";
 import node from "../../../assets/image/skill/nodejs.svg";
 import react from "../../../assets/image/skill/reactjs.svg";
 import sass from "../../../assets/image/skill/sass.svg";
-import wordpress from "../../../assets/image/skill/wordpress.svg";
+import pug from "../../../assets/image/skill/pug.svg";
+import webpack from "../../../assets/image/skill/webpack.svg";
 import "./Skill.css";
 import SkillItem from "./SkillItem";
 
@@ -24,10 +24,10 @@ const skills = [
   {id: 6, name: "Node JS", icon: node },
   {id: 7, name: "Express JS", icon: express },
   {id: 8, name: "MongoDB", icon: mongodb },
-  {id: 9, name: "SASS", icon: sass },
-  {id: 10, name: "Material UI", icon: material },
-  {id: 11, name: "jQuery", icon: jquery },
-  {id: 12, name: "WordPress", icon: wordpress },
+  {id: 9, name: "Pug", icon: pug },
+  {id: 10, name: "SASS", icon: sass },
+  {id: 11, name: "Material UI", icon: material },
+  {id: 12, name: "Webpack", icon: webpack },
 ];
 
 const Skill = () => {
