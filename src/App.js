@@ -6,10 +6,10 @@ import Social from "./components/Social/Social";
 import ScrollToTop from "./ScrollToTop";
 const Home = React.lazy(() => import("./components/Home/Home/Home"));
 const Sidebar = React.lazy(() => import("./components/Sidebar/Sidebar"));
-const About = React.lazy(() => import(/* webpackPrefetch: true */ "./components/About/About/About"));
-const Contact = React.lazy(() => import(/* webpackPrefetch: true */ "./components/Contact/Contact/Contact"));
-const Blog = React.lazy(() => import(/* webpackPrefetch: true */ "./components/Blog/Blog/Blog"));
-const Work = React.lazy(() => import(/* webpackPrefetch: true */ "./components/Work/Work/Work"));
+const About = React.lazy(() => import("./components/About/About/About"));
+const Contact = React.lazy(() => import("./components/Contact/Contact/Contact"));
+const Blog = React.lazy(() => import("./components/Blog/Blog/Blog"));
+const Work = React.lazy(() => import("./components/Work/Work/Work"));
 
 function App() {
   return (
