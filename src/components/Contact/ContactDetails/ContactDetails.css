@@ -85,3 +85,9 @@
    color: #fff;
    border-color: #f73859;
 }
+
+@media (max-width: 767px) {
+   .contact-form {
+      margin-bottom: 30px;
+   }
+}

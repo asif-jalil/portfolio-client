@@ -14,6 +14,7 @@ import pug from "../../../assets/image/skill/pug.svg";
 import webpack from "../../../assets/image/skill/webpack.svg";
 import "./Skill.css";
 import SkillItem from "./SkillItem";
+import { Link } from "react-router-dom";
 
 const skills = [
   {id: 1, name: "HTML", icon: html },
@@ -44,6 +45,11 @@ const Skill = () => {
               <SkillItem key={skill.id} skill={skill}></SkillItem>
             ))}
           </Row>
+        </div>
+        <div className="text-center mt-5">
+          <Link to="/about" className="button main-btn-alt main-btn-lg">
+            See More
+          </Link>
         </div>
       </Container>
     </section>

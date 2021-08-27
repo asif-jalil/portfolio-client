@@ -12,6 +12,7 @@ const blogData = [
     date: "05 May 2021",
     link: "https://asifjalil.medium.com/10-things-you-should-know-about-javascript-string-567a15e4b19",
     img: blog1,
+    featured: true
   },
   {
     id: 2,
@@ -21,6 +22,7 @@ const blogData = [
     date: "07 May 2021",
     link: "https://asifjalil.medium.com/some-basic-concept-about-react-9ea9df573527",
     img: blog2,
+    featured: true
   },
   {
     id: 3,
@@ -30,6 +32,7 @@ const blogData = [
     date: "07 May 2021",
     link: "https://asifjalil.medium.com/learn-javascript-data-types-11c6fedcf10",
     img: blog3,
+    featured: true
   },
   {
     id: 4,
@@ -39,6 +42,7 @@ const blogData = [
     date: "08 May 2021",
     link: "https://asifjalil.medium.com/10-important-concept-of-javascript-a-beginner-should-know-40613edb3f86",
     img: blog4,
+    featured: false
   },
 ];
 

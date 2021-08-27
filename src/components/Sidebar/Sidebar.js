@@ -10,6 +10,14 @@ const Sidebar = () => {
     setNavIsActive(!navIsActive);
   };
 
+  document.addEventListener('click', event => {
+    setNavIsActive(false);
+  })
+
+  const handleClickPrevent = (event) => {
+    event.stopPropagation()
+  }
+
   useEffect(() => {
     window.addEventListener("scroll", () => {
       let position = window.pageYOffset;
@@ -22,8 +30,8 @@ const Sidebar = () => {
   }, []);
 
   return (
-    <header className={`sidebar ${headerIsActive ? "active" : ''}`}>
-      <div className="logo">
+    <header onClick={handleClickPrevent} className={`sidebar ${headerIsActive ? "active" : ''}`}>
+      <div className={`logo ${navIsActive ? "active" : ''}`}>
         <Link exact="true" to="/">
           A
         </Link>

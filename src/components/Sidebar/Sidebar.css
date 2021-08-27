@@ -142,6 +142,11 @@
     height: 70px;
     width: 80px;
     line-height: 70px;
+    transition: width 0.3s linear;
+  }
+
+  .logo.active {
+    width: 90px;
   }
 
   .menu-toggle {
@@ -182,6 +187,11 @@
     width: 70px;
     height: 60px;
     line-height: 60px;
+    transition: width 0.3s linear;
+  }
+
+  .logo.active {
+    width: 90px;
   }
 
   .menu-toggle {
@@ -192,8 +202,8 @@
   }
 
   .main-nav {
-    left: -80px;
-    width: 70px;
+    left: -100px;
+    width: 90px;
   }
 
   .nav-list {
