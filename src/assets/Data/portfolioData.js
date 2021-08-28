@@ -15,7 +15,8 @@ const portfolioData = [
     live: "https://noukabaich.netlify.app/",
     img: work1,
     scrollTime: 5,
-    featured: true
+    featured: true,
+    filter: ["reactapp", "node"]
   },
   {
     id: 2,
@@ -27,7 +28,8 @@ const portfolioData = [
     live: "https://kenakata.netlify.app/",
     img: work2,
     scrollTime: 0.5,
-    featured: true
+    featured: true,
+    filter: ["reactapp", "node"]
   },
   {
     id: 3,
@@ -39,7 +41,8 @@ const portfolioData = [
     live: "https://daktarbari.netlify.app/",
     img: work3,
     scrollTime: 6,
-    featured: true
+    featured: true,
+    filter: ["reactapp", "node"]
   },
   {
     id: 4,
@@ -51,7 +54,8 @@ const portfolioData = [
     live: "https://asif-jalil.github.io/book-stylist/",
     img: work4,
     scrollTime: 6,
-    featured: false
+    featured: false,
+    filter: ["htmltemplate"]
   },
   {
     id: 5,
@@ -63,7 +67,60 @@ const portfolioData = [
     live: "https://asif-jalil.github.io/admin-dashboard/",
     img: work5,
     scrollTime: 1.2,
-    featured: false
+    featured: false,
+    filter: ["htmltemplate"]
+  },
+  {
+    id: 6,
+    name: "Admin Dashboard HTML Template",
+    description: "This is a admin dashboard template. It can be used for any website.",
+    features: ['Data Table', "Form Design", "Form Elements", "Widgets"],
+    technologies: ["HTML", "CSS", "Bootstrap", "jQuery"],
+    github: "https://github.com/asif-jalil/admin-dashboard",
+    live: "https://asif-jalil.github.io/admin-dashboard/",
+    img: work5,
+    scrollTime: 1.2,
+    featured: false,
+    filter: ["htmltemplate"]
+  },
+  {
+    id: 7,
+    name: "Admin Dashboard HTML Template",
+    description: "This is a admin dashboard template. It can be used for any website.",
+    features: ['Data Table', "Form Design", "Form Elements", "Widgets"],
+    technologies: ["HTML", "CSS", "Bootstrap", "jQuery"],
+    github: "https://github.com/asif-jalil/admin-dashboard",
+    live: "https://asif-jalil.github.io/admin-dashboard/",
+    img: work5,
+    scrollTime: 1.2,
+    featured: false,
+    filter: ["htmltemplate"]
+  },
+  {
+    id: 8,
+    name: "Admin Dashboard HTML Template",
+    description: "This is a admin dashboard template. It can be used for any website.",
+    features: ['Data Table', "Form Design", "Form Elements", "Widgets"],
+    technologies: ["HTML", "CSS", "Bootstrap", "jQuery"],
+    github: "https://github.com/asif-jalil/admin-dashboard",
+    live: "https://asif-jalil.github.io/admin-dashboard/",
+    img: work5,
+    scrollTime: 1.2,
+    featured: false,
+    filter: ["htmltemplate"]
+  },
+  {
+    id: 9,
+    name: "Admin Dashboard HTML Template",
+    description: "This is a admin dashboard template. It can be used for any website.",
+    features: ['Data Table', "Form Design", "Form Elements", "Widgets"],
+    technologies: ["HTML", "CSS", "Bootstrap", "jQuery"],
+    github: "https://github.com/asif-jalil/admin-dashboard",
+    live: "https://asif-jalil.github.io/admin-dashboard/",
+    img: work5,
+    scrollTime: 1.2,
+    featured: false,
+    filter: ["htmltemplate"]
   },
 ];
 

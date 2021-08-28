@@ -1,3 +1,51 @@
+.portfolio-filter-wrapper {
+  background: linear-gradient(to right, #dc3545, #dccf35);
+  padding: 15px 30px;
+  height: 60px;
+  border-radius: 30px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 70px;
+  position: sticky;
+  top: 0;
+  z-index: 99;
+  box-shadow: 0 2px 5px 0 rgba(0, 0, 0, 0.2);
+}
+
+.portfolio-filter {
+  background: #303030;
+  text-align: center;
+  transform: translateY(30px);
+  border-radius: 25px;
+  overflow: hidden;
+  box-shadow: 0 3px 8px 0 rgba(0, 0, 0, 0.3);
+}
+
+.filter-btn {
+  background: #303030;
+  color: #fff;
+  border-radius: 0;
+}
+
+.filter-btn:hover,
+.filter-btn.active {
+  background: #dc3545;
+}
+
+.filter-btn input[type=radio] {
+  appearance: none;
+  display: none;
+}
+
+.filter-btn label {
+  margin-bottom: 0;
+  text-transform: capitalize;
+  display: block;
+  padding: 9px 20px;
+  cursor: pointer;
+}
+
 .work-item {
   margin-bottom: 80px;
 }
@@ -117,10 +165,28 @@
     height: 400px;
   }
 
+  .portfolio-filter-wrapper {
+    top: 70px;
+  }
+
+  .filter-btn label {
+    padding: 9px 15px;
+    font-size: 13px;
+  }
+
 
 }
 
 @media (max-width: 767px) {
+  .portfolio-filter-wrapper {
+    top: 60px;
+  }
+
+  .filter-btn label {
+    padding: 9px 15px;
+    font-size: 13px;
+  }
+
   .work-detail {
     width: calc(100% - 20px);
     margin: 0 auto;
