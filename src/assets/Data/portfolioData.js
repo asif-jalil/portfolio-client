@@ -29,7 +29,7 @@ const portfolioData = [
     img: work2,
     scrollTime: 0.5,
     featured: true,
-    filter: ["reactapp", "node"]
+    filter: ["reactapp", "node", "htmltemplate"]
   },
   {
     id: 3,
@@ -69,59 +69,7 @@ const portfolioData = [
     scrollTime: 1.2,
     featured: false,
     filter: ["htmltemplate"]
-  },
-  {
-    id: 6,
-    name: "Admin Dashboard HTML Template",
-    description: "This is a admin dashboard template. It can be used for any website.",
-    features: ['Data Table', "Form Design", "Form Elements", "Widgets"],
-    technologies: ["HTML", "CSS", "Bootstrap", "jQuery"],
-    github: "https://github.com/asif-jalil/admin-dashboard",
-    live: "https://asif-jalil.github.io/admin-dashboard/",
-    img: work5,
-    scrollTime: 1.2,
-    featured: false,
-    filter: ["htmltemplate"]
-  },
-  {
-    id: 7,
-    name: "Admin Dashboard HTML Template",
-    description: "This is a admin dashboard template. It can be used for any website.",
-    features: ['Data Table', "Form Design", "Form Elements", "Widgets"],
-    technologies: ["HTML", "CSS", "Bootstrap", "jQuery"],
-    github: "https://github.com/asif-jalil/admin-dashboard",
-    live: "https://asif-jalil.github.io/admin-dashboard/",
-    img: work5,
-    scrollTime: 1.2,
-    featured: false,
-    filter: ["htmltemplate"]
-  },
-  {
-    id: 8,
-    name: "Admin Dashboard HTML Template",
-    description: "This is a admin dashboard template. It can be used for any website.",
-    features: ['Data Table', "Form Design", "Form Elements", "Widgets"],
-    technologies: ["HTML", "CSS", "Bootstrap", "jQuery"],
-    github: "https://github.com/asif-jalil/admin-dashboard",
-    live: "https://asif-jalil.github.io/admin-dashboard/",
-    img: work5,
-    scrollTime: 1.2,
-    featured: false,
-    filter: ["htmltemplate"]
-  },
-  {
-    id: 9,
-    name: "Admin Dashboard HTML Template",
-    description: "This is a admin dashboard template. It can be used for any website.",
-    features: ['Data Table', "Form Design", "Form Elements", "Widgets"],
-    technologies: ["HTML", "CSS", "Bootstrap", "jQuery"],
-    github: "https://github.com/asif-jalil/admin-dashboard",
-    live: "https://asif-jalil.github.io/admin-dashboard/",
-    img: work5,
-    scrollTime: 1.2,
-    featured: false,
-    filter: ["htmltemplate"]
-  },
+  }
 ];
 
 export default portfolioData;

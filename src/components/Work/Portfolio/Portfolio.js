@@ -15,6 +15,7 @@ const filter = [
 const Portfolio = () => {
   const [portfolioList, setPortfolioList] = useState([]);
   const [filters, setFilters] = useState(filter);
+  const [filteredList, setFilteredList] = useState([])
   const itemPerPage = 5;
   const [visible, setVisible] = useState({ start: 0, end: itemPerPage });
   const [hideLoadMore, setHideLoadMore] = useState(false);
@@ -23,16 +24,22 @@ const Portfolio = () => {
     setPortfolioList(portfolioData);
   }, []);
 
-  const filteredList = portfolioList.filter((w) => {
-    const category = filters.find((f) => f.isChecked);
-    if (category.label === "all") {
-      return w;
-    } else if (w.filter.includes(category.label.toLowerCase())) {
-      return w;
-    }
-
-    return false;
-  });
+  useEffect(() => {
+    setFilteredList(prev => {
+      let newList = { ...prev };
+      newList = portfolioList.filter((w) => {
+        const category = filters.find((f) => f.isChecked);
+        if (category.label === "all") {
+          return w;
+        } else if (w.filter.includes(category.label.toLowerCase())) {
+          return w;
+        }
+    
+        return false;
+      });
+      return newList;
+    })
+  }, [filters, portfolioList])
 
   const onFilter = (event) => {
     const {
@@ -52,8 +59,6 @@ const Portfolio = () => {
             isChecked: false,
           };
         }
-
-        // return f;
       })
     );
 
@@ -63,7 +68,10 @@ const Portfolio = () => {
       return load;
     });
 
-    setHideLoadMore(false);
+    // setTimeout(() => {
+    //   filteredList.length ? setHideLoadMore(false) : setHideLoadMore(true)
+    // }, 1);
+    setHideLoadMore(false)
   };
 
   const handleLoadMore = () => {
@@ -84,19 +92,17 @@ const Portfolio = () => {
         <div className="portfolio-filter-wrapper">
           <div className="portfolio-filter">
             {filters.map((f) => (
-              <button className={`button filter-btn ${f.isChecked && 'active'}`} key={f.label}>
+              <button className={`button filter-btn ${f.isChecked && "active"}`} key={f.label}>
                 <input id={f.label} type="radio" value={f.label} onChange={onFilter} checked={f.isChecked} />
                 <label htmlFor={f.label}>{f.value}</label>
               </button>
             ))}
           </div>
         </div>
-        {filteredList
-          .slice(visible.start, visible.end)
-          .map((work) => (
-            <PortfolioItem key={work.id} work={work}></PortfolioItem>
-          ))}
-        {!hideLoadMore && (
+        {filteredList.slice(visible.start, visible.end).map((work) => (
+          <PortfolioItem key={work.id} work={work}></PortfolioItem>
+        ))}
+        {filteredList.length && !hideLoadMore && (
           <div className="text-center mt-5">
             <button onClick={handleLoadMore} className="button main-btn-alt main-btn-lg">
               Load More

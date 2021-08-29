@@ -157,6 +157,20 @@
 }
 
 @media (min-width: 768px) and (max-width: 991px) {
+  .portfolio-filter-wrapper {
+    top: 70px;
+    height: 45px;
+  }
+
+  .portfolio-filter {
+    transform: translateY(20px);
+  }
+
+  .filter-btn label {
+    padding: 9px 15px;
+    font-size: 13px;
+  }
+
   .work-detail .feature {
     display: none;
   }
@@ -165,21 +179,17 @@
     height: 400px;
   }
 
-  .portfolio-filter-wrapper {
-    top: 70px;
-  }
-
-  .filter-btn label {
-    padding: 9px 15px;
-    font-size: 13px;
-  }
-
 
 }
 
 @media (max-width: 767px) {
   .portfolio-filter-wrapper {
+    height: 45px;
     top: 60px;
+  }
+
+  .portfolio-filter {
+    transform: translateY(20px);
   }
 
   .filter-btn label {
@@ -195,10 +205,6 @@
     -moz-transform: translateY(-30px);
     -ms-transform: translateY(-30px);
     -o-transform: translateY(-30px);
-  }
-
-  .work-detail .feature {
-    display: none;
   }
 
   .work-img img {
