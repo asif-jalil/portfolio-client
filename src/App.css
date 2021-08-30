@@ -116,6 +116,19 @@ a:active {
    margin-left: 10px;
 }
 
+.icon-btn {
+   width: 25px;
+   height: 25px;
+   border-radius: 50%;
+   line-height: 30px;
+   text-align: center;
+   background: rgba(255, 255, 255, 0.5);
+}
+
+.icon-btn:hover {
+   background: rgba(255, 255, 255, 0.8);
+}
+
 .section-title {
    margin-bottom: 50px;
    text-align: center;

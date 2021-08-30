@@ -16,12 +16,16 @@ const portfolioData = [
     img: work1,
     scrollTime: 5,
     featured: true,
-    filter: ["reactapp", "node"]
+    filter: {
+      reactapp: "React App",
+      node: "Node",
+    },
   },
   {
     id: 2,
     name: "Kena Kata Ecommerce Website",
-    description: "An ecommerce application where user can buy products. A dashboard is added for maintenance and it is fully responsive for all devices.",
+    description:
+      "An ecommerce application where user can buy products. A dashboard is added for maintenance and it is fully responsive for all devices.",
     features: ["Check Out", "Product management", "order history"],
     technologies: ["React JS", "Node JS", "Express JS", "MongoDB", "React Router", "React Bootstrap", "Firebase"],
     github: "https://github.com/asif-jalil/kena-kata-client",
@@ -29,7 +33,11 @@ const portfolioData = [
     img: work2,
     scrollTime: 0.5,
     featured: true,
-    filter: ["reactapp", "node", "htmltemplate"]
+    filter: {
+      reactapp: "React App",
+      node: "Node",
+      htmltemplate: "HTML Template",
+    },
   },
   {
     id: 3,
@@ -42,34 +50,63 @@ const portfolioData = [
     img: work3,
     scrollTime: 6,
     featured: true,
-    filter: ["reactapp", "node"]
+    filter: {
+      reactapp: "React App",
+      node: "Node",
+    },
   },
   {
     id: 4,
     name: "Book Stylist HTML Template",
     description: "Book stylist is a barber shop html template. Cart, Booking, profile pages are included.",
-    features: ['Cart Design', "Login Registration Page Design", "Booking Page Design"],
+    features: ["Cart Design", "Login Registration Page Design", "Booking Page Design"],
     technologies: ["HTML", "CSS", "Bootstrap", "jQuery"],
     github: "https://github.com/asif-jalil/book-stylist",
     live: "https://asif-jalil.github.io/book-stylist/",
     img: work4,
     scrollTime: 6,
     featured: false,
-    filter: ["htmltemplate"]
+    filter: { htmltemplate: "HTML Template" },
   },
   {
     id: 5,
     name: "Admin Dashboard HTML Template",
     description: "This is a admin dashboard template. It can be used for any website.",
-    features: ['Data Table', "Form Design", "Form Elements", "Widgets"],
+    features: ["Data Table", "Form Design", "Form Elements", "Widgets"],
     technologies: ["HTML", "CSS", "Bootstrap", "jQuery"],
     github: "https://github.com/asif-jalil/admin-dashboard",
     live: "https://asif-jalil.github.io/admin-dashboard/",
     img: work5,
     scrollTime: 1.2,
     featured: false,
-    filter: ["htmltemplate"]
-  }
+    filter: { htmltemplate: "HTML Template" },
+  },
+  {
+    id: 6,
+    name: "Admin Dashboard HTML Template",
+    description: "This is a admin dashboard template. It can be used for any website.",
+    features: ["Data Table", "Form Design", "Form Elements", "Widgets"],
+    technologies: ["HTML", "CSS", "Bootstrap", "jQuery"],
+    github: "https://github.com/asif-jalil/admin-dashboard",
+    live: "https://asif-jalil.github.io/admin-dashboard/",
+    img: work5,
+    scrollTime: 1.2,
+    featured: false,
+    filter: { htmltemplate: "HTML Template" },
+  },
+  {
+    id: 7,
+    name: "Admin Dashboard HTML Template",
+    description: "This is a admin dashboard template. It can be used for any website.",
+    features: ["Data Table", "Form Design", "Form Elements", "Widgets"],
+    technologies: ["HTML", "CSS", "Bootstrap", "jQuery"],
+    github: "https://github.com/asif-jalil/admin-dashboard",
+    live: "https://asif-jalil.github.io/admin-dashboard/",
+    img: work5,
+    scrollTime: 1.2,
+    featured: false,
+    filter: { htmltemplate: "HTML Template" },
+  },
 ];
 
 export default portfolioData;
