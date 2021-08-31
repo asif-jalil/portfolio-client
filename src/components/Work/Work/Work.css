@@ -62,18 +62,32 @@
   object-position: bottom;
 }
 
+.pg-accordion-header.expand .icon-btn {
+  transform: rotate(180deg);
+}
+
+.pg-work-item .card-header {
+  background: #dc3545;
+  cursor: pointer;
+  transition: background 0.2s ease-in-out;
+}
+
+.pg-work-item .card-header:hover {
+  background: rgba(220, 53, 70, 0.911);
+}
+
+.pg-work-item .card-header .title {
+  color: #fff;
+  font-size: 22px;
+  font-weight: 700;
+  margin-bottom: 0;
+}
+
 .pg-work-detail {
   /* background: #dc3545; */
   background: linear-gradient(60deg, rgba(220, 53, 69, 1) 0%, rgb(218, 26, 45) 70%);
   padding: 20px;
   border-radius: 0 0 8px 8px;
-}
-
-.pg-work-detail .title {
-  color: #fff;
-  font-size: 22px;
-  font-weight: 700;
-  /* margin-bottom: 20px; */
 }
 
 .pg-work-detail .desc {

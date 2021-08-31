@@ -3,10 +3,14 @@ import work2 from "../image/work/2.jpg";
 import work3 from "../image/work/3.jpg";
 import work4 from "../image/work/4.jpg";
 import work5 from "../image/work/5.jpg";
+import work6 from "../image/work/6.jpg";
+import work7 from "../image/work/7.jpg";
+import work8 from "../image/work/8.jpg";
+import work9 from "../image/work/9.jpg";
 
 const portfolioData = [
   {
-    id: 1,
+    id: 0,
     name: "Nouka Baich Website",
     description: "A single page application where user can hire their desired boat. And users can pay with stripe.",
     features: ["Users can payment with Stripe", "Admin can update Booking status", "Review system integrated", "Separate User and admin panel"],
@@ -22,7 +26,7 @@ const portfolioData = [
     },
   },
   {
-    id: 2,
+    id: 1,
     name: "Kena Kata Ecommerce Website",
     description:
       "An ecommerce application where user can buy products. A dashboard is added for maintenance and it is fully responsive for all devices.",
@@ -36,11 +40,10 @@ const portfolioData = [
     filter: {
       reactapp: "React App",
       node: "Node",
-      htmltemplate: "HTML Template",
     },
   },
   {
-    id: 3,
+    id: 2,
     name: "Daktar Bari Clinic Website",
     description: "A single page application for clinic where patient can make appointment with doctor. It is fully responsive for all devices.",
     features: ["Appointment with date and time", "Appointment management", "Doctor Management"],
@@ -56,7 +59,7 @@ const portfolioData = [
     },
   },
   {
-    id: 4,
+    id: 3,
     name: "Book Stylist HTML Template",
     description: "Book stylist is a barber shop html template. Cart, Booking, profile pages are included.",
     features: ["Cart Design", "Login Registration Page Design", "Booking Page Design"],
@@ -69,7 +72,7 @@ const portfolioData = [
     filter: { htmltemplate: "HTML Template" },
   },
   {
-    id: 5,
+    id: 4,
     name: "Admin Dashboard HTML Template",
     description: "This is a admin dashboard template. It can be used for any website.",
     features: ["Data Table", "Form Design", "Form Elements", "Widgets"],
@@ -80,32 +83,58 @@ const portfolioData = [
     scrollTime: 1.2,
     featured: false,
     filter: { htmltemplate: "HTML Template" },
+  },
+  {
+    id: 5,
+    name: "Vanilla JS Form Validation",
+    description: "A form is validate with JavaScript using RegEx. RegEx is very flexible for validation.",
+    features: ["Validation", "Show Hide Password", "Required Error Message", "Validation Error Message", "Submission Alert Toast"],
+    technologies: ["Javascript", "HTML", "CSS", "Bootstrap"],
+    github: "https://github.com/asif-jalil/vanillajs-formvalidation",
+    live: "https://asif-jalil.github.io/vanillajs-formvalidation/",
+    img: work6,
+    scrollTime: 0.2,
+    featured: false,
+    filter: { jsapp: "Vanilla JS App" },
   },
   {
     id: 6,
-    name: "Admin Dashboard HTML Template",
-    description: "This is a admin dashboard template. It can be used for any website.",
-    features: ["Data Table", "Form Design", "Form Elements", "Widgets"],
-    technologies: ["HTML", "CSS", "Bootstrap", "jQuery"],
-    github: "https://github.com/asif-jalil/admin-dashboard",
-    live: "https://asif-jalil.github.io/admin-dashboard/",
-    img: work5,
-    scrollTime: 1.2,
+    name: "Weather App",
+    description: "Using free API, a weather app is made. Also localhost is used for save weather history.",
+    features: ["Weather of Any City", "Search through city", "Search through country", "History of previous search"],
+    technologies: ["Javascript", "Rest API", "Localhost", "HTML", "CSS"],
+    github: "https://github.com/asif-jalil/weather-app",
+    live: "https://asif-jalil.github.io/weather-app/",
+    img: work7,
+    scrollTime: 0.2,
     featured: false,
-    filter: { htmltemplate: "HTML Template" },
+    filter: { jsapp: "Vanilla JS App" },
   },
   {
     id: 7,
-    name: "Admin Dashboard HTML Template",
-    description: "This is a admin dashboard template. It can be used for any website.",
-    features: ["Data Table", "Form Design", "Form Elements", "Widgets"],
-    technologies: ["HTML", "CSS", "Bootstrap", "jQuery"],
-    github: "https://github.com/asif-jalil/admin-dashboard",
-    live: "https://asif-jalil.github.io/admin-dashboard/",
-    img: work5,
-    scrollTime: 1.2,
+    name: "Sticky Note",
+    description: "A TODO application to take notes. CRUD is applied here using localhost. There is also used moment js for creation time.",
+    features: ["Create New Note", "Edit Existing Note", "Delete Note", "Mark as read", "Search note", "Search matched letter colorize", "Time of creation"],
+    technologies: ["Javascript", "Localhost", "HTML", "CSS"],
+    github: "https://github.com/asif-jalil/sticky-note",
+    live: "https://asif-jalil.github.io/sticky-note/",
+    img: work8,
+    scrollTime: 0.2,
     featured: false,
-    filter: { htmltemplate: "HTML Template" },
+    filter: { jsapp: "Vanilla JS App" },
+  },
+  {
+    id: 8,
+    name: "Digital Clock",
+    description: "Simple digital clock using Javascript and HTML CSS",
+    features: ["Show time", "Show Date", "24 hour clock"],
+    technologies: ["Javascript", "HTML", "CSS"],
+    github: "https://github.com/asif-jalil/vanila-js-digital-clock",
+    live: "https://asif-jalil.github.io/vanila-js-digital-clock/",
+    img: work9,
+    scrollTime: 0.2,
+    featured: false,
+    filter: { jsapp: "Vanilla JS App" },
   },
 ];
 

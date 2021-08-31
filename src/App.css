@@ -117,16 +117,18 @@ a:active {
 }
 
 .icon-btn {
-   width: 25px;
-   height: 25px;
+   width: 35px;
+   height: 35px;
    border-radius: 50%;
-   line-height: 30px;
+   line-height: 38px;
    text-align: center;
-   background: rgba(255, 255, 255, 0.5);
+   color: #fff;
+   font-size: 13px;
+   background: rgba(0, 0, 0, 0.5);
 }
 
 .icon-btn:hover {
-   background: rgba(255, 255, 255, 0.8);
+   background: rgba(0, 0, 0, 0.849);
 }
 
 .section-title {
