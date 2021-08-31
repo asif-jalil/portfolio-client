@@ -31,7 +31,7 @@ const portfolioData = [
     live: "https://kenakata.netlify.app/",
     img: work2,
     scrollTime: 0.5,
-    featured: true,
+    featured: false,
     filter: {
       reactapp: "React App",
       node: "Node",
@@ -63,7 +63,7 @@ const portfolioData = [
     live: "https://book-stylish.netlify.app/",
     img: work4,
     scrollTime: 6,
-    featured: false,
+    featured: true,
     filter: { htmltemplate: "HTML Template" },
   },
   {
@@ -183,7 +183,7 @@ const portfolioData = [
     live: "https://jobmarket1.netlify.app/",
     img: work11,
     scrollTime: 2,
-    featured: false,
+    featured: true,
     filter: { reactapp: "React App", node: "Node" },
   },
   {

@@ -19,7 +19,7 @@ const WorkItem = ({ work }) => {
             <div className="feature">
               <h5>Features</h5>
               <ul className="feature-list">
-                {features?.map((feature, index) => (
+                {features?.slice(0, 5).map((feature, index) => (
                   <li key={index}>{feature}</li>
                 ))}
               </ul>
