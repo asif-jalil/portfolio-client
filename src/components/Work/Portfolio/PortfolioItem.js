@@ -69,6 +69,9 @@ const PortfolioItem = ({ work }) => {
                 </div>
               </div>
             </div>
+            {
+              !github && <small className="text-warning mb-0"><i className="fas fa-exclamation-triangle"></i> Source code is private for commercial issue</small>
+            }
           </div>
         </Accordion>
       </div>

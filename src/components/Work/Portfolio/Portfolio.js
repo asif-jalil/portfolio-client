@@ -17,7 +17,7 @@ const Portfolio = () => {
   const [portfolioList, setPortfolioList] = useState([]);
   const [filters, setFilters] = useState(filter);
   const [filteredList, setFilteredList] = useState(portfolioData);
-  const itemPerPage = 3;
+  const itemPerPage = 12;
   const [visible, setVisible] = useState({ start: 0, end: itemPerPage });
   const [hideLoadMore, setHideLoadMore] = useState(false);
 
