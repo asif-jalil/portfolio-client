@@ -1,10 +1,23 @@
 const workexp = [
    {
+      id: 6,
+      position: "Full Stack Developer (React, Node)",
+      company: "TechNext Limited",
+      start: "Feb 202a",
+      end: "Present",
+      website: "https://technext.it/",
+      responsibility: [
+         "Working on a SASS application based on email marketing",
+         "Maintaining the application",
+         "Making features for the application",
+      ]
+   },
+   {
       id: 5,
       position: "Frontend Developer",
       company: "TechNext Limited",
       start: "Aug 2021",
-      end: "Present",
+      end: "Jan 2022",
       website: "https://technext.it/",
       responsibility: [
          "Working on React based application",
@@ -14,7 +27,7 @@ const workexp = [
    },
    {
       id: 4,
-      position: "Web Designer",
+      position: "Frontend Developer",
       company: "VoicePro LLC",
       start: "Nov 2020",
       end: "Present",
