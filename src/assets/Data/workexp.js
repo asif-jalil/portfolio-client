@@ -3,7 +3,7 @@ const workexp = [
       id: 6,
       position: "Full Stack Developer (React, Node)",
       company: "TechNext Limited",
-      start: "Feb 202a",
+      start: "Feb 2022",
       end: "Present",
       website: "https://technext.it/",
       responsibility: [
