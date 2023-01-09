@@ -15,22 +15,6 @@ const education = [
       start: '2015',
       passed: "2019",
    },
-   {
-      id: 3,
-      degree: "HSC",
-      subject: "Science",
-      institute: "Cantonment Collage Jessore",
-      start: '2011',
-      passed: "2013",
-   },
-   {
-      id: 4,
-      degree: "SSC",
-      subject: "Science",
-      institute: "Kala Kakoli High School, Kushtia",
-      start: '',
-      passed: "2011",
-   },
 ];
 
 export default education;

@@ -21,7 +21,7 @@ const AboutHeader = () => {
 
                <div className="about-intro-content">
                   <h3>Asif Jalil</h3>
-                  <span>MERN Stack Developer | Web Designer</span>
+                  <span>Full stack developer | Open source enthusiast</span>
                </div>
             </div>
          </Container>

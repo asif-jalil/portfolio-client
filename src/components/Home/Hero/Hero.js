@@ -14,7 +14,7 @@ const Hero = () => {
           </div>
           <h1 className="title">Hello, I'm Asif Jalil</h1>
           <h3 className="subtitle">
-            <Typed strings={["MERN Stack Developer", "Web Designer", "Frontend Developer"]} typeSpeed={60} backSpeed={40} backDelay={1500} smartBackspace loop></Typed>
+            <Typed strings={["Full stack developer", "Open source enthusiast"]} typeSpeed={60} backSpeed={40} backDelay={1500} smartBackspace loop></Typed>
           </h3>
           <a className="button home-btn" href="https://drive.google.com/u/0/uc?id=1HQpHOxkLwKHbGk2CByWs0iaECYqBrAnl&export=download" rel="noreferrer" target="_blank">
             Download CV

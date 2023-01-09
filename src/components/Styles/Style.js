@@ -12,7 +12,7 @@ export const AboutBlock = styled.div`
    margin-bottom: 30px;
    border-radius: 10px;
    box-shadow: 3px 3px 6px #bebebe, -1px -1px 6px #ffffff;
-   height: calc(100% - 30px);
+   // height: calc(100% - 30px);
 
    h4 {
       font-size: 24px;
