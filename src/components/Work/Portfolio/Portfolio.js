@@ -3,14 +3,12 @@ import { Container, Row } from "react-bootstrap";
 import portfolioData from "../../../assets/Data/portfolioData";
 import { Content } from "../../Styles/Style";
 import PortfolioItem from "./PortfolioItem";
-import randomRefresher from "../../../helper/randomRefresher";
 
 const filter = [
   { label: "All", value: "all", isChecked: true },
-  { label: "Vanilla JS App", value: "jsapp", isChecked: false },
-  { label: "React App", value: "reactapp", isChecked: false },
-  { label: "Node", value: "node", isChecked: false },
-  { label: "HTML Template", value: "htmltemplate", isChecked: false },
+  { label: "JS Application", value: "jsapp", isChecked: false },
+  { label: "Web Application", value: "web", isChecked: false },
+  { label: "Chrome Extension", value: "extension", isChecked: false },
 ];
 
 const Portfolio = () => {
@@ -32,16 +30,20 @@ const Portfolio = () => {
         const category = filters.find((f) => f.isChecked);
         if (category.value === "all") {
           return w;
-        } else if (Object.keys(w.filter).includes(category.value.toLowerCase())) {
+        } else if (
+          Object.keys(w.filter).includes(category.value.toLowerCase())
+        ) {
           return w;
         }
 
         return false;
       });
-      newList.length <= itemPerPage ? setHideLoadMore(true) : setHideLoadMore(false);
-      return randomRefresher(newList);
+      newList.length <= itemPerPage
+        ? setHideLoadMore(true)
+        : setHideLoadMore(false);
+      return newList;
     });
-  // eslint-disable-next-line react-hooks/exhaustive-deps
+    // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [filters, portfolioList]);
 
   const onFilter = (event) => {
@@ -83,16 +85,23 @@ const Portfolio = () => {
     }
   };
 
-
-
   return (
     <Content className="sec-pad-top-sm sec-pad-bottom-sm">
       <Container>
         <div className="portfolio-filter-wrapper">
           <div className="portfolio-filter">
             {filters.map((f) => (
-              <button className={`button filter-btn ${f.isChecked && "active"}`} key={f.value}>
-                <input id={f.value} type="radio" value={f.value} onChange={onFilter} checked={f.isChecked} />
+              <button
+                className={`button filter-btn ${f.isChecked && "active"}`}
+                key={f.value}
+              >
+                <input
+                  id={f.value}
+                  type="radio"
+                  value={f.value}
+                  onChange={onFilter}
+                  checked={f.isChecked}
+                />
                 <label htmlFor={f.value}>{f.label}</label>
               </button>
             ))}
@@ -105,7 +114,10 @@ const Portfolio = () => {
         </Row>
         {!hideLoadMore && (
           <div className="text-center mt-5">
-            <button onClick={handleLoadMore} className="button main-btn-alt main-btn-lg">
+            <button
+              onClick={handleLoadMore}
+              className="button main-btn-alt main-btn-lg"
+            >
               Load More
             </button>
           </div>
