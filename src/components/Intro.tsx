@@ -41,12 +41,14 @@ export function Intro() {
         {profile.intro.tail}
       </Reveal>
 
-      {/* rotating badge + green gradient scribble (exact reference assets) */}
-      <div className="relative mt-4 sm:mt-16">
+      {/* rotating badge + green gradient scribble (exact reference assets).
+          The full-width scribble overlay is desktop-only; tablet/mobile show
+          the badge cleanly centred under the heading. */}
+      <div className="relative mt-8 lg:mt-16">
         {/* scribble fills the full content width (native 772:320 aspect) */}
-        <Scribble className="pointer-events-none hidden w-full sm:block" />
-        {/* badge: centred on mobile, riding the scribble (~55% x, 10% y) on desktop */}
-        <Reveal className="mt-3 flex justify-center sm:absolute sm:left-[55%] sm:top-[10%] sm:z-10 sm:mt-0 sm:block sm:-translate-x-1/2 sm:-translate-y-1/2">
+        <Scribble className="pointer-events-none hidden w-full lg:block" />
+        {/* badge: centred on tablet/mobile, riding the scribble (~55% x, 10% y) on desktop */}
+        <Reveal className="flex justify-center lg:absolute lg:left-[55%] lg:top-[10%] lg:z-10 lg:block lg:-translate-x-1/2 lg:-translate-y-1/2">
           <CircularBadge />
         </Reveal>
       </div>

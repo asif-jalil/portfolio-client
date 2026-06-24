@@ -107,8 +107,8 @@ export function Sidebar() {
       </aside>
 
       {/* ===== mobile bottom bar ===== */}
-      <div className="fixed inset-x-0 bottom-0 z-40 lg:hidden">
-        <div className="mx-auto mb-3 flex max-w-[calc(100%-1.5rem)] items-center gap-0.5 overflow-x-auto rounded-full border border-line-2 bg-surface/90 px-2 py-2 backdrop-blur-xl">
+      <div className="fixed inset-x-0 bottom-0 z-40 flex justify-center px-3 lg:hidden">
+        <div className="mb-3 flex w-fit max-w-full items-center justify-center gap-1 overflow-x-auto rounded-full border border-line-2 bg-surface/90 px-2 py-2 shadow-soft backdrop-blur-xl">
           {sections.map((s) => {
             const Icon = icons[s.id] ?? House;
             const isActive = active === s.id;

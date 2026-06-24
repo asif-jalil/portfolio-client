@@ -17,7 +17,7 @@ export function UserAside() {
   const index = active ? featured.findIndex((p) => p.id === active.id) : -1;
 
   return (
-    <aside className="px-1 pt-6 lg:fixed lg:inset-y-8 lg:left-4 lg:z-30 lg:w-[24rem] lg:px-0 lg:pt-0 xl:w-[30rem]">
+    <aside className="mx-auto max-w-md px-1 pt-6 lg:mx-0 lg:max-w-none lg:fixed lg:inset-y-8 lg:left-4 lg:z-30 lg:w-[24rem] lg:px-0 lg:pt-0 xl:w-[30rem]">
       <div className="relative h-[78vh] min-h-[32rem] w-full lg:h-full">
         {/* base: framed intro card */}
         <IntroCard />
@@ -92,7 +92,7 @@ function IntroCard() {
         </div>
 
         {/* available-for-work shape + vertical text — left edge, centered */}
-        <div className="absolute left-0 top-1/2 hidden -translate-y-1/2 sm:block">
+        <div className="absolute left-0 top-1/2 -translate-y-1/2">
           <div className="relative h-[227px] w-8">
             {/* eslint-disable-next-line @next/next/no-img-element */}
             <img
@@ -102,9 +102,9 @@ function IntroCard() {
               className="h-full w-full"
             />
             <span className="absolute inset-0 flex items-center justify-center">
-              <span className="writing-vertical flex items-center gap-2 text-[12px] text-black/80">
+              <span className="writing-vertical flex items-center gap-2 text-sm text-black/80">
                 {profile.availabilityText}
-                <span className="size-1.5 animate-pulse-dot rounded-full bg-primary" />
+                <span className="size-2 animate-pulse-dot rounded-full bg-primary" />
               </span>
             </span>
           </div>
