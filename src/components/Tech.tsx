@@ -7,7 +7,7 @@ import { cn } from "@/lib/cn";
 
 export function Tech() {
   return (
-    <section id="tech" className="scroll-mt-6 border-t border-line py-[60px] sm:py-[72px]">
+    <section id="tech" className="scroll-mt-6 border-t border-line py-[76px] sm:py-[108px]">
       <SectionTag icon={Cpu}>Tech Stack</SectionTag>
 
       <Reveal
@@ -27,7 +27,7 @@ export function Tech() {
             <Reveal
               key={s.id}
               delay={i * 40}
-              className="group relative col-span-2 row-span-2 flex flex-col justify-between overflow-hidden rounded-[1.5rem] bg-ink p-6 text-on-ink"
+              className="group card-lift relative col-span-2 row-span-2 flex flex-col justify-between overflow-hidden rounded-[1.5rem] bg-ink p-6 text-on-ink shadow-soft"
             >
               {/* subtle glow */}
               <div
@@ -56,7 +56,7 @@ export function Tech() {
               key={s.id}
               delay={i * 40}
               className={cn(
-                "group flex flex-col justify-between gap-3 rounded-[1.5rem] border border-line bg-surface p-5 shadow-soft transition-colors hover:border-line-2",
+                "group card-lift flex flex-col justify-between gap-3 rounded-[1.5rem] border border-line bg-surface p-5 shadow-soft hover:border-line-2",
               )}
             >
               <span className="grid size-11 place-items-center rounded-xl bg-bg ring-1 ring-line transition-transform duration-300 group-hover:scale-110 group-hover:-rotate-6">

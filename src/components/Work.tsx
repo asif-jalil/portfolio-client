@@ -56,7 +56,7 @@ export function Work() {
   return (
     <section
       id="work"
-      className="scroll-mt-6 border-t border-line py-[60px] sm:py-[72px]"
+      className="scroll-mt-6 border-t border-line py-[76px] sm:py-[108px]"
     >
       <SectionTag icon={Star}>Work Highlights</SectionTag>
       <p className="mt-4 hidden max-w-md text-sm text-fg-muted lg:block">

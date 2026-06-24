@@ -6,7 +6,7 @@ import { SectionTag } from "./SectionTag";
 
 export function About() {
   return (
-    <section id="about" className="scroll-mt-6 border-t border-line py-[60px] sm:py-[72px]">
+    <section id="about" className="scroll-mt-6 border-t border-line py-[76px] sm:py-[108px]">
       <SectionTag icon={CircleUser}>About</SectionTag>
 
       <Reveal
@@ -14,9 +14,8 @@ export function About() {
         delay={60}
         className="mt-6 max-w-2xl text-balance font-display text-[clamp(1.75rem,3.6vw,2.85rem)] leading-[1.08] text-fg"
       >
-        Building reliable products with{" "}
-        <span className="font-serif-italic text-fg-muted">clarity</span>,
-        performance, and clean code.
+        Your tech should work as{" "}
+        <span className="font-serif-italic text-fg-muted">hard as you do</span>.
       </Reveal>
 
       <Reveal
@@ -45,7 +44,7 @@ export function About() {
               href={c.url}
               target="_blank"
               rel="noreferrer"
-              className="group flex flex-col gap-4 rounded-2xl border border-line bg-surface p-5 shadow-soft transition-colors hover:border-line-2 sm:p-6"
+              className="group card-lift flex flex-col gap-4 rounded-2xl border border-line bg-surface p-5 shadow-soft hover:border-line-2 sm:p-6"
             >
               <div className="flex items-start justify-between gap-3">
                 <span className="grid size-11 shrink-0 place-items-center rounded-xl bg-bg text-primary ring-1 ring-line">

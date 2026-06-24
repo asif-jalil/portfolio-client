@@ -18,13 +18,33 @@ export function SmoothScroll() {
     if (reduce) return;
 
     const lenis = new Lenis({
-      duration: 1.15,
-      lerp: 0.1,
+      duration: 1.3,
+      lerp: 0.085,
       easing: (t) => Math.min(1, 1.001 - Math.pow(2, -10 * t)),
       smoothWheel: true,
+      wheelMultiplier: 0.95,
+      touchMultiplier: 1.6,
     });
 
     lenis.on("scroll", ScrollTrigger.update);
+
+    // subtle parallax on any [data-parallax] element (e.g. the hero portrait)
+    const parallaxEls = Array.from(
+      document.querySelectorAll<HTMLElement>("[data-parallax]"),
+    );
+    const applyParallax = () => {
+      const vh = window.innerHeight;
+      for (const el of parallaxEls) {
+        const speed = Number(el.dataset.parallax) || 0.06;
+        const r = el.getBoundingClientRect();
+        const offset = (r.top + r.height / 2 - vh / 2) * speed;
+        el.style.transform = `translate3d(0, ${offset.toFixed(2)}px, 0) scale(1.08)`;
+      }
+    };
+    if (parallaxEls.length) {
+      lenis.on("scroll", applyParallax);
+      applyParallax();
+    }
 
     const onAnchor = (e: MouseEvent) => {
       const target = (e.target as HTMLElement).closest("a[href^='#']") as

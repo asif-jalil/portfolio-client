@@ -80,7 +80,7 @@ export function Experience() {
   return (
     <section
       id="experience"
-      className="scroll-mt-6 border-t border-line py-[60px] sm:py-[72px]"
+      className="scroll-mt-6 border-t border-line py-[76px] sm:py-[108px]"
     >
       <SectionTag icon={GraduationCap}>Education &amp; Experience</SectionTag>
 

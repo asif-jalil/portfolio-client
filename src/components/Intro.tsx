@@ -10,7 +10,7 @@ import { Scribble } from "./Scribble";
 
 export function Intro() {
   return (
-    <section id="home" className="scroll-mt-6 pt-6 pb-[60px] sm:pb-[72px] lg:pt-7">
+    <section id="home" className="scroll-mt-6 pt-6 pb-[76px] sm:pb-[108px] lg:pt-7">
       {/* top row: author + live clock */}
       <div className="flex items-start justify-between gap-4">
         <Reveal className="flex items-center gap-3">

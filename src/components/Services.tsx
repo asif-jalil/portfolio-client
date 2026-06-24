@@ -20,7 +20,7 @@ export function Services() {
   const [open, setOpen] = useState(1);
 
   return (
-    <section id="services" className="scroll-mt-6 border-t border-line py-[60px] sm:py-[72px]">
+    <section id="services" className="scroll-mt-6 border-t border-line py-[76px] sm:py-[108px]">
       <SectionTag icon={Wrench}>Services</SectionTag>
 
       <h3 className="mt-6 max-w-2xl text-balance font-display text-[clamp(1.75rem,3.6vw,2.85rem)] leading-[1.08]">

@@ -62,8 +62,9 @@ function IntroCard() {
           alt={profile.name}
           fill
           priority
+          data-parallax="0.05"
           sizes="(max-width: 1024px) 92vw, 460px"
-          className="object-cover object-[center_18%]"
+          className="scale-105 object-cover object-[center_18%] will-change-transform"
         />
         {/* hairline inner border */}
         <span className="pointer-events-none absolute inset-0 rounded-[18px] border border-black/[0.06]" />
@@ -120,7 +121,11 @@ function IntroCard() {
           </p>
           <div className="my-4 h-px w-full bg-white/20" />
           <div className="flex flex-wrap items-center gap-2.5">
-            <ActionButton href="#contact" label="Let's talk" />
+            <ActionButton
+              href={profile.consultUrl}
+              target="_blank"
+              label="Book a call"
+            />
             <a
               href={profile.cvUrl}
               target="_blank"

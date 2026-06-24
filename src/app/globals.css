@@ -10,12 +10,12 @@
 [data-theme="default"] {
   --bg: #ffffff;
   --surface: #ffffff;
-  --surface-2: #f0f0f0;
-  --ink: #0f0f0f;
-  --on-ink: #ededed;
-  --fg: #0f0f0f;
-  --primary: #00de51;
-  --primary-ink: #0a3d1c;
+  --surface-2: #f1efe9;
+  --ink: #16140f;
+  --on-ink: #f1efe8;
+  --fg: #1b1813;
+  --primary: #16c95f;
+  --primary-ink: #05331a;
   color-scheme: light;
 }
 
@@ -93,16 +93,18 @@
 
 /* Derived tones — recomputed automatically per theme from --fg / --bg. */
 :root {
-  --fg-muted: color-mix(in srgb, var(--fg) 60%, var(--bg));
-  --fg-subtle: color-mix(in srgb, var(--fg) 40%, var(--bg));
-  --line: color-mix(in srgb, var(--fg) 12%, transparent);
-  --line-2: color-mix(in srgb, var(--fg) 20%, transparent);
+  --fg-muted: color-mix(in srgb, var(--fg) 58%, var(--bg));
+  --fg-subtle: color-mix(in srgb, var(--fg) 38%, var(--bg));
+  --line: color-mix(in srgb, var(--fg) 9%, transparent);
+  --line-2: color-mix(in srgb, var(--fg) 15%, transparent);
   --on-ink-muted: color-mix(in srgb, var(--on-ink) 58%, var(--ink));
-  --on-ink-line: color-mix(in srgb, var(--on-ink) 16%, transparent);
+  --on-ink-line: color-mix(in srgb, var(--on-ink) 15%, transparent);
   --hl-bg: #ffffff;
-  /* soft layered card shadow (matches the reference) */
-  --shadow: 0 0 0 1px rgba(0, 0, 0, 0.06), 0 0.5px 0.5px rgba(0, 0, 0, 0.03),
-    0 2px 4px -1px rgba(0, 0, 0, 0.04), 0 6px 12px -3px rgba(0, 0, 0, 0.06);
+  /* soft layered card shadow — gentler, warm-tinted */
+  --shadow: 0 0 0 1px color-mix(in srgb, var(--fg) 5%, transparent),
+    0 1px 2px -1px color-mix(in srgb, var(--fg) 6%, transparent),
+    0 4px 10px -3px color-mix(in srgb, var(--fg) 7%, transparent),
+    0 10px 24px -8px color-mix(in srgb, var(--fg) 6%, transparent);
 }
 
 [data-theme="midnight"],
@@ -196,6 +198,7 @@
   html[data-still] .reveal {
     opacity: 1 !important;
     transform: none !important;
+    filter: none !important;
   }
 }
 
@@ -253,18 +256,23 @@
     );
   }
 
-  /* Reveal-on-scroll: set by Reveal component / IntersectionObserver */
+  /* Reveal-on-scroll: set by Reveal component / IntersectionObserver.
+     Soft blur-in + gentle lift for a smooth, premium entrance. */
   .reveal {
     opacity: 0;
-    transform: translateY(26px);
+    transform: translateY(20px) scale(0.985);
+    filter: blur(8px);
     transition:
-      opacity 0.9s cubic-bezier(0.22, 1, 0.36, 1),
-      transform 0.9s cubic-bezier(0.22, 1, 0.36, 1);
+      opacity 1s cubic-bezier(0.22, 1, 0.36, 1),
+      transform 1.05s cubic-bezier(0.22, 1, 0.36, 1),
+      filter 1s cubic-bezier(0.22, 1, 0.36, 1);
     transition-delay: var(--reveal-delay, 0ms);
+    will-change: opacity, transform, filter;
   }
   .reveal.is-in {
     opacity: 1;
     transform: none;
+    filter: blur(0);
   }
 
   .underline-grow {
@@ -287,6 +295,22 @@
 
   .shadow-soft {
     box-shadow: var(--shadow);
+  }
+
+  /* gentle hover-lift for cards — smooth, premium micro-interaction */
+  .card-lift {
+    transition:
+      transform 0.45s cubic-bezier(0.22, 1, 0.36, 1),
+      box-shadow 0.45s cubic-bezier(0.22, 1, 0.36, 1),
+      border-color 0.3s ease;
+  }
+  @media (hover: hover) {
+    .card-lift:hover {
+      transform: translateY(-4px);
+      box-shadow:
+        0 0 0 1px color-mix(in srgb, var(--fg) 8%, transparent),
+        0 16px 34px -10px color-mix(in srgb, var(--fg) 24%, transparent);
+    }
   }
 
 

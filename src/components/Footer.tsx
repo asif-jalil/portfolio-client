@@ -4,7 +4,7 @@ import { Reveal } from "./Reveal";
 
 export function Footer() {
   return (
-    <footer id="footer" className="border-t border-line pt-[60px] sm:pt-[72px]">
+    <footer id="footer" className="border-t border-line pt-[76px] sm:pt-[108px]">
       {/* block quote */}
       <Reveal className="max-w-3xl">
         <p className="text-balance font-serif-italic text-[clamp(1.5rem,3.4vw,2.5rem)] leading-snug text-fg">

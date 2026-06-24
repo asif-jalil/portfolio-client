@@ -8,19 +8,20 @@ export const profile = {
     { text: "Asif", accent: true },
   ],
   heroRole: "Full-Stack Developer",
-  duty: "Full-Stack Developer & UI Engineer",
-  tagline: "Full-Stack Developer & UI Engineer",
+  company: "Vormic",
+  duty: "Full-Stack Developer · Founder of Vormic",
+  tagline: "Websites that convert · Platforms that scale · Software that saves time",
   // Cycled in the greeting: "Hey, I'm <word>"
-  greetingWords: ["Asif", "a Developer", "an Engineer"],
+  greetingWords: ["Asif", "your dev partner", "a builder"],
   heroSub:
-    "I help teams ship fast, reliable web products — clean code and thoughtful UX — based in Khulna, Bangladesh.",
-  statement: "I build web apps & APIs that people actually rely on",
+    "I help coaches, founders & agencies build high-converting websites, scalable platforms & custom software that grows with them.",
+  statement: "I build websites & platforms that convert and scale",
   // Big intro statement, with highlighted phrases (mirrors the reference rhythm).
   intro: {
     lead: "I build",
-    highlightA: "web apps",
-    amp: "& APIs",
-    tail: "that people rely on",
+    highlightA: "websites",
+    amp: "& platforms",
+    tail: "that convert and scale",
   },
   available: true,
   availabilityText: "Available for work",
@@ -29,9 +30,11 @@ export const profile = {
   email: "hello@asif.pw",
   phone: "+8801719836117",
   dob: "07 October 1996",
-  bio: "Full stack developer focused on JavaScript, TypeScript, React and Node. I enjoy crafting clean interfaces, designing thoughtful APIs, and shipping products that feel fast.",
+  // Free 30-min consultation booking link (Google Calendar).
+  consultUrl: "https://calendar.app.google/hiMDK5B7jWMPBsCg7",
+  bio: "I help coaches, founders & agencies build high-converting websites, scalable platforms, and custom software that supports long-term growth. Founder of Vormic.",
   about:
-    "I combine frontend craft, backend architecture, and a product mindset to help teams move faster without cutting corners. Every project gets the same treatment — code that's clean and maintainable, interfaces that feel effortless, and performance that holds up in the real world.",
+    "You've built something real — a coaching program, a digital product, an agency service. But your tech is holding you back: tools that don't scale, sites that don't convert, ideas stuck because dev is hard to find. I build the websites, platforms, and software that fix that — and I don't just code what you say. I think like a partner, plan like a strategist, and build like your business depends on it.",
   cvUrl:
     "https://drive.google.com/file/d/1DPup96T-hdifTV8JTBSNTp0uBOgdNa-f/view?usp=sharing",
   avatar: "/images/asif.jpg",

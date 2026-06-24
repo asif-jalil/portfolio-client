@@ -33,7 +33,7 @@ export function Testimonials() {
     .toUpperCase();
 
   return (
-    <section id="testimonials" className="scroll-mt-6 border-t border-line py-[60px] sm:py-[72px]">
+    <section id="testimonials" className="scroll-mt-6 border-t border-line py-[76px] sm:py-[108px]">
       <SectionTag icon={MessageSquareQuote}>Testimonials</SectionTag>
 
       <div className="mt-6 flex flex-wrap items-end justify-between gap-8">

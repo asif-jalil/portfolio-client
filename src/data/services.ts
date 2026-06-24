@@ -11,37 +11,37 @@ export const services: Service[] = [
   {
     id: 1,
     index: "01",
-    title: "Web App Development",
-    outcome: "Turn your idea into a working product",
-    tags: ["Dashboards & SaaS", "Full-stack builds", "Scalable architecture"],
+    title: "High-Converting Websites",
+    outcome: "Turn visitors into clients",
+    tags: ["Landing pages", "Conversion-focused UI", "Branding"],
     description:
-      "I build complete web applications end to end — from interface to database — that are fast, reliable, and ready to grow with your business. You get a polished product, not just code.",
+      "Fast, polished websites for coaches and founders selling programs or services — designed to load instantly, look the part, and turn visitors into booked calls and paying clients.",
   },
   {
     id: 2,
     index: "02",
-    title: "APIs & Backend Systems",
-    outcome: "Power your product with solid foundations",
-    tags: ["REST APIs", "Integrations", "Database design"],
+    title: "Scalable Platforms",
+    outcome: "Launch and grow without limits",
+    tags: ["SaaS builds", "Dashboards", "Architecture"],
     description:
-      "Secure, well-documented APIs and backend services that handle your data and business logic dependably — and connect cleanly to the tools and platforms you already use.",
+      "Robust client platforms and SaaS products for founders launching or growing a startup — built on a solid backend architecture that stays fast and reliable as your user base grows.",
   },
   {
     id: 3,
     index: "03",
-    title: "Websites & Landing Pages",
-    outcome: "Make a strong first impression",
-    tags: ["Marketing sites", "Landing pages", "Pixel-perfect UI"],
+    title: "Custom Dashboards & Tools",
+    outcome: "Save hours every week",
+    tags: ["Internal tools", "Automations", "Integrations"],
     description:
-      "High-converting, lightning-fast websites that look sharp on every device. From concept to launch, built to represent your brand and turn visitors into customers.",
+      "Custom dashboards and internal tools for busy agencies — replacing the patchwork of platforms you switch between with one tool that fits how your team actually works.",
   },
   {
     id: 4,
     index: "04",
-    title: "Maintenance & Optimization",
-    outcome: "Keep what you have running at its best",
-    tags: ["Performance audits", "Bug fixing", "Ongoing support"],
+    title: "MVP & SaaS Builds",
+    outcome: "Validate, pitch, and ship fast",
+    tags: ["MVPs", "Lightweight SaaS", "Rapid prototyping"],
     description:
-      "Already have an app or site? I speed it up, fix what's broken, and keep it healthy — so it stays fast, secure, and easy to maintain as you scale.",
+      "MVP builds to help founders validate and pitch a SaaS idea, plus lightweight SaaS tools tailored to solopreneurs and small teams — shipped quickly so you can test, learn, and grow.",
   },
 ];
