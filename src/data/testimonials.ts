@@ -1,6 +1,4 @@
-// ⚠️ PLACEHOLDER TESTIMONIALS — replace with real LinkedIn recommendations.
-// These are illustrative quotes to fill the layout, not real client statements.
-// Swap the text, name, role, and company below with your actual recommendations.
+// Real recommendations (from LinkedIn). Add more as they come in.
 
 export type Testimonial = {
   id: number;
@@ -8,32 +6,40 @@ export type Testimonial = {
   name: string;
   role: string;
   company: string;
+  relationship?: string; // e.g. "Client", "Colleague"
+  date?: string;
 };
 
 export const testimonials: Testimonial[] = [
   {
     id: 1,
     quote:
-      "Asif is the kind of engineer every team wants — he picks up complex problems quickly and ships clean, reliable code. Our platform got noticeably faster and more stable under his work.",
-    name: "Team Lead",
-    role: "Engineering Lead",
-    company: "TechNext Limited",
+      "Asif stands out as an exemplary software developer, one of the finest I've had the pleasure of collaborating with. His profound expertise and relentless motivation set him apart. Furthermore, his wonderful teamwork skills make him a delightful colleague to partner with. Without hesitation, I endorse Asif for any software development endeavor.",
+    name: "Tamir Goldman",
+    role: "Founder",
+    company: "Better Deal",
+    relationship: "Client",
+    date: "Jul 2023",
   },
   {
     id: 2,
     quote:
-      "Working with Asif was effortless. He cares about the details, communicates clearly, and delivers features end-to-end without hand-holding.",
-    name: "Product Manager",
-    role: "Product Manager",
-    company: "Adventure Dhaka Limited",
+      "I had the pleasure of working with Asif at MailBluster Inc and can attest to his technical expertise and problem-solving abilities. He expertly filled the role of full-stack developer and developed numerous successful features and updates at MailBluster. He is able to quickly learn and adapt to new technologies, making him a valuable asset in a rapidly evolving field. I highly recommend Asif and am confident he will positively impact any organization.",
+    name: "Anindya Pandit",
+    role: "Lead Software Engineer",
+    company: "MailBluster",
+    relationship: "Managed Asif directly",
+    date: "Jul 2023",
   },
   {
     id: 3,
     quote:
-      "A rare full-stack developer who's equally strong on frontend polish and backend architecture. Thoughtful, fast, and dependable from start to finish.",
-    name: "Senior Engineer",
-    role: "Senior Software Engineer",
-    company: "Former colleague",
+      "Asif Jalil is an awesome developer and a great team player. He integrated well with the rest of our team and brought a lot of experience to the project. Asif Jalil is responsible and can work independently. He thinks ahead, is well organized and is able to bring his own ideas as well. Asif Jalil is patient, friendly and joyful. We are looking forward to working with him on the next project.",
+    name: "Yerramsetti Chalapathi Rao",
+    role: "CEO",
+    company: "Zonup Technologies",
+    relationship: "★★★★★",
+    date: "Feb 2024",
   },
 ];
 

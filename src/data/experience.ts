@@ -2,6 +2,7 @@ export type Experience = {
   id: number;
   position: string;
   company: string;
+  location?: string;
   start: string;
   end: string;
   website?: string;
@@ -10,22 +11,36 @@ export type Experience = {
 
 export const experience: Experience[] = [
   {
+    id: 6,
+    position: "Software Engineer",
+    company: "JoulesLabs",
+    location: "Dhaka",
+    start: "Jul 2025",
+    end: "Present",
+    website: "https://jouleslabs.com/",
+    responsibilities: [
+      "Project: iVendorz",
+      "Leading the development of an e-commerce-like platform overseeing backend architecture, API design, and integration to ensure scalability, performance, and seamless vendor management",
+    ],
+  },
+  {
     id: 5,
     position: "Software Engineer",
     company: "Adventure Dhaka Limited",
+    location: "Dhaka",
     start: "Feb 2025",
-    end: "Present",
+    end: "Jun 2025",
     website: "https://skyticket.com",
     responsibilities: [
-      "Maintaining the application",
-      "Building features for the application",
+      "Project: skyticket",
+      "Contributing to the UI development for air ticketing and hotel booking services, with a focus on user experience and interface design",
     ],
   },
   {
     id: 4,
     position: "Full Stack Developer",
-    company: "TechNext Limited",
-    start: "Feb 2022",
+    company: "Technext Limited",
+    start: "Aug 2021",
     end: "Jan 2025",
     website: "https://technext.it/",
     responsibilities: [
@@ -34,25 +49,12 @@ export const experience: Experience[] = [
     ],
   },
   {
-    id: 3,
-    position: "Frontend Developer",
-    company: "TechNext Limited",
-    start: "Aug 2021",
-    end: "Jan 2022",
-    website: "https://technext.it/",
-    responsibilities: [
-      "Built React-based applications",
-      "Created templates for the Bootstrap Theme Market",
-      "Created templates for the Themewagon Market",
-    ],
-  },
-  {
     id: 2,
     position: "Frontend Developer",
-    company: "VoicePro LLC",
+    company: "Global Softel",
     start: "Nov 2020",
-    end: "Aug 2021",
-    website: "https://www.businessvoicepro.com/",
+    end: "Dec 2021",
+    website: "https://globalsoftel.com/",
     responsibilities: [
       "Built HTML templates for websites and web applications",
       "PSD-to-HTML conversion for PDF generation",

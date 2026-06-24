@@ -8,7 +8,6 @@ import { SectionTag } from "./SectionTag";
 import { useWork } from "./WorkContext";
 
 const featured = projects.filter((p) => p.featured);
-const more = projects.filter((p) => !p.featured);
 
 export function Work() {
   const { setActive } = useWork();
@@ -135,34 +134,6 @@ export function Work() {
           </div>
         ))}
       </div>
-
-      {/* more experiments */}
-      {more.length > 0 && (
-        <div className="mt-16">
-          <div className="mb-5 font-mono text-[11px] uppercase tracking-[0.24em] text-fg-subtle">
-            More experiments
-          </div>
-          <div className="grid gap-px overflow-hidden rounded-3xl border border-line bg-line">
-            {more.map((p) => (
-              <a
-                key={p.id}
-                href={p.live ?? p.github}
-                target="_blank"
-                rel="noreferrer"
-                className="group flex items-center justify-between gap-4 bg-surface px-6 py-5 transition-colors hover:bg-surface-2"
-              >
-                <div className="flex items-baseline gap-4">
-                  <span className="font-display text-lg">{p.name}</span>
-                  <span className="hidden text-sm text-fg-subtle sm:inline">
-                    {p.technologies.slice(0, 3).join(" · ")}
-                  </span>
-                </div>
-                <ArrowUpRight className="size-4 text-fg-subtle transition-transform duration-300 group-hover:-translate-y-0.5 group-hover:translate-x-0.5 group-hover:text-fg" />
-              </a>
-            ))}
-          </div>
-        </div>
-      )}
     </section>
   );
 }

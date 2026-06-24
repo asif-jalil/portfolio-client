@@ -5,6 +5,7 @@ export type Education = {
   institute: string;
   start: string;
   end: string;
+  website?: string;
 };
 
 export const education: Education[] = [
@@ -14,7 +15,8 @@ export const education: Education[] = [
     subject: "Physics",
     institute: "Jessore University of Science & Technology",
     start: "2020",
-    end: "Present",
+    end: "2021",
+    website: "https://just.edu.bd/",
   },
   {
     id: 2,
@@ -23,5 +25,6 @@ export const education: Education[] = [
     institute: "Jessore University of Science & Technology",
     start: "2015",
     end: "2019",
+    website: "https://just.edu.bd/",
   },
 ];

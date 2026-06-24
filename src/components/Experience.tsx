@@ -24,7 +24,7 @@ const items: TimelineItem[] = [
     start: e.start,
     end: e.end,
     role: e.position,
-    org: e.company,
+    org: e.location ? `${e.company} · ${e.location}` : e.company,
     href: e.website,
     desc: e.responsibilities?.join(" · "),
     kind: "Work" as const,
@@ -35,6 +35,7 @@ const items: TimelineItem[] = [
     end: e.end,
     role: `${e.degree} · ${e.subject}`,
     org: e.institute,
+    href: e.website,
     kind: "Education" as const,
   })),
 ];
