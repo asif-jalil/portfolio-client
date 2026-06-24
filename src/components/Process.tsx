@@ -7,8 +7,8 @@ import { Reveal } from "./Reveal";
 import { SectionTag } from "./SectionTag";
 import { cn } from "@/lib/cn";
 
-// Simple, clean numbered bead — flat fill, a concentric ring outline that
-// separates it from the connecting line, and a soft shadow.
+// Clean numbered bead — flat fill, a hair-line ring that separates it from the
+// connecting line, and a soft shadow.
 function StepCircle({ n, className }: { n: string; className?: string }) {
   return (
     <span
@@ -18,7 +18,7 @@ function StepCircle({ n, className }: { n: string; className?: string }) {
       )}
       style={{
         boxShadow:
-          "0 0 0 4px var(--bg), 0 0 0 5px color-mix(in srgb, var(--primary) 28%, transparent), 0 6px 16px -5px color-mix(in srgb, var(--primary) 40%, transparent)",
+          "0 0 0 4px var(--bg), 0 0 0 5px color-mix(in srgb, var(--primary) 26%, transparent), 0 5px 14px -5px color-mix(in srgb, var(--primary) 38%, transparent)",
       }}
     >
       {n}
@@ -33,7 +33,7 @@ const H = 420;
 const UP_Y = 168;
 const DOWN_Y = 252;
 const wavePath = `M ${NODE_X[0]},${UP_Y} C 250,${UP_Y} 250,${DOWN_Y} ${NODE_X[1]},${DOWN_Y} C 500,${DOWN_Y} 500,${UP_Y} ${NODE_X[2]},${UP_Y} C 750,${UP_Y} 750,${DOWN_Y} ${NODE_X[3]},${DOWN_Y}`;
-// progress at which each step fades in (as the line draws left → right)
+// progress at which each step fades in as the line draws left → right
 const THRESHOLDS = [0.02, 0.32, 0.6, 0.86];
 
 export function Process() {
@@ -66,7 +66,6 @@ export function Process() {
       raf = 0;
       const r = root.getBoundingClientRect();
       const vh = window.innerHeight || document.documentElement.clientHeight;
-      // draw as the wave area travels from 88% → 42% of the viewport
       const start = vh * 0.88;
       const end = vh * 0.42;
       const p = Math.max(0, Math.min(1, (start - r.top) / (start - end)));
@@ -159,7 +158,7 @@ export function Process() {
       <div className="relative mt-12 pl-12 lg:hidden">
         <span
           aria-hidden
-          className="absolute left-[18px] top-3 bottom-3 w-[2px] rounded-full bg-[color-mix(in_srgb,var(--primary)_45%,transparent)]"
+          className="absolute left-[18px] top-3 bottom-3 w-[2px] rounded-full bg-[color-mix(in_srgb,var(--fg)_9%,transparent)]"
         />
         {processSteps.map((step) => (
           <Reveal key={step.id} className="relative pb-9 last:pb-0">

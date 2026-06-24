@@ -14,8 +14,8 @@ export function About() {
         delay={60}
         className="mt-6 max-w-2xl text-balance font-display text-[clamp(1.75rem,3.6vw,2.85rem)] leading-[1.08] text-fg"
       >
-        Your tech should work as{" "}
-        <span className="font-serif-italic text-fg-muted">hard as you do</span>.
+        A developer who{" "}
+        <span className="font-serif-italic text-fg-muted">sweats the details</span>.
       </Reveal>
 
       <Reveal
@@ -24,6 +24,22 @@ export function About() {
         className="mt-6 max-w-xl text-pretty text-[15px] leading-relaxed text-fg-muted sm:text-base"
       >
         {profile.about}
+      </Reveal>
+
+      {/* quick facts */}
+      <Reveal
+        as="dl"
+        delay={170}
+        className="mt-9 grid max-w-lg grid-cols-2 gap-x-6 gap-y-6"
+      >
+        {profile.aboutFacts.map((f) => (
+          <div key={f.label} className="border-l border-line-2 pl-4">
+            <dt className="font-mono text-[11px] uppercase tracking-[0.18em] text-fg-subtle">
+              {f.label}
+            </dt>
+            <dd className="mt-1.5 text-[15px] text-fg">{f.value}</dd>
+          </div>
+        ))}
       </Reveal>
 
       {/* certificates */}
@@ -35,45 +51,34 @@ export function About() {
           <span className="h-px flex-1 bg-line" />
         </Reveal>
 
-        <div className="grid gap-3 sm:grid-cols-2">
-          {certificates.map((c, i) => (
-            <Reveal
-              key={c.id}
-              delay={i * 70}
-              as="a"
-              href={c.url}
-              target="_blank"
-              rel="noreferrer"
-              className="group card-lift flex flex-col gap-4 rounded-2xl border border-line bg-surface p-5 shadow-soft hover:border-line-2 sm:p-6"
-            >
-              <div className="flex items-start justify-between gap-3">
-                <span className="grid size-11 shrink-0 place-items-center rounded-xl bg-bg text-primary ring-1 ring-line">
-                  <BadgeCheck className="size-5" />
-                </span>
-                <ArrowUpRight className="size-4 text-fg-subtle transition-transform duration-300 group-hover:-translate-y-0.5 group-hover:translate-x-0.5 group-hover:text-fg" />
-              </div>
-
-              <div>
-                <h4 className="font-display text-lg leading-tight sm:text-xl">
-                  {c.name}
-                </h4>
-                <p className="mt-1 text-sm text-fg-muted">
-                  {c.issuer} · {c.date}
-                </p>
-              </div>
-
-              <div className="mt-auto flex flex-wrap gap-1.5">
-                {c.skills.map((s) => (
-                  <span
-                    key={s}
-                    className="rounded-full border border-line-2 px-2.5 py-1 text-[11px] text-fg-muted"
-                  >
-                    {s}
+        {/* auto-scrolling marquee (matches the 1st-section clients carousel) */}
+        <div className="marquee-pause overflow-hidden py-1">
+          <div className="mask-fade-x flex">
+            <div className="animate-marquee flex shrink-0 items-center gap-3 pr-3">
+              {[...certificates, ...certificates, ...certificates].map((c, i) => (
+                <a
+                  key={i}
+                  href={c.url}
+                  target="_blank"
+                  rel="noreferrer"
+                  className="group flex shrink-0 items-center gap-3 rounded-2xl border border-line bg-surface py-3 pl-4 pr-3.5 shadow-soft transition-colors hover:border-line-2"
+                >
+                  <span className="grid size-9 shrink-0 place-items-center rounded-xl bg-bg text-primary ring-1 ring-line">
+                    <BadgeCheck className="size-[18px]" />
                   </span>
-                ))}
-              </div>
-            </Reveal>
-          ))}
+                  <span className="whitespace-nowrap">
+                    <span className="block text-sm font-medium leading-tight">
+                      {c.name}
+                    </span>
+                    <span className="block text-[11px] leading-tight text-fg-subtle">
+                      {c.issuer} · {c.date}
+                    </span>
+                  </span>
+                  <ArrowUpRight className="ml-1 size-4 shrink-0 text-fg-subtle transition-transform duration-300 group-hover:-translate-y-0.5 group-hover:translate-x-0.5 group-hover:text-fg" />
+                </a>
+              ))}
+            </div>
+          </div>
         </div>
       </div>
     </section>

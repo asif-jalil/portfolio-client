@@ -5,6 +5,7 @@ import Image from "next/image";
 import { AnimatePresence, motion } from "framer-motion";
 import { Wrench, Plus } from "lucide-react";
 import { services } from "@/data/services";
+import { profile } from "@/data/profile";
 import { SectionTag } from "./SectionTag";
 import { cn } from "@/lib/cn";
 
@@ -28,12 +29,27 @@ export function Services() {
         <span className="font-serif-italic text-fg-muted">your business</span>{" "}
         ship and grow.
       </h3>
-      <p className="mt-4 max-w-xl text-[15px] leading-relaxed text-fg-muted sm:text-base">
-        Whether you&apos;re starting from scratch or improving what you already
-        have, here&apos;s what I can take off your plate.
+      <p className="mt-5 max-w-2xl text-balance font-display text-[clamp(1.1rem,1.6vw,1.4rem)] leading-snug text-fg">
+        {profile.servicesLead}
       </p>
 
-      <div className="mt-10 border-t border-line">
+      {/* the problem, framed: empathy line + the patterns I see every day */}
+      <p className="mt-7 max-w-xl text-[15px] leading-relaxed text-fg-muted sm:text-base">
+        {profile.painLead}
+      </p>
+      <ul className="mt-5 grid max-w-2xl gap-x-8 gap-y-3 sm:grid-cols-2">
+        {profile.painPoints.map((p) => (
+          <li
+            key={p}
+            className="flex items-start gap-3 text-[14px] text-fg-muted sm:text-[15px]"
+          >
+            <span className="mt-2 size-1.5 shrink-0 rounded-full bg-primary" />
+            {p}
+          </li>
+        ))}
+      </ul>
+
+      <div className="mt-12 border-t border-line">
         {services.map((s) => {
           const isOpen = open === s.id;
           return (
@@ -128,6 +144,10 @@ export function Services() {
           );
         })}
       </div>
+
+      <p className="mt-8 max-w-xl text-[15px] leading-relaxed text-fg-muted sm:text-base">
+        {profile.servicesNote}
+      </p>
     </section>
   );
 }

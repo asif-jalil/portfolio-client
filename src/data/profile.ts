@@ -25,7 +25,7 @@ export const profile = {
   },
   available: true,
   availabilityText: "Available for work",
-  location: "Khulna, Bangladesh",
+  location: "Dhaka, Bangladesh",
   timezone: "Asia/Dhaka",
   email: "hello@asif.pw",
   phone: "+8801719836117",
@@ -33,12 +33,36 @@ export const profile = {
   // Free 30-min consultation booking link (Google Calendar).
   consultUrl: "https://calendar.app.google/hiMDK5B7jWMPBsCg7",
   bio: "I help coaches, founders & agencies build high-converting websites, scalable platforms, and custom software that supports long-term growth. Founder of Vormic.",
+
+  // ----- About section: personal (who I am) -----
   about:
-    "You've built something real — a coaching program, a digital product, an agency service. But your tech is holding you back: tools that don't scale, sites that don't convert, ideas stuck because dev is hard to find. I build the websites, platforms, and software that fix that — and I don't just code what you say. I think like a partner, plan like a strategist, and build like your business depends on it.",
+    "I've been building for the web for 5+ years — mostly SaaS platforms, dashboards, and websites for founders and small teams. What I enjoy most is taking a rough idea and turning it into something real that people actually use. These days I run Vormic, helping clients ship tech that just works.",
+  // Quick facts shown as a small grid under the About bio.
+  aboutFacts: [
+    { label: "Based in", value: "Dhaka, Bangladesh" },
+    { label: "Experience", value: "5+ years" },
+    { label: "Focus", value: "Full-stack web apps" },
+    { label: "Currently", value: "Founder, Vormic" },
+  ],
+
+  // ----- Services section: client-focused pitch (the leverage point) -----
+  servicesLead:
+    "Your website should bring leads. Your platform should scale. Your software should save you time. If it doesn't, you're leaving money on the table.",
+  // The problem, framed — empathy line + the patterns I see every day.
+  painLead:
+    "You've built something real — a coaching program, a digital product, an agency service. But your tech? It's holding you back.",
+  painPoints: [
+    "Coaches stuck with tools that don't scale",
+    "Founders using sites that don't convert",
+    "Agencies wasting hours switching between platforms",
+    "SaaS ideas sitting idle because dev is too hard to find",
+  ],
+  servicesNote:
+    "I don't just code what you say — I think like a partner, plan like a strategist, and build like your business depends on it.",
   cvUrl:
     "https://drive.google.com/file/d/1DPup96T-hdifTV8JTBSNTp0uBOgdNa-f/view?usp=sharing",
-  avatar: "/images/asif.jpg",
-  avatarLarge: "/images/asif-lg.jpg",
+  avatar: "/images/asif.webp",
+  avatarLarge: "/images/asif-lg.webp",
   sinceYear: 2020,
   stats: [
     { value: "5+", label: "Years of experience" },
