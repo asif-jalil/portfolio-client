@@ -121,11 +121,7 @@ function IntroCard() {
           </p>
           <div className="my-4 h-px w-full bg-white/20" />
           <div className="flex flex-wrap items-center gap-2.5">
-            <ActionButton
-              href={profile.consultUrl}
-              target="_blank"
-              label="Book a call"
-            />
+            <ActionButton href="#contact" label="Book a call" />
             <a
               href={profile.cvUrl}
               target="_blank"

@@ -36,7 +36,7 @@ export const profile = {
 
   // ----- About section: personal (who I am) -----
   about:
-    "I've been building for the web for 5+ years — mostly SaaS platforms, dashboards, and websites for founders and small teams. What I enjoy most is taking a rough idea and turning it into something real that people actually use. These days I run Vormic, helping clients ship tech that just works.",
+    "I've been building for the web for 5+ years mostly SaaS platforms, dashboards, and websites for founders and small teams. What I enjoy most is taking a rough idea and turning it into something real that people actually use. These days I run Vormic, helping clients ship tech that just works.",
   // Quick facts shown as a small grid under the About bio.
   aboutFacts: [
     { label: "Based in", value: "Dhaka, Bangladesh" },
@@ -50,7 +50,7 @@ export const profile = {
     "Your website should bring leads. Your platform should scale. Your software should save you time. If it doesn't, you're leaving money on the table.",
   // The problem, framed — empathy line + the patterns I see every day.
   painLead:
-    "You've built something real — a coaching program, a digital product, an agency service. But your tech? It's holding you back.",
+    "You've built something real a coaching program, a digital product, an agency service. But your tech? It's holding you back.",
   painPoints: [
     "Coaches stuck with tools that don't scale",
     "Founders using sites that don't convert",
@@ -58,7 +58,7 @@ export const profile = {
     "SaaS ideas sitting idle because dev is too hard to find",
   ],
   servicesNote:
-    "I don't just code what you say — I think like a partner, plan like a strategist, and build like your business depends on it.",
+    "I don't just code what you say. I think like a partner, plan like a strategist, and build like your business depends on it.",
   cvUrl:
     "https://drive.google.com/file/d/1DPup96T-hdifTV8JTBSNTp0uBOgdNa-f/view?usp=sharing",
   avatar: "/images/asif.webp",

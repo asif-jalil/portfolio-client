@@ -25,12 +25,12 @@ export default function Page() {
           <div className="mx-auto max-w-[1000px] pb-28 lg:mx-0 lg:pb-12">
             <Intro />
             <About />
-            <Experience />
-            <Work />
             <Services />
-            <Process />
-            <Tech />
+            <Work />
             <Testimonials />
+            <Process />
+            <Experience />
+            <Tech />
             <Contact />
             <Footer />
           </div>

@@ -60,7 +60,7 @@ export function Work() {
     >
       <SectionTag icon={Star}>Work Highlights</SectionTag>
       <p className="mt-4 hidden max-w-md text-sm text-fg-muted lg:block">
-        Scroll through — each project&apos;s details appear in the card on the
+        Scroll through, each project&apos;s details appear in the card on the
         left.
       </p>
 
