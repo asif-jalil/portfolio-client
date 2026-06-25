@@ -2,8 +2,8 @@
 
 import { useEffect, useRef } from "react";
 import Image from "next/image";
-import { Star, ArrowUpRight, Github } from "lucide-react";
-import { projects, categoryLabels } from "@/data/projects";
+import { Star, ArrowUpRight } from "lucide-react";
+import { projects } from "@/data/projects";
 import { SectionTag } from "./SectionTag";
 import { useWork } from "./WorkContext";
 
@@ -58,10 +58,14 @@ export function Work() {
       id="work"
       className="scroll-mt-6 border-t border-line py-[76px] sm:py-[108px]"
     >
-      <SectionTag icon={Star}>Work Highlights</SectionTag>
+      <SectionTag icon={Star}>Case Studies</SectionTag>
+      <h3 className="mt-6 max-w-2xl text-balance font-display text-[clamp(1.75rem,3.6vw,2.85rem)] leading-[1.08]">
+        Problems solved,{" "}
+        <span className="font-serif-italic text-fg-muted">products shipped</span>.
+      </h3>
       <p className="mt-4 hidden max-w-md text-sm text-fg-muted lg:block">
-        Scroll through, each project&apos;s details appear in the card on the
-        left.
+        A closer look at client work — the product, my role, and what I built.
+        Scroll through; each one&apos;s details appear in the card on the left.
       </p>
 
       {/* sticky-stacking deck: white-framed image cards */}
@@ -83,7 +87,7 @@ export function Work() {
                   className="object-cover"
                 />
                 <span className="absolute left-4 top-4 inline-flex rounded-full bg-primary px-3 py-1 font-mono text-[10px] uppercase tracking-[0.18em] text-primary-ink lg:hidden">
-                  {categoryLabels[p.category]}
+                  {p.tag}
                 </span>
                 <span className="absolute right-4 top-4 rounded-full bg-black/45 px-2.5 py-1 font-mono text-[11px] text-white backdrop-blur-sm">
                   {String(i + 1).padStart(2, "0")} /{" "}
@@ -94,7 +98,14 @@ export function Work() {
 
             {/* mobile-only details (desktop shows them in the left card) */}
             <div className="mt-4 lg:hidden">
-              <h3 className="font-display text-2xl">{p.name}</h3>
+              <div className="flex flex-wrap items-center gap-2 text-[12px] text-fg-subtle">
+                <span className="font-medium text-fg">{p.company}</span>
+                <span>·</span>
+                <span>{p.role}</span>
+                <span>·</span>
+                <span>{p.year}</span>
+              </div>
+              <h3 className="mt-1.5 font-display text-2xl">{p.name}</h3>
               <p className="mt-2 text-sm text-fg-muted">{p.description}</p>
               <div className="mt-3 flex flex-wrap gap-1.5">
                 {p.technologies.map((t) => (
@@ -106,29 +117,23 @@ export function Work() {
                   </span>
                 ))}
               </div>
-              <div className="mt-4 flex items-center gap-2">
-                {p.live && (
+              <div className="mt-4 flex flex-wrap items-center gap-2">
+                {p.links.map((l, idx) => (
                   <a
-                    href={p.live}
+                    key={l.href}
+                    href={l.href}
                     target="_blank"
                     rel="noreferrer"
-                    className="inline-flex items-center gap-2 rounded-full bg-fg px-5 py-2.5 text-sm font-medium text-bg"
+                    className={
+                      idx === 0
+                        ? "inline-flex items-center gap-2 rounded-full bg-fg px-5 py-2.5 text-sm font-medium text-bg"
+                        : "inline-flex items-center gap-2 rounded-full border border-line-2 px-4 py-2.5 text-sm font-medium text-fg"
+                    }
                   >
-                    Live preview
+                    {l.label}
                     <ArrowUpRight className="size-4" />
                   </a>
-                )}
-                {p.github && (
-                  <a
-                    href={p.github}
-                    target="_blank"
-                    rel="noreferrer"
-                    aria-label="Source code"
-                    className="grid size-10 place-items-center rounded-full border border-line-2"
-                  >
-                    <Github className="size-4" />
-                  </a>
-                )}
+                ))}
               </div>
             </div>
           </div>

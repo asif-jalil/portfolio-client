@@ -2,9 +2,9 @@
 
 import Image from "next/image";
 import { AnimatePresence, motion } from "framer-motion";
-import { Download, ArrowUpRight, Github } from "lucide-react";
+import { Download, ArrowUpRight } from "lucide-react";
 import { profile } from "@/data/profile";
-import { projects, categoryLabels, type Project } from "@/data/projects";
+import { projects, type Project } from "@/data/projects";
 import { RotatingWords } from "./RotatingWords";
 import { ActionButton } from "./ActionButton";
 import { BrandIcon } from "./Icons";
@@ -186,7 +186,7 @@ function ProjectCard({
         >
           <div className="flex items-start justify-between">
             <span className="inline-flex rounded-full bg-primary px-3 py-1 font-mono text-[10px] uppercase tracking-[0.18em] text-primary-ink">
-              {categoryLabels[project.category]}
+              {project.tag}
             </span>
             <span className="font-mono text-[11px] text-white/75">
               <span className="text-white">
@@ -197,7 +197,12 @@ function ProjectCard({
           </div>
 
           <div className="mt-auto">
-            <h3 className="font-display text-[clamp(1.75rem,2.4vw,2.4rem)] leading-tight">
+            <div className="flex items-center gap-2 text-[11px] text-white/65">
+              <span className="font-medium text-white">{project.company}</span>
+              <span>·</span>
+              <span>{project.year}</span>
+            </div>
+            <h3 className="mt-1.5 font-display text-[clamp(1.75rem,2.4vw,2.4rem)] leading-tight">
               {project.name}
             </h3>
             <p className="mt-3 text-[13px] leading-relaxed text-white/80">
@@ -207,11 +212,9 @@ function ProjectCard({
             <div className="mt-5 grid grid-cols-2 gap-3 border-t border-white/15 pt-5">
               <div>
                 <div className="font-mono text-[10px] uppercase tracking-[0.16em] text-white/55">
-                  Type
+                  Role
                 </div>
-                <div className="mt-1 text-sm">
-                  {categoryLabels[project.category]}
-                </div>
+                <div className="mt-1 text-sm">{project.role}</div>
               </div>
               <div>
                 <div className="font-mono text-[10px] uppercase tracking-[0.16em] text-white/55">
@@ -234,29 +237,23 @@ function ProjectCard({
               ))}
             </div>
 
-            <div className="mt-6 flex items-center gap-2">
-              {project.live && (
+            <div className="mt-6 flex flex-wrap items-center gap-2">
+              {project.links.map((l, idx) => (
                 <a
-                  href={project.live}
+                  key={l.href}
+                  href={l.href}
                   target="_blank"
                   rel="noreferrer"
-                  className="group inline-flex items-center gap-2 rounded-full bg-primary px-5 py-2.5 text-sm font-medium text-primary-ink"
+                  className={
+                    idx === 0
+                      ? "group inline-flex items-center gap-2 rounded-full bg-primary px-5 py-2.5 text-sm font-medium text-primary-ink"
+                      : "inline-flex items-center gap-2 rounded-full border border-white/30 px-4 py-2.5 text-sm text-white transition-colors hover:bg-white hover:text-black"
+                  }
                 >
-                  Live preview
+                  {l.label}
                   <ArrowUpRight className="size-4 transition-transform duration-500 group-hover:rotate-45" />
                 </a>
-              )}
-              {project.github && (
-                <a
-                  href={project.github}
-                  target="_blank"
-                  rel="noreferrer"
-                  aria-label="Source code"
-                  className="grid size-10 place-items-center rounded-full border border-white/30 text-white transition-colors hover:bg-white hover:text-black"
-                >
-                  <Github className="size-4" />
-                </a>
-              )}
+              ))}
             </div>
           </div>
         </motion.div>

@@ -1,110 +1,87 @@
-export type ProjectCategory =
-  | "web-app"
-  | "js-app"
-  | "extension"
-  | "html-template";
+export type ProjectLink = { label: string; href: string };
 
 export type Project = {
   id: number;
   name: string;
-  description: string;
+  company: string; // client / employer the work was for
+  role: string; // my role on the project
+  year: string; // when
+  tag: string; // domain label, e.g. "Email SaaS"
+  description: string; // what it is + what I did
   technologies: string[];
-  live?: string;
-  github?: string;
+  links: ProjectLink[]; // first entry is the primary action
   image: string;
   featured: boolean;
-  category: ProjectCategory;
 };
 
+// Client case studies (open-source work lives in the Open Source section).
 export const projects: Project[] = [
   {
     id: 1,
-    name: "Mailbluster",
+    name: "MailBluster",
+    company: "TechNext",
+    role: "Full-Stack Developer",
+    year: "2021–2025",
+    tag: "Email SaaS",
     description:
-      "Email-marketing SaaS where I worked across developer APIs, application security, and core feature implementation.",
-    technologies: ["JavaScript", "React", "Next.js", "Node.js", "Express", "NestJS", "MySQL"],
-    live: "https://app.mailbluster.com",
+      "A bulk email-marketing platform serving tens of thousands of businesses. I worked across developer APIs, application security, and core feature delivery — shipping and maintaining features end to end.",
+    technologies: [
+      "JavaScript",
+      "React",
+      "Next.js",
+      "Node.js",
+      "NestJS",
+      "MySQL",
+    ],
+    links: [{ label: "Live preview", href: "https://mailbluster.com" }],
     image: "/images/work/21.png",
     featured: true,
-    category: "web-app",
   },
   {
     id: 2,
-    name: "Scroll Carousel",
+    name: "iVendorz",
+    company: "JoulesLabs",
+    role: "Software Engineer",
+    year: "2025",
+    tag: "B2B Marketplace",
     description:
-      "A lightweight content slider that responds to window scroll events. Contributed to development and maintenance.",
-    technologies: ["JavaScript"],
-    live: "https://asif-jalil.github.io/scroll-carousel-website",
-    github: "https://github.com/asif-jalil/scroll-carousel",
-    image: "/images/work/22.png",
+      "A B2B marketplace connecting industrial buyers and suppliers through RFQs and quotations. I led the backend architecture, API design, and integrations — building for scalability, performance, and seamless vendor management.",
+    technologies: ["TypeScript", "Node.js", "NestJS", "React", "Next.js"],
+    links: [{ label: "Live preview", href: "https://ivendorz.com" }],
+    image: "/images/cases/ivendorz.webp",
     featured: true,
-    category: "js-app",
   },
   {
     id: 3,
-    name: "Placeholder Maker",
+    name: "Better Deal AI",
+    company: "Better Deal AI",
+    role: "Full-Stack Developer",
+    year: "2023",
+    tag: "PropTech",
     description:
-      "A tool for generating temporary image placeholders used in marketplace submissions.",
-    technologies: ["React", "Next.js"],
-    live: "https://placeholder.asif.pw/",
-    github: "https://github.com/asif-jalil/placeholder-image-maker",
-    image: "/images/work/23.png",
+      "A real-estate investment platform that finds profitable properties, analyzes deals instantly, and sends competitive offers automatically. I built the marketing site and the web app powering it.",
+    technologies: ["React", "Next.js", "Node.js"],
+    links: [{ label: "Visit website", href: "https://betterdeal.ai" }],
+    image: "/images/cases/betterdeal.webp",
     featured: true,
-    category: "web-app",
   },
   {
     id: 4,
-    name: "YouTube Thumbnail Downloader",
+    name: "Better Deal AI — Extension",
+    company: "Better Deal AI",
+    role: "Full-Stack Developer",
+    year: "2023",
+    tag: "Chrome Extension",
     description:
-      "Chrome extension that lets users download YouTube video thumbnails from various pages.",
-    technologies: ["Chrome Extension", "React"],
-    live: "https://chromewebstore.google.com/detail/youtube-thumbnail-downloa/aheaidffiphllmnieooeldgcpookehlk",
-    github: "https://github.com/asif-jalil/yt-thumbnail-downloader-extension",
-    image: "/images/work/24.png",
+      "A Chrome extension that supercharges Zillow and Redfin — surfacing instant deal analysis (price, cash flow, ROI and comps) right on listing pages, so investors can evaluate a property without ever leaving the browser.",
+    technologies: ["Chrome Extension", "TypeScript", "React"],
+    links: [
+      {
+        label: "Chrome extension",
+        href: "https://chromewebstore.google.com/detail/betterdealai-superchargin/oakahnnikonhaoablelhelloiibpejga",
+      },
+    ],
+    image: "/images/cases/betterdeal-extension.webp",
     featured: true,
-    category: "extension",
-  },
-  {
-    id: 5,
-    name: "Weather App",
-    description:
-      "Weather app powered by a free public API. Saves history to localStorage.",
-    technologies: ["JavaScript", "REST API", "HTML", "CSS"],
-    github: "https://github.com/asif-jalil/weather-app",
-    live: "https://asif-jalil.github.io/weather-app/",
-    image: "/images/work/7.jpg",
-    featured: false,
-    category: "js-app",
-  },
-  {
-    id: 6,
-    name: "Sticky Note",
-    description:
-      "TODO app with full CRUD using localStorage. Uses moment.js for creation timestamps.",
-    technologies: ["JavaScript", "HTML", "CSS"],
-    github: "https://github.com/asif-jalil/sticky-note",
-    live: "https://asif-jalil.github.io/sticky-note/",
-    image: "/images/work/8.jpg",
-    featured: false,
-    category: "js-app",
-  },
-  {
-    id: 7,
-    name: "Digital Clock",
-    description: "Simple digital clock built with vanilla JavaScript and CSS.",
-    technologies: ["JavaScript", "HTML", "CSS"],
-    github: "https://github.com/asif-jalil/vanila-js-digital-clock",
-    live: "https://asif-jalil.github.io/vanila-js-digital-clock/",
-    image: "/images/work/9.jpg",
-    featured: false,
-    category: "js-app",
   },
 ];
-
-export const categoryLabels: Record<ProjectCategory | "all", string> = {
-  all: "All",
-  "web-app": "Web App",
-  "js-app": "JS App",
-  extension: "Extension",
-  "html-template": "Template",
-};

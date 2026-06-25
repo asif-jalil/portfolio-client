@@ -3,6 +3,7 @@ import { Contact } from "@/components/Contact";
 import { Experience } from "@/components/Experience";
 import { Footer } from "@/components/Footer";
 import { Intro } from "@/components/Intro";
+import { OpenSource } from "@/components/OpenSource";
 import { Process } from "@/components/Process";
 import { Services } from "@/components/Services";
 import { Sidebar } from "@/components/Sidebar";
@@ -30,6 +31,7 @@ export default function Page() {
             <Testimonials />
             <Process />
             <Experience />
+            <OpenSource />
             <Tech />
             <Contact />
             <Footer />
