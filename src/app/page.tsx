@@ -28,10 +28,10 @@ export default function Page() {
             <About />
             <Services />
             <Work />
+            <OpenSource />
             <Testimonials />
             <Process />
             <Experience />
-            <OpenSource />
             <Tech />
             <Contact />
             <Footer />

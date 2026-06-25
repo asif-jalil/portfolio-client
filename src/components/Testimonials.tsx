@@ -1,6 +1,6 @@
 "use client";
 
-import { useEffect, useState } from "react";
+import { useEffect, useRef, useState } from "react";
 import { AnimatePresence, motion } from "framer-motion";
 import { MessageSquareQuote, Quote, ArrowLeft, ArrowRight } from "lucide-react";
 import { testimonials, testimonialStats } from "@/data/testimonials";
@@ -11,19 +11,34 @@ import { SectionTag } from "./SectionTag";
 export function Testimonials() {
   const [[index, dir], setState] = useState<[number, number]>([0, 0]);
   const [paused, setPaused] = useState(false);
+  const [inView, setInView] = useState(false);
+  const sectionRef = useRef<HTMLElement>(null);
   const total = testimonials.length;
   const t = testimonials[index];
 
   const go = (d: number) => setState([(index + d + total) % total, d]);
 
-  // Autoplay: advance every 5s. The `index` dependency restarts the timer on
-  // every change, so manual nav cleanly resets the 5s countdown.
+  // Track whether the section is on screen, so autoplay only runs in view.
   useEffect(() => {
-    if (total <= 1 || paused) return;
+    const el = sectionRef.current;
+    if (!el) return;
+    const obs = new IntersectionObserver(
+      ([entry]) => setInView(entry.isIntersecting),
+      { threshold: 0.3 },
+    );
+    obs.observe(el);
+    return () => obs.disconnect();
+  }, []);
+
+  // Autoplay: advance every 5s, but only while the section is visible and not
+  // paused. The `index` dependency restarts the timer on every change, so
+  // manual nav cleanly resets the 5s countdown.
+  useEffect(() => {
+    if (total <= 1 || paused || !inView) return;
     if (document.documentElement.hasAttribute("data-still")) return;
     const id = setTimeout(() => setState(([i]) => [(i + 1) % total, 1]), 5000);
     return () => clearTimeout(id);
-  }, [index, total, paused]);
+  }, [index, total, paused, inView]);
 
   const initials = t.name
     .split(" ")
@@ -33,7 +48,11 @@ export function Testimonials() {
     .toUpperCase();
 
   return (
-    <section id="testimonials" className="scroll-mt-6 border-t border-line py-[76px] sm:py-[108px]">
+    <section
+      ref={sectionRef}
+      id="testimonials"
+      className="scroll-mt-6 border-t border-line py-[76px] sm:py-[108px]"
+    >
       <SectionTag icon={MessageSquareQuote}>Testimonials</SectionTag>
 
       <div className="mt-6 flex flex-wrap items-end justify-between gap-8">
