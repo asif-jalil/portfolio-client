@@ -24,47 +24,110 @@ const garamond = EB_Garamond({
   display: "swap",
 });
 
+const SITE = "https://asif.pw";
+const TITLE = `${profile.name} — ${profile.heroRole}`;
+const DESCRIPTION =
+  "Asif Jalil is a full-stack developer in Dhaka, Bangladesh — building high-converting websites, scalable platforms, and custom software for coaches, founders & agencies. Founder of Vormic.";
+
 export const metadata: Metadata = {
-  metadataBase: new URL("https://asifjalil.com"),
+  metadataBase: new URL(SITE),
   title: {
-    default: `${profile.name} — ${profile.role}`,
+    default: TITLE,
     template: `%s · ${profile.name}`,
   },
-  description: profile.bio,
+  description: DESCRIPTION,
+  applicationName: profile.name,
+  authors: [{ name: profile.name, url: SITE }],
+  creator: profile.name,
+  publisher: profile.name,
+  category: "technology",
   keywords: [
     "Asif Jalil",
-    "Full stack developer",
-    "JavaScript",
+    "Full-stack developer",
+    "Web developer",
+    "Frontend developer",
+    "Backend developer",
+    "React developer",
+    "Next.js developer",
+    "Node.js developer",
     "TypeScript",
-    "React",
-    "Next.js",
-    "Node.js",
+    "NestJS",
+    "SaaS developer",
+    "Freelance web developer",
+    "Dhaka",
+    "Bangladesh",
+    "Vormic",
     "Portfolio",
   ],
-  authors: [{ name: profile.name }],
+  alternates: { canonical: "/" },
   openGraph: {
-    title: `${profile.name} — ${profile.role}`,
-    description: profile.bio,
-    url: "/",
+    title: TITLE,
+    description: DESCRIPTION,
+    url: SITE,
     siteName: profile.name,
-    images: ["/ogimage.png"],
     locale: "en_US",
     type: "website",
   },
   twitter: {
     card: "summary_large_image",
-    title: `${profile.name} — ${profile.role}`,
-    description: profile.bio,
-    images: ["/ogimage.png"],
+    title: TITLE,
+    description: DESCRIPTION,
+  },
+  robots: {
+    index: true,
+    follow: true,
+    googleBot: {
+      index: true,
+      follow: true,
+      "max-image-preview": "large",
+      "max-snippet": -1,
+      "max-video-preview": -1,
+    },
   },
   icons: {
     icon: "/favicon.png",
+    shortcut: "/favicon.png",
+    apple: "/apple-touch-icon.png",
   },
 };
 
 export const viewport: Viewport = {
   width: "device-width",
   initialScale: 1,
+  themeColor: [
+    { media: "(prefers-color-scheme: light)", color: "#ffffff" },
+    { media: "(prefers-color-scheme: dark)", color: "#0d0f14" },
+  ],
+};
+
+// Person structured data (schema.org) for rich results.
+const jsonLd = {
+  "@context": "https://schema.org",
+  "@type": "Person",
+  name: profile.name,
+  url: SITE,
+  image: `${SITE}${profile.avatarLarge}`,
+  jobTitle: profile.heroRole,
+  description: DESCRIPTION,
+  email: `mailto:${profile.email}`,
+  worksFor: { "@type": "Organization", name: profile.company },
+  address: {
+    "@type": "PostalAddress",
+    addressLocality: "Dhaka",
+    addressCountry: "BD",
+  },
+  sameAs: profile.socials.map((s) => s.href),
+  knowsAbout: [
+    "JavaScript",
+    "TypeScript",
+    "React",
+    "Next.js",
+    "Node.js",
+    "NestJS",
+    "Full-stack development",
+    "Web development",
+    "SaaS",
+  ],
 };
 
 // Applies the saved theme before first paint to avoid a flash.
@@ -84,6 +147,10 @@ export default function RootLayout({
     >
       <head>
         <script dangerouslySetInnerHTML={{ __html: themeBootstrap }} />
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
+        />
       </head>
       <body>{children}</body>
     </html>
