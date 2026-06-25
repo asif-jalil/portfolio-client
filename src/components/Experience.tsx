@@ -1,11 +1,9 @@
-"use client";
-
-import { useEffect, useRef, useState } from "react";
 import { GraduationCap, ArrowUpRight } from "lucide-react";
 import { experience } from "@/data/experience";
 import { education } from "@/data/education";
 import { Reveal } from "./Reveal";
 import { SectionTag } from "./SectionTag";
+import { TimelineFill } from "./TimelineFill";
 
 type TimelineItem = {
   key: string;
@@ -45,38 +43,6 @@ const items: TimelineItem[] = [
 const LINE_X = "left-[7px] sm:left-[8.5rem]";
 
 export function Experience() {
-  const tlRef = useRef<HTMLDivElement>(null);
-  const [progress, setProgress] = useState(0);
-
-  useEffect(() => {
-    if (document.documentElement.hasAttribute("data-still")) {
-      setProgress(55);
-      return;
-    }
-    const tl = tlRef.current;
-    if (!tl) return;
-    let raf = 0;
-    const update = () => {
-      raf = 0;
-      const r = tl.getBoundingClientRect();
-      const vh = window.innerHeight || document.documentElement.clientHeight;
-      const fillPoint = vh * 0.5;
-      const p = Math.max(0, Math.min(1, (fillPoint - r.top) / (r.height || 1)));
-      setProgress(p * 100);
-    };
-    const onScroll = () => {
-      if (!raf) raf = requestAnimationFrame(update);
-    };
-    window.addEventListener("scroll", onScroll, { passive: true });
-    window.addEventListener("resize", onScroll);
-    update();
-    return () => {
-      window.removeEventListener("scroll", onScroll);
-      window.removeEventListener("resize", onScroll);
-      cancelAnimationFrame(raf);
-    };
-  }, []);
-
   return (
     <section
       id="experience"
@@ -93,18 +59,7 @@ export function Experience() {
         <span className="font-serif-italic text-fg-muted">across the stack</span>.
       </Reveal>
 
-      <div ref={tlRef} className="relative mt-12">
-        {/* track + scroll-fill */}
-        <div
-          className={`absolute ${LINE_X} top-1.5 bottom-2 w-[2px] -translate-x-1/2 rounded-full`}
-          style={{ background: "color-mix(in srgb, var(--fg) 9%, transparent)" }}
-        >
-          <div
-            className="absolute inset-x-0 top-0 rounded-full bg-primary"
-            style={{ height: `${progress}%` }}
-          />
-        </div>
-
+      <TimelineFill lineX={LINE_X}>
         {items.map((it) => (
           <div key={it.key} className="relative pb-14 last:pb-0 sm:pb-[5.5rem]">
             {/* dot — centered on the line, aligned to the role baseline */}
@@ -154,7 +109,7 @@ export function Experience() {
             </div>
           </div>
         ))}
-      </div>
+      </TimelineFill>
     </section>
   );
 }

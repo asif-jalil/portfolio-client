@@ -1,58 +1,12 @@
-"use client";
-
-import { useEffect, useRef } from "react";
 import Image from "next/image";
 import { Star, ArrowUpRight } from "lucide-react";
 import { projects } from "@/data/projects";
 import { SectionTag } from "./SectionTag";
-import { useWork } from "./WorkContext";
+import { WorkScrollSync } from "./WorkScrollSync";
 
 const featured = projects.filter((p) => p.featured);
 
 export function Work() {
-  const { setActive } = useWork();
-  const slidesRef = useRef<HTMLDivElement>(null);
-
-  useEffect(() => {
-    const slides = slidesRef.current;
-    if (!slides) return;
-    const items = Array.from(
-      slides.querySelectorAll<HTMLElement>("[data-work-item]"),
-    );
-
-    // Single deterministic detection: the active card is the highest-indexed
-    // one that has reached its sticky pin AND is still covering the pin line.
-    // Once every card has scrolled past, active → null (default card returns).
-    const PIN_BASE = 100; // matches sticky top: calc(100px + i*2rem)
-    const STEP = 32; // 2rem
-    const EXIT_LINE = 150; // a card is "gone" once its bottom rises above this
-
-    let raf = 0;
-    const update = () => {
-      raf = 0;
-      let activeIdx = -1;
-      items.forEach((el, i) => {
-        const r = el.getBoundingClientRect();
-        const pinTop = PIN_BASE + i * STEP;
-        if (r.top <= pinTop + 1 && r.bottom > EXIT_LINE) activeIdx = i;
-      });
-      setActive(activeIdx >= 0 ? featured[activeIdx] : null);
-    };
-    const onScroll = () => {
-      if (!raf) raf = requestAnimationFrame(update);
-    };
-
-    window.addEventListener("scroll", onScroll, { passive: true });
-    window.addEventListener("resize", onScroll);
-    update();
-    return () => {
-      window.removeEventListener("scroll", onScroll);
-      window.removeEventListener("resize", onScroll);
-      cancelAnimationFrame(raf);
-      setActive(null);
-    };
-  }, [setActive]);
-
   return (
     <section
       id="work"
@@ -68,8 +22,9 @@ export function Work() {
         Scroll through; each one&apos;s details appear in the card on the left.
       </p>
 
-      {/* sticky-stacking deck: white-framed image cards */}
-      <div ref={slidesRef} className="relative mt-8 lg:mt-10">
+      {/* sticky-stacking deck: white-framed image cards. The cards are
+          server-rendered; WorkScrollSync only adds scroll-tracking. */}
+      <WorkScrollSync items={featured} className="relative mt-8 lg:mt-10">
         {featured.map((p, i) => (
           <div
             key={p.id}
@@ -138,7 +93,7 @@ export function Work() {
             </div>
           </div>
         ))}
-      </div>
+      </WorkScrollSync>
     </section>
   );
 }

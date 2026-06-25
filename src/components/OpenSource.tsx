@@ -1,31 +1,10 @@
-"use client";
-
-import { useState } from "react";
-import Image from "next/image";
-import {
-  motion,
-  AnimatePresence,
-  useMotionValue,
-  useSpring,
-} from "framer-motion";
 import { GitBranch, Github, Star, Download, ArrowUpRight } from "lucide-react";
-import {
-  openSource,
-  openSourceSummary,
-  type OpenSourceProject,
-} from "@/data/openSource";
+import { openSource, openSourceSummary } from "@/data/openSource";
 import { Reveal } from "./Reveal";
 import { SectionTag } from "./SectionTag";
+import { RepoHoverPreview } from "./RepoHoverPreview";
 
 export function OpenSource() {
-  const [active, setActive] = useState<OpenSourceProject | null>(null);
-
-  // raw cursor position → spring for a smooth trailing follow
-  const mx = useMotionValue(0);
-  const my = useMotionValue(0);
-  const x = useSpring(mx, { stiffness: 320, damping: 30, mass: 0.4 });
-  const y = useSpring(my, { stiffness: 320, damping: 30, mass: 0.4 });
-
   return (
     <section
       id="opensource"
@@ -48,15 +27,8 @@ export function OpenSource() {
         {openSourceSummary}
       </p>
 
-      {/* clean list of repos with a cursor-following preview */}
-      <div
-        className="relative mt-10 border-t border-line"
-        onMouseMove={(e) => {
-          mx.set(e.clientX);
-          my.set(e.clientY);
-        }}
-        onMouseLeave={() => setActive(null)}
-      >
+      {/* clean list of repos (server-rendered) with a cursor-following preview */}
+      <RepoHoverPreview items={openSource} className="relative mt-10 border-t border-line">
         {openSource.map((p, i) => (
           <Reveal
             key={p.name}
@@ -65,7 +37,7 @@ export function OpenSource() {
             href={p.href}
             target="_blank"
             rel="noreferrer"
-            onMouseEnter={() => setActive(p)}
+            data-repo-index={i}
             className="group flex items-center gap-4 border-b border-line py-5 sm:gap-6 sm:py-6"
           >
             <span className="grid size-11 shrink-0 place-items-center rounded-xl bg-bg text-primary ring-1 ring-line sm:size-12">
@@ -108,45 +80,7 @@ export function OpenSource() {
             <ArrowUpRight className="size-5 shrink-0 text-fg-subtle transition-transform duration-300 group-hover:-translate-y-0.5 group-hover:translate-x-0.5 group-hover:text-fg" />
           </Reveal>
         ))}
-      </div>
-
-      {/* floating preview that trails the cursor (desktop only) */}
-      <motion.div
-        aria-hidden
-        className="pointer-events-none fixed left-0 top-0 z-[60] hidden lg:block"
-        style={{ x, y }}
-      >
-        <AnimatePresence>
-          {active && (
-            <motion.div
-              key={active.name}
-              initial={{ opacity: 0, scale: 0.9 }}
-              animate={{ opacity: 1, scale: 1 }}
-              exit={{ opacity: 0, scale: 0.95 }}
-              transition={{ duration: 0.22, ease: [0.22, 1, 0.36, 1] }}
-              className="absolute w-[19rem] -translate-y-1/2 translate-x-7 overflow-hidden rounded-xl bg-surface shadow-soft ring-1 ring-line"
-            >
-              <div className="relative aspect-[16/10] w-full bg-surface-2">
-                <Image
-                  src={active.image}
-                  alt={active.name}
-                  fill
-                  sizes="304px"
-                  className="object-cover object-top"
-                />
-              </div>
-              <div className="flex items-center justify-between gap-2 px-3.5 py-2.5">
-                <span className="truncate font-display text-[13px]">
-                  {active.name}
-                </span>
-                <span className="shrink-0 font-mono text-[10px] uppercase tracking-[0.14em] text-primary">
-                  {active.linkLabel}
-                </span>
-              </div>
-            </motion.div>
-          )}
-        </AnimatePresence>
-      </motion.div>
+      </RepoHoverPreview>
 
       {/* profile CTA */}
       <Reveal className="mt-7">
