@@ -67,13 +67,13 @@ export function TestimonialCarousel() {
         </AnimatePresence>
       </div>
 
-      <div className="mt-8 flex items-center justify-between gap-4 border-t border-line pt-6">
+      <div className="mt-8 flex flex-col gap-4 border-t border-line pt-6 sm:flex-row sm:items-center sm:justify-between">
         <div className="flex min-w-0 items-center gap-3">
           <span className="grid size-11 shrink-0 place-items-center rounded-full bg-ink font-mono text-xs text-on-ink">
             {initials}
           </span>
           <div className="min-w-0">
-            <div className="text-sm font-medium">{t.name}</div>
+            <div className="truncate text-sm font-medium">{t.name}</div>
             <div className="text-pretty text-[12px] text-fg-subtle">
               {t.role}, {t.company}
               {t.relationship && (
@@ -84,27 +84,29 @@ export function TestimonialCarousel() {
         </div>
 
         {total > 1 && (
-          <div className="flex shrink-0 items-center gap-3">
+          <div className="flex shrink-0 items-center justify-between gap-3 sm:justify-normal">
             <span className="font-mono text-sm text-fg-muted">
               <span className="text-fg">{String(index + 1).padStart(2, "0")}</span>{" "}
               / {String(total).padStart(2, "0")}
             </span>
-            <button
-              type="button"
-              onClick={() => go(-1)}
-              aria-label="Previous"
-              className="grid size-10 place-items-center rounded-full border border-line-2 transition-colors hover:bg-fg hover:text-bg"
-            >
-              <ArrowLeft className="size-4" />
-            </button>
-            <button
-              type="button"
-              onClick={() => go(1)}
-              aria-label="Next"
-              className="grid size-10 place-items-center rounded-full border border-line-2 transition-colors hover:bg-fg hover:text-bg"
-            >
-              <ArrowRight className="size-4" />
-            </button>
+            <div className="flex items-center gap-3">
+              <button
+                type="button"
+                onClick={() => go(-1)}
+                aria-label="Previous"
+                className="grid size-10 place-items-center rounded-full border border-line-2 transition-colors hover:bg-fg hover:text-bg"
+              >
+                <ArrowLeft className="size-4" />
+              </button>
+              <button
+                type="button"
+                onClick={() => go(1)}
+                aria-label="Next"
+                className="grid size-10 place-items-center rounded-full border border-line-2 transition-colors hover:bg-fg hover:text-bg"
+              >
+                <ArrowRight className="size-4" />
+              </button>
+            </div>
           </div>
         )}
       </div>
