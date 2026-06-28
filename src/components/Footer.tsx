@@ -13,7 +13,7 @@ export function Footer() {
           <span className="text-fg-subtle">”</span>
         </p>
         <p className="mt-4 text-right font-mono text-[11px] uppercase tracking-[0.28em] text-fg-subtle">
-          — {profile.quote.author}
+          {profile.quote.author}
         </p>
       </Reveal>
 

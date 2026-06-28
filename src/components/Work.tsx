@@ -18,7 +18,7 @@ export function Work() {
         <span className="font-serif-italic text-fg-muted">products shipped</span>.
       </h3>
       <p className="mt-4 hidden max-w-md text-sm text-fg-muted lg:block">
-        A closer look at client work — the product, my role, and what I built.
+        A closer look at client work: the product, my role, and what I built.
         Scroll through; each one&apos;s details appear in the card on the left.
       </p>
 

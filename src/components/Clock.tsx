@@ -37,7 +37,7 @@ export function Clock({ className }: { className?: string }) {
       suppressHydrationWarning
       className={`text-right font-mono text-[11px] uppercase tracking-[0.16em] text-fg-subtle ${className ?? ""}`}
     >
-      <div>{date || "—"}</div>
+      <div>{date || "·"}</div>
       <div className="text-fg-muted">{time || "00:00"} GMT+6</div>
     </div>
   );

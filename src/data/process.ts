@@ -11,7 +11,7 @@ export const processSteps: ProcessStep[] = [
     index: "1",
     title: "Discovery & Strategy",
     description:
-      "We align on your goals, audience, and the outcome that matters — before building anything.",
+      "We align on your goals, audience, and the outcome that matters, before building anything.",
   },
   {
     id: 2,
@@ -25,7 +25,7 @@ export const processSteps: ProcessStep[] = [
     index: "3",
     title: "Build & Launch",
     description:
-      "Clean, tested iterations with regular check-ins — then we ship it live.",
+      "Clean, tested iterations with regular check-ins, then we ship it live.",
   },
   {
     id: 4,

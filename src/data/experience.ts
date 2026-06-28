@@ -19,7 +19,7 @@ export const experience: Experience[] = [
     end: "Present",
     responsibilities: [
       "Running an independent studio building websites, platforms, and custom software for founders and agencies",
-      "Working with clients end-to-end — from strategy and planning through build, launch, and support",
+      "Working with clients end-to-end, from strategy and planning through build, launch, and support",
     ],
   },
   {

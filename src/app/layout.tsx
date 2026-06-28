@@ -25,9 +25,9 @@ const garamond = EB_Garamond({
 });
 
 const SITE = "https://asif.pw";
-const TITLE = `${profile.name} — ${profile.heroRole}`;
+const TITLE = `${profile.name} · ${profile.heroRole}`;
 const DESCRIPTION =
-  "Asif Jalil is a full-stack developer in Dhaka, Bangladesh — building high-converting websites, scalable platforms, and custom software for coaches, founders & agencies. Founder of Vormic.";
+  "Asif Jalil is a full-stack developer in Dhaka, Bangladesh, building high-converting websites, scalable platforms, and custom software for coaches, founders & agencies. Founder of Vormic.";
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE),

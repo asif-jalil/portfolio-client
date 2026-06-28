@@ -1,4 +1,4 @@
-import { CircleUser, BadgeCheck, ArrowUpRight } from "lucide-react";
+import { CircleUser, BadgeCheck, ArrowUpRight, Check } from "lucide-react";
 import { profile } from "@/data/profile";
 import { certificates } from "@/data/certificates";
 import { Reveal } from "./Reveal";
@@ -26,19 +26,26 @@ export function About() {
         {profile.about}
       </Reveal>
 
-      {/* quick facts */}
+      {/* what I've done for coaches, founders & agencies */}
       <Reveal
-        as="dl"
-        delay={170}
-        className="mt-9 grid max-w-lg grid-cols-2 gap-x-6 gap-y-6"
+        as="p"
+        delay={140}
+        className="mt-6 max-w-xl text-pretty text-[15px] leading-relaxed text-fg sm:text-base"
       >
-        {profile.aboutFacts.map((f) => (
-          <div key={f.label} className="border-l border-line-2 pl-4">
-            <dt className="font-mono text-[11px] uppercase tracking-[0.18em] text-fg-subtle">
-              {f.label}
-            </dt>
-            <dd className="mt-1.5 text-[15px] text-fg">{f.value}</dd>
-          </div>
+        {profile.aboutPitch}
+      </Reveal>
+
+      {/* hooks — the points that matter most to a client */}
+      <Reveal as="ul" delay={150} className="mt-8 grid max-w-xl gap-3.5">
+        {profile.aboutHooks.map((h) => (
+          <li key={h} className="flex items-start gap-3">
+            <span className="mt-0.5 grid size-5 shrink-0 place-items-center rounded-full bg-primary/15 text-primary">
+              <Check className="size-3.5" />
+            </span>
+            <span className="text-[15px] font-medium leading-snug text-fg sm:text-base">
+              {h}
+            </span>
+          </li>
         ))}
       </Reveal>
 

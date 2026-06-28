@@ -136,7 +136,7 @@ export function ContactForm() {
 function Status({ status, error }: { status: Status; error: string | null }) {
   const text =
     status === "success"
-      ? "Got it — I'll get back to you soon."
+      ? "Got it. I'll get back to you soon."
       : status === "error"
         ? (error ?? "Something went wrong.")
         : status === "loading"

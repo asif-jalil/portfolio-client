@@ -19,7 +19,7 @@ export const openSource: OpenSourceProject[] = [
   {
     name: "scroll-carousel",
     description:
-      "A dependency-free JavaScript carousel that animates as the user scrolls the page — published on npm and used in production worldwide.",
+      "A dependency-free JavaScript carousel that animates as the user scrolls the page, published on npm and used in production worldwide.",
     language: "JavaScript",
     stars: 79,
     downloads: "22k+",
@@ -31,7 +31,7 @@ export const openSource: OpenSourceProject[] = [
   {
     name: "@nestjs/throttler",
     description:
-      "Contributed a configurable block-duration option to NestJS's official rate-limiting module — reviewed and merged into the core package (PR #1668).",
+      "Contributed a configurable block-duration option to NestJS's official rate-limiting module, reviewed and merged into the core package (PR #1668).",
     language: "TypeScript",
     stars: 696,
     badge: "Contribution",

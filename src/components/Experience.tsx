@@ -71,7 +71,7 @@ export function Experience() {
               {/* date column (left on desktop, inline label on mobile) */}
               <div className="font-mono text-[11px] uppercase leading-snug tracking-[0.08em] text-fg-subtle sm:pr-7 sm:text-right">
                 <span className="text-fg-muted">{it.start}</span>
-                <span className="sm:hidden"> — </span>
+                <span className="sm:hidden"> to </span>
                 <span className="hidden sm:inline"> </span>
                 <br className="hidden sm:block" />
                 {it.end}

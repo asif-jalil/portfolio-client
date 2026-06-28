@@ -36,7 +36,16 @@ export const profile = {
 
   // ----- About section: personal (who I am) -----
   about:
-    "I've been building for the web for 5+ years mostly SaaS platforms, dashboards, and websites for founders and small teams. What I enjoy most is taking a rough idea and turning it into something real that people actually use. These days I run Vormic, helping clients ship tech that just works.",
+    "5+ years building SaaS platforms, dashboards & websites for founders and small teams, now as founder of Vormic.",
+  // What I've done for coaches, founders & agencies, plain and specific.
+  aboutPitch:
+    "I've built course and booking platforms for coaches, shipped MVPs and SaaS products for founders, and set up dashboards and automations that save agencies hours of manual work.",
+  // Punchy, client-focused one-liners shown as highlighted hooks in the About section.
+  aboutHooks: [
+    "I think like a partner, not just a developer.",
+    "I plan like a strategist, and build like your business depends on it.",
+    "I turn rough ideas into products people actually use.",
+  ],
   // Quick facts shown as a small grid under the About bio.
   aboutFacts: [
     { label: "Based in", value: "Dhaka, Bangladesh" },
@@ -48,7 +57,7 @@ export const profile = {
   // ----- Services section: client-focused pitch (the leverage point) -----
   servicesLead:
     "Your website should bring leads. Your platform should scale. Your software should save you time. If it doesn't, you're leaving money on the table.",
-  // The problem, framed — empathy line + the patterns I see every day.
+  // The problem, framed, empathy line + the patterns I see every day.
   painLead:
     "You've built something real a coaching program, a digital product, an agency service. But your tech? It's holding you back.",
   painPoints: [

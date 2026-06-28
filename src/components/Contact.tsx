@@ -31,7 +31,7 @@ export function Contact() {
           <div>
             <h4 className="font-display text-xl">Book a free 30-min consultation</h4>
             <p className="mt-1 max-w-md text-sm text-on-ink-muted">
-              Bring your idea or project — we&apos;ll map out the fastest path to
+              Bring your idea or project. We&apos;ll map out the fastest path to
               ship it. No pitch, no pressure.
             </p>
           </div>

@@ -24,7 +24,7 @@ export const projects: Project[] = [
     year: "2021–2025",
     tag: "Email SaaS",
     description:
-      "A bulk email-marketing platform serving tens of thousands of businesses. I worked across developer APIs, application security, and core feature delivery — shipping and maintaining features end to end.",
+      "A bulk email-marketing platform serving tens of thousands of businesses. I worked across developer APIs, application security, and core feature delivery, shipping and maintaining features end to end.",
     technologies: [
       "JavaScript",
       "React",
@@ -45,7 +45,7 @@ export const projects: Project[] = [
     year: "2025",
     tag: "B2B Marketplace",
     description:
-      "A B2B marketplace connecting industrial buyers and suppliers through RFQs and quotations. I led the backend architecture, API design, and integrations — building for scalability, performance, and seamless vendor management.",
+      "A B2B marketplace connecting industrial buyers and suppliers through RFQs and quotations. I led the backend architecture, API design, and integrations, building for scalability, performance, and seamless vendor management.",
     technologies: ["TypeScript", "Node.js", "NestJS", "React", "Next.js"],
     links: [{ label: "Live preview", href: "https://ivendorz.com" }],
     image: "/images/cases/ivendorz.webp",
@@ -67,13 +67,13 @@ export const projects: Project[] = [
   },
   {
     id: 4,
-    name: "Better Deal AI — Extension",
+    name: "Better Deal AI Extension",
     company: "Better Deal AI",
     role: "Full-Stack Developer",
     year: "2023",
     tag: "Chrome Extension",
     description:
-      "A Chrome extension that supercharges Zillow and Redfin — surfacing instant deal analysis (price, cash flow, ROI and comps) right on listing pages, so investors can evaluate a property without ever leaving the browser.",
+      "A Chrome extension that supercharges Zillow and Redfin, surfacing instant deal analysis (price, cash flow, ROI and comps) right on listing pages, so investors can evaluate a property without ever leaving the browser.",
     technologies: ["Chrome Extension", "TypeScript", "React"],
     links: [
       {

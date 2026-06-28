@@ -19,7 +19,7 @@ export function Process() {
         <span className="font-serif-italic text-fg-muted">work together</span>.
       </Reveal>
       <p className="mt-4 max-w-xl text-[15px] leading-relaxed text-fg-muted sm:text-base">
-        From first call to long-term growth — here&apos;s how a project runs with
+        From first call to long-term growth. Here&apos;s how a project runs with
         me.
       </p>
 
