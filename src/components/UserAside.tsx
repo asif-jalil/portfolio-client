@@ -8,8 +8,8 @@ import { WorkOverlay } from "./WorkOverlay";
 
 export function UserAside() {
   return (
-    <aside className="mx-auto max-w-md px-1 pt-6 lg:mx-0 lg:max-w-none lg:fixed lg:inset-y-8 lg:left-4 lg:z-30 lg:w-[24rem] lg:px-0 lg:pt-0 xl:w-[30rem]">
-      <div className="relative h-[78vh] min-h-[32rem] w-full lg:h-full">
+    <aside className="mx-auto max-w-md px-1 pt-6 lg:mx-0 lg:max-w-none lg:fixed lg:inset-y-8 lg:left-4 lg:z-30 lg:w-[26rem] lg:px-0 lg:pt-0 xl:w-[30rem] 2xl:w-[36rem]">
+      <div className="relative h-[78vh] min-h-[40rem] w-full lg:h-full">
         {/* base: framed intro card (server-rendered — holds the page <h1>) */}
         <IntroCard />
 
@@ -38,15 +38,28 @@ function IntroCard() {
           sizes="(max-width: 1024px) 92vw, 460px"
           className="scale-105 object-cover object-[center_18%] will-change-transform"
         />
+        {/* soft overall tint — takes the edge off an otherwise very sharp photo */}
+        <span className="pointer-events-none absolute inset-0 bg-black/15" />
         {/* hairline inner border */}
         <span className="pointer-events-none absolute inset-0 rounded-[18px] border border-black/[0.06]" />
         {/* dark bottom gradient for legibility */}
-        <span className="pointer-events-none absolute inset-x-0 bottom-0 h-1/2 bg-gradient-to-t from-black/85 via-black/30 to-transparent" />
+        <span className="pointer-events-none absolute inset-x-0 bottom-0 h-2/3 bg-gradient-to-t from-black/90 via-black/45 to-transparent" />
 
-        {/* logo top-left */}
-        <span className="absolute left-4 top-4 grid size-9 place-items-center rounded-full bg-white font-mono text-[11px] font-semibold text-black shadow-soft">
-          AJ
-        </span>
+        {/* logo top-left — swaps to the white mark on dark themes */}
+        <Image
+          src="/logo.svg"
+          alt={`${profile.name} logo`}
+          width={36}
+          height={36}
+          className="logo-light absolute left-4 top-4 size-9 rounded-[10px] shadow-soft"
+        />
+        <Image
+          src="/logo-white.svg"
+          alt={`${profile.name} logo`}
+          width={36}
+          height={36}
+          className="logo-dark absolute left-4 top-4 size-9 rounded-[10px] shadow-soft"
+        />
 
         {/* socials top-right */}
         <div className="absolute right-4 top-4 flex flex-col gap-2">
@@ -64,18 +77,13 @@ function IntroCard() {
           ))}
         </div>
 
-        {/* available-for-work shape + vertical text — left edge, centered */}
-        <div className="absolute left-0 top-1/2 -translate-y-1/2">
+        {/* available-for-work shape + vertical text — left edge. On mobile it
+            sits high so it never overlaps the bottom text; centered on desktop. */}
+        <div className="absolute left-0 top-28 lg:top-1/2 lg:-translate-y-1/2">
           <div className="relative h-[227px] w-8">
-            {/* eslint-disable-next-line @next/next/no-img-element */}
-            <img
-              src="/images/vector-user.svg"
-              alt=""
-              aria-hidden
-              className="h-full w-full"
-            />
+            <div aria-hidden className="avail-tab h-full w-full" />
             <span className="absolute inset-0 flex items-center justify-center">
-              <span className="writing-vertical flex items-center gap-2 text-sm text-black/80">
+              <span className="avail-tab-text writing-vertical flex items-center gap-2 text-sm text-black/80">
                 {profile.availabilityText}
                 <span className="size-2 animate-pulse-dot rounded-full bg-primary" />
               </span>

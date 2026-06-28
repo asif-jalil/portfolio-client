@@ -66,8 +66,9 @@ function ProjectCard({
         </motion.div>
       </AnimatePresence>
 
-      {/* gradient — keeps the image visible, darkens the bottom for text */}
-      <div className="absolute inset-0 bg-gradient-to-t from-black/95 via-black/55 to-black/15" />
+      {/* gradient — keeps the top of the image visible, strongly darkens the
+          lower ~70% where all the card content sits */}
+      <div className="absolute inset-0 bg-[linear-gradient(to_top,rgba(0,0,0,0.96),rgba(0,0,0,0.82)_45%,rgba(0,0,0,0.5)_70%,rgba(0,0,0,0.12))]" />
 
       {/* content crossfade (absolute so old/new overlap with no empty gap) */}
       <AnimatePresence>

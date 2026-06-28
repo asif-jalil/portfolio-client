@@ -27,7 +27,7 @@ export function Tech() {
             <Reveal
               key={s.id}
               delay={i * 40}
-              className="group card-lift relative col-span-2 row-span-2 flex flex-col justify-between overflow-hidden rounded-[1.5rem] bg-ink p-6 text-on-ink shadow-soft"
+              className="group card-lift relative flex flex-col justify-between overflow-hidden rounded-[1.5rem] bg-ink p-5 text-on-ink shadow-soft sm:col-span-2 sm:row-span-2 sm:p-6"
             >
               {/* subtle glow */}
               <div
@@ -36,18 +36,20 @@ export function Tech() {
                 style={{ background: "var(--primary)" }}
               />
               <div className="flex items-start justify-between">
-                <span className="grid size-14 place-items-center rounded-2xl bg-white/10 ring-1 ring-white/15 backdrop-blur-sm transition-transform duration-500 group-hover:scale-110">
-                  <Image src={s.icon} alt={s.name} width={32} height={32} />
+                <span className="grid size-11 place-items-center rounded-2xl bg-white/10 ring-1 ring-white/15 backdrop-blur-sm transition-transform duration-500 group-hover:scale-110 sm:size-14">
+                  <Image src={s.icon} alt={s.name} width={32} height={32} className="size-6 sm:size-8" />
                 </span>
                 <span className="font-mono text-[10px] uppercase tracking-[0.18em] text-on-ink-muted">
                   {s.category}
                 </span>
               </div>
               <div>
-                <h3 className="font-display text-[clamp(1.5rem,2.4vw,2.1rem)] leading-tight">
+                <h3 className="font-display text-[15px] leading-tight sm:text-[clamp(1.5rem,2.4vw,2.1rem)]">
                   {s.name}
                 </h3>
-                <p className="mt-1.5 text-sm text-on-ink-muted">{s.blurb}</p>
+                <p className="mt-1 hidden text-[11px] text-on-ink-muted sm:mt-1.5 sm:block sm:text-sm">
+                  {s.blurb}
+                </p>
               </div>
               <ArrowUpRight className="absolute right-5 bottom-5 size-5 text-primary opacity-0 transition-all duration-500 group-hover:opacity-100" />
             </Reveal>

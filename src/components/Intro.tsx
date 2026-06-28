@@ -71,8 +71,8 @@ export function Intro() {
         Clients I&apos;ve built for ({profile.sinceYear}–26©)
       </Reveal>
 
-      <div className="marquee-pause mt-5 overflow-hidden py-1">
-        <div className="mask-fade-x flex">
+      <div className="marquee-pause mt-5 overflow-x-clip py-1">
+        <div className="mask-fade-x flex py-3">
           <div className="animate-marquee flex shrink-0 items-center gap-3 pr-3">
             {[...clients, ...clients, ...clients].map((c, i) => {
               const Tag = c.url ? "a" : "div";
@@ -82,7 +82,7 @@ export function Intro() {
                   {...(c.url
                     ? { href: c.url, target: "_blank", rel: "noreferrer" }
                     : {})}
-                  className="group flex shrink-0 items-center gap-3 rounded-2xl border border-line bg-surface px-4 py-3 shadow-soft transition-colors hover:border-line-2"
+                  className="group flex shrink-0 items-center gap-3 rounded-2xl border border-line bg-surface px-4 py-3 shadow-[0_2px_6px_-3px_color-mix(in_srgb,var(--fg)_12%,transparent)] transition-colors hover:border-line-2"
                 >
                   <span className="grid size-9 shrink-0 place-items-center rounded-xl bg-ink font-mono text-[11px] font-semibold text-on-ink">
                     {monogram(c.name)}

@@ -22,7 +22,7 @@ export default function Page() {
         <Sidebar />
         <UserAside />
 
-        <div className="px-5 sm:px-8 lg:ml-[27rem] lg:mr-[6rem] xl:ml-[34rem] xl:mr-[9rem]">
+        <div className="px-5 sm:px-8 lg:ml-[27rem] lg:mr-[6rem] xl:ml-[34rem] xl:mr-[9rem] 2xl:ml-[40rem]">
           <div className="mx-auto max-w-[1000px] pb-28 lg:mx-0 lg:pb-12">
             <Intro />
             <About />

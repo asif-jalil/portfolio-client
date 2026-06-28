@@ -297,6 +297,34 @@
     box-shadow: var(--shadow);
   }
 
+  /* logo swaps with theme: dark-on-light mark by default, light mark on dark themes */
+  .logo-dark {
+    display: none;
+  }
+  [data-theme="midnight"] .logo-light,
+  [data-theme="charcoal"] .logo-light {
+    display: none;
+  }
+  [data-theme="midnight"] .logo-dark,
+  [data-theme="charcoal"] .logo-dark {
+    display: block;
+  }
+
+  /* available-for-work tab — masked shape so its fill follows the theme */
+  .avail-tab {
+    -webkit-mask: url("/images/vector-user.svg") center / 100% 100% no-repeat;
+    mask: url("/images/vector-user.svg") center / 100% 100% no-repeat;
+    background-color: #fff;
+  }
+  [data-theme="midnight"] .avail-tab,
+  [data-theme="charcoal"] .avail-tab {
+    background-color: #000;
+  }
+  [data-theme="midnight"] .avail-tab-text,
+  [data-theme="charcoal"] .avail-tab-text {
+    color: rgb(255 255 255 / 0.8);
+  }
+
   /* gentle hover-lift for cards — smooth, premium micro-interaction */
   .card-lift {
     transition:

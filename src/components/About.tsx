@@ -52,8 +52,8 @@ export function About() {
         </Reveal>
 
         {/* auto-scrolling marquee (matches the 1st-section clients carousel) */}
-        <div className="marquee-pause overflow-hidden py-1">
-          <div className="mask-fade-x flex">
+        <div className="marquee-pause overflow-x-clip py-1">
+          <div className="mask-fade-x flex py-3">
             <div className="animate-marquee flex shrink-0 items-center gap-3 pr-3">
               {[...certificates, ...certificates, ...certificates].map((c, i) => (
                 <a
@@ -61,7 +61,7 @@ export function About() {
                   href={c.url}
                   target="_blank"
                   rel="noreferrer"
-                  className="group flex shrink-0 items-center gap-3 rounded-2xl border border-line bg-surface py-3 pl-4 pr-3.5 shadow-soft transition-colors hover:border-line-2"
+                  className="group flex shrink-0 items-center gap-3 rounded-2xl border border-line bg-surface py-3 pl-4 pr-3.5 shadow-[0_2px_6px_-3px_color-mix(in_srgb,var(--fg)_12%,transparent)] transition-colors hover:border-line-2"
                 >
                   <span className="grid size-9 shrink-0 place-items-center rounded-xl bg-bg text-primary ring-1 ring-line">
                     <BadgeCheck className="size-[18px]" />
