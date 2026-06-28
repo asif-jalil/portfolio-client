@@ -2,6 +2,7 @@ import Image from "next/image";
 import { Globe } from "lucide-react";
 import { profile } from "@/data/profile";
 import { clients } from "@/data/clients";
+import { isJobMode } from "@/lib/mode";
 import { Reveal } from "./Reveal";
 import { CountUp } from "./CountUp";
 import { Clock } from "./Clock";
@@ -9,6 +10,7 @@ import { CircularBadge } from "./CircularBadge";
 import { Scribble } from "./Scribble";
 
 export function Intro() {
+  const intro = isJobMode ? profile.introJob : profile.intro;
   return (
     <section id="home" className="scroll-mt-6 pt-6 pb-[76px] sm:pb-[108px] lg:pt-7">
       {/* top row: author + live clock */}
@@ -35,10 +37,10 @@ export function Intro() {
         delay={80}
         className="mt-8 text-balance font-display text-[clamp(1.9rem,4.3vw,3.6rem)] leading-[1.22]"
       >
-        {profile.intro.lead}{" "}
-        <span className="hl">{profile.intro.highlightA}</span>{" "}
-        <span className="hl hl-dark">{profile.intro.amp}</span>{" "}
-        {profile.intro.tail}
+        {intro.lead}{" "}
+        <span className="hl">{intro.highlightA}</span>{" "}
+        <span className="hl hl-dark">{intro.amp}</span>{" "}
+        {intro.tail}
       </Reveal>
 
       {/* rotating badge + green gradient scribble (exact reference assets).
@@ -65,13 +67,15 @@ export function Intro() {
         ))}
       </div>
 
-      {/* clients */}
-      <Reveal className="mt-12 flex items-center gap-2 font-mono text-[11px] uppercase tracking-[0.2em] text-fg-subtle">
-        <Globe className="size-4" />
-        Clients I&apos;ve built for ({profile.sinceYear}–26©)
-      </Reveal>
+      {/* clients (founder mode only) */}
+      {!isJobMode && (
+        <>
+          <Reveal className="mt-12 flex items-center gap-2 font-mono text-[11px] uppercase tracking-[0.2em] text-fg-subtle">
+            <Globe className="size-4" />
+            Clients I&apos;ve built for ({profile.sinceYear}–26©)
+          </Reveal>
 
-      <div className="marquee-pause mt-5 overflow-x-clip py-1">
+          <div className="marquee-pause mt-5 overflow-x-clip py-1">
         <div className="mask-fade-x flex py-3">
           <div className="animate-marquee flex shrink-0 items-center gap-3 pr-3">
             {[...clients, ...clients, ...clients].map((c, i) => {
@@ -101,6 +105,8 @@ export function Intro() {
           </div>
         </div>
       </div>
+        </>
+      )}
     </section>
   );
 }

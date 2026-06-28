@@ -15,6 +15,9 @@ export const profile = {
   greetingWords: ["Asif", "your dev partner", "a builder"],
   heroSub:
     "I help coaches, founders & agencies build high-converting websites, scalable platforms & custom software that grows with them.",
+  // Shown in the hero card when the site is in "job" mode (see lib/mode).
+  heroSubJob:
+    "Full-stack developer with 5+ years building SaaS platforms, dashboards & web apps. Open to new opportunities.",
   statement: "I build websites & platforms that convert and scale",
   // Big intro statement, with highlighted phrases (mirrors the reference rhythm).
   intro: {
@@ -22,6 +25,13 @@ export const profile = {
     highlightA: "websites",
     amp: "& platforms",
     tail: "that convert and scale",
+  },
+  // Job-mode hero statement (see lib/mode), confident product + outcome framing.
+  introJob: {
+    lead: "I build",
+    highlightA: "web apps",
+    amp: "& platforms",
+    tail: "that people love",
   },
   available: true,
   availabilityText: "Available for work",
@@ -37,6 +47,17 @@ export const profile = {
   // ----- About section: personal (who I am) -----
   about:
     "5+ years building SaaS platforms, dashboards & websites for founders and small teams, now as founder of Vormic.",
+  // Job-mode About (see lib/mode): a hook line, an informative summary, and a
+  // few job-relevant highlights aimed at employers.
+  aboutJobHook:
+    "I like taking a rough idea and turning it into something people actually want to use.",
+  aboutJob:
+    "I've spent the last 5+ years building web apps, dashboards, and SaaS products, mostly with React, Next.js, Node.js, and TypeScript. What I enjoy most is owning a feature the whole way through, from the messy database design to the last bit of UI polish, and leaving behind code that still makes sense months later. Right now I'm looking for a team where I can keep learning and do work I'm proud of.",
+  aboutJobPoints: [
+    "I've worked across SaaS, dashboards, marketplaces, and a browser extension.",
+    "I care about code that still makes sense a year later, not just code that runs today.",
+    "I'm easy to work with, and I like reviewing code, pairing, and unblocking teammates.",
+  ],
   // What I've done for coaches, founders & agencies, plain and specific.
   aboutPitch:
     "I've built course and booking platforms for coaches, shipped MVPs and SaaS products for founders, and set up dashboards and automations that save agencies hours of manual work.",

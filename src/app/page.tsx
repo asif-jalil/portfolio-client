@@ -13,6 +13,7 @@ import { Testimonials } from "@/components/Testimonials";
 import { UserAside } from "@/components/UserAside";
 import { Work } from "@/components/Work";
 import { WorkProvider } from "@/components/WorkContext";
+import { isJobMode } from "@/lib/mode";
 
 export default function Page() {
   return (
@@ -26,13 +27,24 @@ export default function Page() {
           <div className="mx-auto max-w-[1000px] pb-28 lg:mx-0 lg:pb-12">
             <Intro />
             <About />
-            <Work />
-            <Testimonials />
-            <Services />
-            <Process />
-            <Tech />
-            <Experience />
-            <OpenSource />
+            {isJobMode ? (
+              <>
+                <Experience />
+                <Tech />
+                <Work />
+                <OpenSource />
+              </>
+            ) : (
+              <>
+                <Work />
+                <Testimonials />
+                <Services />
+                <Process />
+                <Tech />
+                <Experience />
+                <OpenSource />
+              </>
+            )}
             <Contact />
             <Footer />
           </div>

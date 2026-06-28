@@ -1,4 +1,9 @@
-export const sections = [
+import { isJobMode } from "@/lib/mode";
+
+export type Section = { id: string; label: string };
+
+// Founder mode: full client-facing journey (matches the page order).
+const founderSections: Section[] = [
   { id: "home", label: "Home" },
   { id: "about", label: "About" },
   { id: "services", label: "Services" },
@@ -9,6 +14,19 @@ export const sections = [
   { id: "opensource", label: "Open Source" },
   { id: "tech", label: "Tech" },
   { id: "contact", label: "Contact" },
-] as const;
+];
 
-export type SectionId = (typeof sections)[number]["id"];
+// Job mode: no services/process/testimonials; experience-first ordering.
+const jobSections: Section[] = [
+  { id: "home", label: "Home" },
+  { id: "about", label: "About" },
+  { id: "experience", label: "Experience" },
+  { id: "tech", label: "Tech" },
+  { id: "work", label: "Work" },
+  { id: "opensource", label: "Open Source" },
+  { id: "contact", label: "Contact" },
+];
+
+export const sections: Section[] = isJobMode ? jobSections : founderSections;
+
+export type SectionId = string;

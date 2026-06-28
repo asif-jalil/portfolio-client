@@ -5,6 +5,7 @@ import { RotatingWords } from "./RotatingWords";
 import { ActionButton } from "./ActionButton";
 import { BrandIcon } from "./Icons";
 import { WorkOverlay } from "./WorkOverlay";
+import { isJobMode } from "@/lib/mode";
 
 export function UserAside() {
   return (
@@ -97,11 +98,14 @@ function IntroCard() {
             Hey, I&apos;m <RotatingWords words={[...profile.greetingWords]} />
           </h1>
           <p className="mt-2.5 max-w-[20rem] text-pretty text-[13px] leading-relaxed text-white/75">
-            {profile.heroSub}
+            {isJobMode ? profile.heroSubJob : profile.heroSub}
           </p>
           <div className="my-4 h-px w-full bg-white/20" />
           <div className="flex flex-wrap items-center gap-2.5">
-            <ActionButton href="#contact" label="Book a call" />
+            <ActionButton
+              href="#contact"
+              label={isJobMode ? "Get in touch" : "Book a call"}
+            />
             <a
               href={profile.cvUrl}
               target="_blank"

@@ -1,6 +1,7 @@
 import { GraduationCap, ArrowUpRight } from "lucide-react";
 import { experience } from "@/data/experience";
 import { education } from "@/data/education";
+import { isJobMode } from "@/lib/mode";
 import { Reveal } from "./Reveal";
 import { SectionTag } from "./SectionTag";
 import { TimelineFill } from "./TimelineFill";
@@ -16,8 +17,12 @@ type TimelineItem = {
   kind: "Work" | "Education";
 };
 
+const workExperience = isJobMode
+  ? experience.filter((e) => !e.hideOnJob)
+  : experience;
+
 const items: TimelineItem[] = [
-  ...experience.map((e) => ({
+  ...workExperience.map((e) => ({
     key: `e${e.id}`,
     start: e.start,
     end: e.end,

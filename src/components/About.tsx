@@ -1,6 +1,7 @@
 import { CircleUser, BadgeCheck, ArrowUpRight, Check } from "lucide-react";
 import { profile } from "@/data/profile";
 import { certificates } from "@/data/certificates";
+import { isJobMode } from "@/lib/mode";
 import { Reveal } from "./Reveal";
 import { SectionTag } from "./SectionTag";
 
@@ -18,36 +19,75 @@ export function About() {
         <span className="font-serif-italic text-fg-muted">sweats the details</span>.
       </Reveal>
 
-      <Reveal
-        as="p"
-        delay={120}
-        className="mt-6 max-w-xl text-pretty text-[15px] leading-relaxed text-fg-muted sm:text-base"
-      >
-        {profile.about}
-      </Reveal>
+      {isJobMode ? (
+        <>
+          {/* hook lead */}
+          <Reveal
+            as="p"
+            delay={110}
+            className="mt-6 max-w-xl text-balance font-display text-[clamp(1.15rem,1.9vw,1.5rem)] leading-snug text-fg"
+          >
+            {profile.aboutJobHook}
+          </Reveal>
 
-      {/* what I've done for coaches, founders & agencies */}
-      <Reveal
-        as="p"
-        delay={140}
-        className="mt-6 max-w-xl text-pretty text-[15px] leading-relaxed text-fg sm:text-base"
-      >
-        {profile.aboutPitch}
-      </Reveal>
+          {/* informative summary */}
+          <Reveal
+            as="p"
+            delay={140}
+            className="mt-5 max-w-xl text-pretty text-[15px] leading-relaxed text-fg-muted sm:text-base"
+          >
+            {profile.aboutJob}
+          </Reveal>
 
-      {/* hooks — the points that matter most to a client */}
-      <Reveal as="ul" delay={150} className="mt-8 grid max-w-xl gap-3.5">
-        {profile.aboutHooks.map((h) => (
-          <li key={h} className="flex items-start gap-3">
-            <span className="mt-0.5 grid size-5 shrink-0 place-items-center rounded-full bg-primary/15 text-primary">
-              <Check className="size-3.5" />
-            </span>
-            <span className="text-[15px] font-medium leading-snug text-fg sm:text-base">
-              {h}
-            </span>
-          </li>
-        ))}
-      </Reveal>
+          {/* job-relevant highlights */}
+          <Reveal as="ul" delay={170} className="mt-8 grid max-w-xl gap-3.5">
+            {profile.aboutJobPoints.map((p) => (
+              <li key={p} className="flex items-start gap-3">
+                <span className="mt-0.5 grid size-5 shrink-0 place-items-center rounded-full bg-primary/15 text-primary">
+                  <Check className="size-3.5" />
+                </span>
+                <span className="text-[15px] font-medium leading-snug text-fg sm:text-base">
+                  {p}
+                </span>
+              </li>
+            ))}
+          </Reveal>
+        </>
+      ) : (
+        <>
+          {/* bio */}
+          <Reveal
+            as="p"
+            delay={120}
+            className="mt-6 max-w-xl text-pretty text-[15px] leading-relaxed text-fg-muted sm:text-base"
+          >
+            {profile.about}
+          </Reveal>
+
+          {/* client pitch */}
+          <Reveal
+            as="p"
+            delay={140}
+            className="mt-6 max-w-xl text-pretty text-[15px] leading-relaxed text-fg sm:text-base"
+          >
+            {profile.aboutPitch}
+          </Reveal>
+
+          {/* approach hooks */}
+          <Reveal as="ul" delay={150} className="mt-8 grid max-w-xl gap-3.5">
+            {profile.aboutHooks.map((h) => (
+              <li key={h} className="flex items-start gap-3">
+                <span className="mt-0.5 grid size-5 shrink-0 place-items-center rounded-full bg-primary/15 text-primary">
+                  <Check className="size-3.5" />
+                </span>
+                <span className="text-[15px] font-medium leading-snug text-fg sm:text-base">
+                  {h}
+                </span>
+              </li>
+            ))}
+          </Reveal>
+        </>
+      )}
 
       {/* certificates */}
       <div className="mt-12">
