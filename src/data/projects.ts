@@ -17,6 +17,20 @@ export type Project = {
 // Client case studies (open-source work lives in the Open Source section).
 export const projects: Project[] = [
   {
+    id: 5,
+    name: "MailerHunt",
+    company: "MailerHunt",
+    role: "Founder",
+    year: "2026",
+    tag: "Email SaaS",
+    description:
+      "A free email tracker for Gmail, shipped as a Chrome extension. It shows when recipients open emails and click links, with real-time notifications, full tracking history, contacts, and templates. The first product I built for myself, from idea to launch.",
+    technologies: ["Chrome Extension", "Next.js"],
+    links: [{ label: "Live preview", href: "https://mailerhunt.com" }],
+    image: "/images/cases/mailerhunt.webp",
+    featured: true,
+  },
+  {
     id: 1,
     name: "MailBluster",
     company: "TechNext",

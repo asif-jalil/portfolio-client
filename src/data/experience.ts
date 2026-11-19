@@ -12,11 +12,37 @@ export type Experience = {
 
 export const experience: Experience[] = [
   {
-    id: 7,
+    id: 10,
+    position: "Software Engineer",
+    company: "Pipcy",
+    location: "Dhaka",
+    start: "Feb 2026",
+    end: "Present",
+    website: "https://pipcy.com/",
+    responsibilities: [
+      "Maintaining the marketing website, blog, and CMS for a prop trading platform where traders take simulated MetaTrader 5 evaluation challenges",
+      "Building and shipping features with Next.js and Node.js",
+    ],
+  },
+  {
+    id: 9,
     position: "Founder",
+    company: "MailerHunt",
+    location: "Dhaka",
+    start: "Jan 2026",
+    end: "Present",
+    website: "https://mailerhunt.com",
+    responsibilities: [
+      "Built and run MailerHunt, a free email tracker for Gmail that shows when emails are opened and links are clicked",
+      "The first product I made for myself",
+    ],
+  },
+  {
+    id: 8,
+    position: "Co-Founder",
     company: "Vormic",
     location: "Dhaka",
-    start: "Apr 2025",
+    start: "Nov 2025",
     end: "Present",
     hideOnJob: true,
     responsibilities: [
@@ -25,12 +51,12 @@ export const experience: Experience[] = [
     ],
   },
   {
-    id: 6,
+    id: 7,
     position: "Software Engineer",
     company: "JoulesLabs",
     location: "Dhaka",
-    start: "Jul 2025",
-    end: "Present",
+    start: "Jan 2025",
+    end: "Jan 2026",
     website: "https://jouleslabs.com/",
     responsibilities: [
       "Project: iVendorz",
@@ -38,24 +64,11 @@ export const experience: Experience[] = [
     ],
   },
   {
-    id: 5,
-    position: "Software Engineer",
-    company: "Adventure Dhaka Limited",
-    location: "Dhaka",
-    start: "Feb 2025",
-    end: "Jun 2025",
-    website: "https://skyticket.com",
-    responsibilities: [
-      "Project: skyticket",
-      "Contributing to the UI development for air ticketing and hotel booking services, with a focus on user experience and interface design",
-    ],
-  },
-  {
     id: 4,
     position: "Full Stack Developer",
     company: "Technext Limited",
     start: "Aug 2021",
-    end: "Jan 2025",
+    end: "Feb 2025",
     website: "https://technext.it/",
     responsibilities: [
       "Worked on a SaaS application focused on email marketing",
