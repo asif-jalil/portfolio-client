@@ -25,7 +25,7 @@ export function Intro() {
           />
           <div className="leading-tight">
             <div className="text-[15px] font-medium">{profile.name}</div>
-            <div className="text-[13px] text-fg-subtle">{profile.duty}</div>
+            <div className="text-[13px] text-fg-subtle">{isJobMode ? profile.heroRole : profile.duty}</div>
           </div>
         </Reveal>
         <Clock className="shrink-0 pt-1" />
